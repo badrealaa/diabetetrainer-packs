@@ -1,160 +1,136 @@
 {
   "format": "diabetetrainer-pack",
   "version": 1,
-  "id": "pack-2026-11-23",
-  "titre": "Pack 1 : néphroprotection et désintensification chez le sujet âgé",
-  "date": "2026-11-23",
+  "id": "pack-2026-11-29",
+  "titre": "Pack 7 : iSGLT2, insuffisance cardiaque et métformine au long cours",
+  "date": "2026-11-29",
   "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
   "cas": [
     {
-      "id": "p20261123c1",
-      "titre": "Homme de 63 ans, DT2, DFG 52 et albuminurie A2",
-      "niveau": "Néphroprotection",
-      "enonce": "M. T., 63 ans, DT2 depuis 9 ans, sous metformine 2 g/j bien tolérée. HbA1c 7,8 %. DFG 52 mL/min/1,73 m², albuminurie 150 mg/g (A2). Pas d'insuffisance cardiaque. IMC 30. TA 138/84 mmHg sous IEC à dose maximale tolérée. Kaliémie 4,5 mmol/L.",
+      "id": "pack-2026-11-29c1",
+      "titre": "Insuffisance cardiaque à FEp sous dapagliflozine et gastro-entérite",
+      "niveau": "Médecine générale, suivi chronique et intercurrence aiguë",
+      "enonce": "Femme de 72 ans, diabète de type 2 évoluant depuis 12 ans, traitée par metformine 1 g matin et soir et dapagliflozine 10 mg par jour. HbA1c à 7,1 %. Insuffisance cardiaque à fraction d'éjection préservée (FEVG à 58 %) diagnostiquée il y a 6 mois, sous diurétique de l'anse. Elle consulte pour une gastro-entérite : vomissements et diarrhées depuis 24 heures, anorexie presque totale, dyspnée stable. Glycémie capillaire à 9,2 mmol/L. Pression artérielle à 118/70 mmHg, pouls à 96/min.",
       "questions": [
         {
-          "q": "Quelle est la place d'un iSGLT2 chez ce patient ?",
+          "q": "Quelle est la mesure la plus adaptée à ce stade ?",
           "c": [
-            "Contre-indiqué à ce DFG",
-            "Indiqué pour la néphroprotection et le risque cardiovasculaire, à associer à la metformine",
-            "Réservé aux patients sous insuline",
-            "Inutile si l'HbA1c est inférieure à 8 %"
+            "Poursuivre la dapagliflozine sans modification et majorer le diurétique",
+            "Suspendre temporairement la dapagliflozine, rechercher une cétose et adapter l'hydratation",
+            "Augmenter la dose de dapagliflozine pour mieux contrôler la glycémie",
+            "Ajouter une insuline lente au coucher sans bilan biologique"
           ],
           "a": 1,
-          "e": "Un iSGLT2 est recommandé chez le DT2 avec maladie rénale chronique et albuminurie, indépendamment de l'HbA1c (ADA 2026 ; KDIGO 2022 ; ESC/ERA 2026).",
-          "s": "ADA 2026 ; KDIGO 2022 ; ESC/ERA 2026"
+          "e": "Lors d'une maladie aiguë avec anorexie, vomissements ou déshydratation, l'iSGLT2 doit être suspendu (règle du sick-day) pour limiter le risque d'acidocétose euglycémique. Il faut rechercher une cétose (cétonémie ou cétonurie) et une acidose, réhydrater et reprendre l'iSGLT2 après retour à une alimentation et une hydratation normales. Le contrôle de la glycémie reste nécessaire pendant l'épisode aigu. Adapter aussi le diurétique au tableau d'hypovolémie (à vérifier dans le texte intégral).",
+          "s": "RCP dapagliflozine (ANSM) ; ADA Standards of Care in Diabetes 2026, chapitre pharmacologie (à vérifier dans le texte intégral)"
         },
         {
-          "q": "Quelle dose de metformine retenir pour un DFG de 52 ?",
+          "q": "Quel bénéfice des iSGLT2 est établi chez cette patiente, qui a une insuffisance cardiaque à FEVG préservée ?",
           "c": [
-            "Réduire à 1 g/j",
-            "Pas de réduction systématique pour un DFG ≥ 45, avec surveillance de la fonction rénale",
-            "Arrêter la metformine",
-            "Limiter à 500 mg/j"
+            "Réduction du risque composite de décès cardiovasculaire ou d'hospitalisation pour insuffisance cardiaque",
+            "Amélioration démontrée de la fraction d'éjection",
+            "Indication réservée aux patients dont la FEVG est inférieure à 40 %",
+            "Effet principal sur la fréquence cardiaque au repos"
           ],
-          "a": 1,
-          "e": "Le RCP ne demande pas de réduction pour un DFG ≥ 45 ; la dose est réévaluée si le DFG baisse (RCP ANSM metformine).",
-          "s": "RCP ANSM — metformine"
-        },
-        {
-          "q": "Après l'ajout d'un iSGLT2, que peut-on attendre du DFG ?",
-          "c": [
-            "Une chute brutale à moins de 20 mL/min",
-            "Une baisse initiale modérée et attendue du DFG, à surveiller sur créatinine et kaliémie",
-            "Une hausse systématique du DFG à 90",
-            "Aucun effet sur la créatinine"
-          ],
-          "a": 1,
-          "e": "Une baisse initiale hémodynamique modérée est attendue ; elle ne justifie pas l'arrêt si elle reste dans les limites habituelles (RCP iSGLT2 ; KDIGO 2022, à vérifier dans le texte intégral).",
-          "s": "RCP iSGLT2 ; KDIGO 2022 (à vérifier dans le texte intégral)"
+          "a": 0,
+          "e": "Les essais EMPEROR-Preserved (empagliflozine) et DELIVER (dapagliflozine) ont montré une réduction du critère composite décès cardiovasculaire ou hospitalisation pour insuffisance cardiaque chez les patients à FEVG préservée, qu'ils soient diabétiques ou non (à vérifier dans le texte intégral pour les détails et la population). L'intérêt ne dépend pas d'une FEVG basse.",
+          "s": "ESC 2023, mise à jour ciblée des recommandations sur l'insuffisance cardiaque ; RCP empagliflozine et dapagliflozine (ANSM)"
         }
       ]
     },
     {
-      "id": "p20261123c2",
-      "titre": "Femme de 72 ans, vit seule, chutes et glycémies basses sous sulfamide",
-      "niveau": "Désintensification",
-      "enonce": "Mme V., 72 ans, DT2 depuis 15 ans, vit seule, fragilité modérée et une chute récente. Traitement : metformine 1 g × 2 et gliclazide 60 mg le matin. HbA1c 6,8 %. Elle signale des malaises matinaux, deux glycémies capillaires à 0,62 g/L le mois dernier. Pas d'hypoglycémie sévère rapportée.",
+      "id": "pack-2026-11-29c2",
+      "titre": "Métformine au long cours, asthénie et paresthésies des pieds",
+      "niveau": "Médecine générale, bilan de complication",
+      "enonce": "Homme de 66 ans, diabète de type 2 depuis 14 ans, traité par metformine 2 g par jour depuis 9 ans et atorvastatine. DFG à 68 mL/min/1,73 m², HbA1c à 7,0 %. Il consulte pour une asthénie et des paresthésies des pieds évoluant depuis 6 mois. Examen : diminution de la sensibilité vibratoire aux orteils. Bilan : hémoglobine normale, VGM à 96 fL, vitamine B12 sérique à 180 pg/mL, c'est-à-dire à la limite basse de la normale selon le laboratoire.",
       "questions": [
         {
-          "q": "Quelle est la décision la plus appropriée ?",
+          "q": "Quelle est la première attitude la plus appropriée ?",
           "c": [
-            "Augmenter le gliclazide pour améliorer le contrôle",
-            "Désintensifier : réduire ou arrêter le sulfamide, en privilégiant un traitement à faible risque hypoglycémique",
-            "Ajouter une insuline basale d'emblée",
-            "Ne rien changer, l'HbA1c est bonne"
+            "Confirmer la carence (acide méthylmalonique ou homocystéine) et traiter si elle est avérée, sans arrêt systématique de la metformine",
+            "Arrêter définitivement la metformine devant toute baisse de la vitamine B12",
+            "Ajouter un inhibiteur de la DPP-4 pour compenser la neuropathie",
+            "Attribuer la neuropathie au diabète sans bilan complémentaire"
           ],
-          "a": 1,
-          "e": "Chez une personne âgée fragile avec hypoglycémies, la désintensification est prioritaire (ADA 2026 ; HAS 2024).",
-          "s": "ADA 2026 ; HAS 2024"
+          "a": 0,
+          "e": "Sous metformine au long cours, la vitamine B12 doit être surveillée, surtout en cas d'anémie ou de neuropathie. Un taux à la limite basse impose une confirmation par des marqueurs fonctionnels (acide méthylmalonique, homocystéine). Si la carence est avérée, une supplémentation (orale ou intramusculaire selon la sévérité) permet généralement de poursuivre la metformine, dont le bénéfice glycémique reste utile. Rechercher aussi d'autres causes de neuropathie (à vérifier dans le texte intégral).",
+          "s": "ADA Standards of Care in Diabetes 2026, surveillance des effets indésirables des traitements (à vérifier dans le texte intégral) ; RCP metformine (ANSM)"
         },
         {
-          "q": "Quelle cible HbA1c est généralement proposée chez une personne âgée fragile ?",
+          "q": "Quel est le mécanisme principal de la baisse de la vitamine B12 sous metformine ?",
           "c": [
-            "Moins de 6,5 % pour tous",
-            "Moins de 7 % pour tous, sans individualisation",
-            "Environ 8 % ou moins, selon la fragilité et le risque hypoglycémique",
-            "Aucune cible"
+            "Inhibition de la synthèse hépatique de la vitamine B12",
+            "Augmentation de la destruction des hématies",
+            "Altération de l'absorption iléale, dépendante du calcium",
+            "Blocage de la sécrétion de facteur intrinsèque par acidification gastrique"
           ],
           "a": 2,
-          "e": "La cible est individualisée ; chez les patients complexes ou fragiles, une cible plus souple (environ < 8 %) est proposée (ADA 2026, à vérifier dans le texte intégral).",
-          "s": "ADA 2026 (à vérifier dans le texte intégral)"
-        },
-        {
-          "q": "Que définit-on comme hypoglycémie selon l'ADA ?",
-          "c": [
-            "Glycémie inférieure à 0,80 g/L",
-            "Glycémie inférieure à 0,70 g/L (3,9 mmol/L)",
-            "Glycémie inférieure à 1,00 g/L",
-            "Glycémie inférieure à 0,50 g/L"
-          ],
-          "a": 1,
-          "e": "Hypoglycémie < 0,70 g/L (3,9 mmol/L) ; hypoglycémie sévère < 0,54 g/L (3,0 mmol/L).",
-          "s": "ADA 2026"
+          "e": "La metformine altère l'absorption de la vitamine B12 au niveau de l'iléon terminal, mécanisme dépendant du calcium. Cet effet est décrit comme un effet indésirable du traitement, sans blocage direct du facteur intrinsèque (à vérifier dans le RCP).",
+          "s": "RCP metformine (ANSM), rubrique effets indésirables ; ADA Standards of Care in Diabetes 2026 (à vérifier dans le texte intégral)"
         }
       ]
     }
   ],
   "quiz": [
     {
-      "q": "À partir de quel DFG la metformine est-elle contre-indiquée ?",
+      "q": "Chez un patient diabétique de type 2 avec insuffisance cardiaque, quelle classe d'antidiabétiques a un bénéfice démontré sur les hospitalisations pour insuffisance cardiaque ?",
       "c": [
-        "< 60 mL/min/1,73 m²",
-        "< 45 mL/min/1,73 m²",
-        "< 30 mL/min/1,73 m²",
-        "< 15 mL/min/1,73 m²"
+        "Inhibiteurs de l'alpha-glucosidase",
+        "Sulfamides hypoglycémiants",
+        "Inhibiteurs SGLT2",
+        "Glitazones à forte dose"
       ],
       "a": 2,
-      "e": "Contre-indication en dessous de 30 mL/min/1,73 m² ; réduction de dose entre 30 et 44 (RCP ANSM).",
-      "s": "RCP ANSM — metformine"
+      "e": "Les iSGLT2 réduisent les hospitalisations pour insuffisance cardiaque, y compris en FEVG préservée. Les glitazones, à l'inverse, favorisent la rétention hydrosodée et peuvent aggraver une insuffisance cardiaque (à vérifier dans le texte intégral).",
+      "s": "ESC 2023, mise à jour ciblée des recommandations sur l'insuffisance cardiaque ; RCP empagliflozine et dapagliflozine (ANSM)"
     },
     {
-      "q": "Quelle classe est recommandée pour la néphroprotection chez un DT2 avec maladie rénale chronique ?",
+      "q": "Un patient sous dapagliflozine consulte pour nausées, douleurs abdominales et asthénie. Sa glycémie capillaire est à 7,5 mmol/L. Quel diagnostic faut-il évoquer en urgence ?",
       "c": [
-        "iSGLT2",
-        "Sulfamide hypoglycémiant",
-        "Pioglitazone",
-        "Répaglinide"
+        "Hypoglycémie tardive",
+        "Syndrome hyperosmolaire",
+        "Pancréatite aiguë isolée",
+        "Acidocétose euglycémique"
       ],
-      "a": 0,
-      "e": "Les iSGLT2 réduisent la progression de la maladie rénale et les événements cardiovasculaires.",
-      "s": "KDIGO 2022 ; ADA 2026"
+      "a": 3,
+      "e": "L'acidocétose euglycémique est un effet indésirable connu des iSGLT2 : la glycémie peut être modérément élevée voire normale alors que l'acidocétose est présente. Il faut rechercher une cétose et une acidose et orienter vers les urgences si elles sont confirmées (à vérifier dans le RCP).",
+      "s": "RCP dapagliflozine (ANSM), rubrique effets indésirables ; ADA Standards of Care in Diabetes 2026 (à vérifier dans le texte intégral)"
     },
     {
-      "q": "Chez une personne âgée fragile, quelle cible HbA1c individualisée est généralement proposée ?",
+      "q": "Un patient sous metformine voit son DFG passer à 38 mL/min/1,73 m². Quelle conduite est recommandée ?",
       "c": [
-        "< 6,5 %",
-        "< 7 % pour tous",
-        "Environ < 8 %",
-        "Pas de cible"
-      ],
-      "a": 2,
-      "e": "Cible plus souple chez les patients fragiles, selon le risque hypoglycémique (ADA 2026, à vérifier dans le texte intégral).",
-      "s": "ADA 2026 (à vérifier dans le texte intégral)"
-    },
-    {
-      "q": "Quel risque rare des iSGLT2 faut-il connaître ?",
-      "c": [
-        "Cétoacidose euglycémique",
-        "Hyperplasie prostatique",
-        "Hépatite aiguë systématique",
-        "Hypercalcémie"
-      ],
-      "a": 0,
-      "e": "La cétoacidose euglycémique est un effet indésirable rare à connaître, notamment en cas de jeûne ou de maladie aiguë (RCP iSGLT2).",
-      "s": "RCP iSGLT2"
-    },
-    {
-      "q": "Si un sulfamide est nécessaire chez une personne âgée, quel choix est généralement préféré ?",
-      "c": [
-        "Glibenclamide",
-        "Gliclazide",
-        "Glimépiride à forte dose",
-        "Tolbutamide"
+        "Poursuite à dose inchangée sans nouveau contrôle",
+        "Ne pas initier la metformine et réévaluer la dose, en la limitant par exemple à 1 g par jour (à vérifier dans le RCP)",
+        "Arrêt systématique dès que le DFG est inférieur à 60",
+        "Remplacement immédiat par de l'insuline"
       ],
       "a": 1,
-      "e": "Le gliclazide est préféré à la glibenclamide chez le sujet âgé, avec moins de risque d'hypoglycémie prolongée (HAS 2024 ; SFD 2025, à vérifier).",
-      "s": "HAS 2024 ; SFD 2025 (à vérifier)"
+      "e": "Entre 30 et 45 mL/min/1,73 m², la metformine ne doit pas être initiée ; si elle est déjà prescrite, il faut réévaluer le rapport bénéfice/risque et réduire la dose, les recommandations limitant généralement la dose quotidienne. Un arrêt systématique dès 60 n'est pas la règle (à vérifier dans le RCP).",
+      "s": "RCP metformine (ANSM) ; KDIGO 2022, diabète et CKD (à vérifier dans le texte intégral)"
+    },
+    {
+      "q": "Lors d'une gastro-entérite avec vomissements et déshydratation aiguë, quelle règle de sécurité s'applique à la metformine ?",
+      "c": [
+        "La suspendre temporairement pendant l'épisode aigu, le risque d'acidose lactique étant accru en cas de déshydratation",
+        "La poursuivre sans modification, car elle est sans risque",
+        "Doubler la dose pour compenser l'hyperglycémie",
+        "La remplacer par un sulfamide sans précaution"
+      ],
+      "a": 0,
+      "e": "La metformine est généralement suspendue pendant une déshydratation aiguë, des vomissements importants ou une insuffisance rénale aiguë, car l'acidose lactique, bien que rare, est grave. Elle est reprise après stabilisation (règle du sick-day, à vérifier dans le RCP).",
+      "s": "RCP metformine (ANSM) ; ADA Standards of Care in Diabetes 2026, chapitre pharmacologie (à vérifier dans le texte intégral)"
+    },
+    {
+      "q": "Quel seuil de glycémie à jeun permet de poser le diagnostic de diabète, en l'absence de symptômes et sans autre critère ?",
+      "c": [
+        "Glycémie à jeun supérieure ou égale à 5,6 mmol/L",
+        "Glycémie à jeun supérieure ou égale à 7,0 mmol/L",
+        "Glycémie à jeun supérieure ou égale à 8,0 mmol/L",
+        "Glycémie à jeun supérieure ou égale à 6,1 mmol/L"
+      ],
+      "a": 1,
+      "e": "Une glycémie à jeun supérieure ou égale à 7,0 mmol/L (126 mg/dL), confirmée par un second dosage si elle est isolée et sans symptômes, permet de poser le diagnostic de diabète. Entre 5,6 et 6,9 mmol/L, il s'agit d'un prédiabète (à vérifier dans le texte intégral).",
+      "s": "ADA Standards of Care in Diabetes 2026, chapitre diagnostic et classification (à vérifier dans le texte intégral)"
     }
   ]
 }
