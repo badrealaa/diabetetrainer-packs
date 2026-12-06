@@ -1234,6 +1234,142 @@
           "s": "ADA Standards of Care 2026 ; HAS, recommandations sur le diabète de type 2 (à vérifier)"
         }
       ]
+    },
+    {
+      "format": "diabetetrainer-pack",
+      "version": 1,
+      "id": "pack-2026-12-06",
+      "titre": "Pack 9 : agonistes GLP-1, insuline basale et seuils d'hypoglycémie",
+      "date": "2026-12-06",
+      "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
+      "cas": [
+        {
+          "id": "pack-2026-12-06c1",
+          "titre": "Homme de 52 ans, DT2 sous metformine, obésité et HbA1c à 8,1 %",
+          "niveau": "Intermédiaire",
+          "enonce": "Homme de 52 ans, DT2 depuis 5 ans, traité par metformine 2 g/j. HbA1c 8,1 %. IMC 34 kg/m². Pas de maladie cardiovasculaire établie. DFG 85 mL/min/1,73 m², albuminurie normale. Pas d'antécédent de pancréatite. Il souhaite perdre du poids et demande ce qu'on peut ajouter.",
+          "questions": [
+            {
+              "q": "Quelle option d'intensification est la plus cohérente avec son surpoids ?",
+              "c": [
+                "Ajouter une sulfamide hypoglycémiant",
+                "Ajouter un agoniste du récepteur GLP-1, ou un agoniste double GIP/GLP-1 (tirzépatide)",
+                "Ajouter une insuline rapide aux repas",
+                "Ajouter un inhibiteur de la DPP-4 en première intention, quel que soit le poids"
+              ],
+              "a": 1,
+              "e": "Chez un DT2 avec obésité, les recommandations récentes privilégient en général un agoniste GLP-1 ou un agoniste double GIP/GLP-1, qui favorisent la perte de poids et ont un faible risque hypoglycémique utilisés seuls. Les sulfamides et l'insuline font plutôt prendre du poids (à vérifier dans le texte intégral).",
+              "s": "ADA Standards of Care 2026, section pharmacothérapie du diabète ; SFD 2025 (à vérifier dans le texte intégral)"
+            },
+            {
+              "q": "Quel point d'information faut-il donner au patient au démarrage d'un agoniste GLP-1 ?",
+              "c": [
+                "Il n'existe aucun effet indésirable digestif",
+                "Des nausées, vomissements ou troubles digestifs sont fréquents au début ; une titration progressive est utilisée pour les limiter",
+                "Il doit être pris en continu, sans jamais être interrompu",
+                "Il doit être associé systématiquement à une dose maximale de metformine"
+              ],
+              "a": 1,
+              "e": "Les effets digestifs (nausées, vomissements, diarrhées) sont les plus fréquents, surtout en début de traitement ; la titration progressive selon le RCP vise à les réduire. Une alimentation moins grasse et des repas plus petits aident souvent (à vérifier dans le RCP).",
+              "s": "RCP ANSM des agonistes GLP-1 et du tirzépatide (à vérifier)"
+            }
+          ]
+        },
+        {
+          "id": "pack-2026-12-06c2",
+          "titre": "Homme de 55 ans, insuline glargine, glycémies à jeun encore élevées",
+          "niveau": "Intermédiaire",
+          "enonce": "Homme de 55 ans, DT2 depuis 14 ans, traité par metformine et insuline glargine 20 UI au coucher. HbA1c 8,2 %. Glycémies capillaires à jeun entre 150 et 180 mg/dL depuis plusieurs semaines. Aucune hypoglycémie signalée ces 3 derniers mois, sauf une glycémie à 62 mg/dL il y a 6 semaines, sans symptôme sévère. Il mange de façon régulière et sans sauter de repas.",
+          "questions": [
+            {
+              "q": "Quelle est la modalité d'ajustement la plus raisonnable de l'insuline basale ?",
+              "c": [
+                "Augmenter la dose de 2 UI ou d'environ 10 % toutes les 3 jours jusqu'à la cible à jeun, sans hypoglycémie",
+                "Doubler la dose d'un coup",
+                "Diminuer la dose pour éviter toute hypoglycémie future",
+                "Ne jamais modifier la dose d'insuline basale"
+              ],
+              "a": 0,
+              "e": "La titration progressive de l'insuline basale (par exemple de 2 UI ou environ 10 % toutes les 3 jours) limite le risque hypoglycémique. Le schéma exact doit être adapté au patient et à l'autosurveillance (à vérifier dans le texte intégral).",
+              "s": "ADA Standards of Care 2026, section pharmacothérapie (titration de l'insuline basale, à vérifier)"
+            },
+            {
+              "q": "Face à une glycémie à 62 mg/dL sous insuline, quelle est la conduite à retenir ?",
+              "c": [
+                "Ignorer, car ce n'est pas une urgence",
+                "Ce chiffre correspond à une hypoglycémie de niveau 1 ; il faut en rechercher la cause et ajuster le traitement avant toute augmentation de dose",
+                "Il faut augmenter immédiatement la dose d'insuline",
+                "Ce chiffre correspond à une hyperglycémie"
+              ],
+              "a": 1,
+              "e": "Une glycémie inférieure à 70 mg/dL (3,9 mmol/L) définit une hypoglycémie de niveau 1. Il faut en chercher la cause (dose, repas sautés, activité, alcool) et ajuster avant toute intensification (à vérifier dans le texte intégral).",
+              "s": "ADA Standards of Care 2026, section hypoglycémie (classification des niveaux, à vérifier)"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Quel est le seuil de glycémie définissant une hypoglycémie de niveau 2 selon la classification ADA ?",
+          "c": [
+            "Inférieure à 70 mg/dL (3,9 mmol/L)",
+            "Inférieure à 54 mg/dL (3,0 mmol/L)",
+            "Inférieure à 40 mg/dL (2,2 mmol/L)",
+            "Inférieure à 100 mg/dL (5,6 mmol/L)"
+          ],
+          "a": 1,
+          "e": "Le niveau 1 correspond à une glycémie inférieure à 70 mg/dL (3,9 mmol/L) ; le niveau 2 à une glycémie inférieure à 54 mg/dL (3,0 mmol/L), qui justifie une attention particulière (à vérifier dans le texte intégral).",
+          "s": "ADA Standards of Care 2026, section hypoglycémie (à vérifier)"
+        },
+        {
+          "q": "Un patient sous agoniste GLP-1 hebdomadaire a oublié sa dose depuis 6 jours. Quelle est la conduite habituelle selon le RCP du semaglutide hebdomadaire ?",
+          "c": [
+            "Prendre une double dose le jour même",
+            "Sauter la dose oubliée et reprendre le schéma habituel à la date prévue",
+            "Prendre la dose oubliée et décaler toutes les doses suivantes d'un jour",
+            "Arrêter définitivement le traitement"
+          ],
+          "a": 1,
+          "e": "Selon le RCP du semaglutide hebdomadaire, si plus de 5 jours se sont écoulés depuis la dose oubliée, celle-ci est sautée et le patient reprend le schéma habituel le jour prévu (à vérifier dans le RCP du produit concerné).",
+          "s": "RCP ANSM du semaglutide hebdomadaire (à vérifier)"
+        },
+        {
+          "q": "Chez un DT2 traité par metformine, à partir de quel DFG la metformine est-elle contre-indiquée selon le RCP ?",
+          "c": [
+            "DFG inférieur à 60 mL/min/1,73 m²",
+            "DFG inférieur à 45 mL/min/1,73 m²",
+            "DFG inférieur à 30 mL/min/1,73 m²",
+            "DFG inférieur à 15 mL/min/1,73 m²"
+          ],
+          "a": 2,
+          "e": "Le RCP de la metformine indique une contre-indication en dessous de 30 mL/min/1,73 m². Entre 30 et 45, la dose est en général réduite et le rapport bénéfice-risque réévalué (à vérifier dans le RCP).",
+          "s": "RCP ANSM de la metformine (à vérifier)"
+        },
+        {
+          "q": "Quelle est la principale raison de prudence lors de l'introduction d'un agoniste GLP-1 chez un patient ayant des antécédents de pancréatite ?",
+          "c": [
+            "Il n'existe aucune précaution particulière",
+            "Le risque de pancréatite, rapporté dans le RCP, impose une évaluation attentive du bénéfice et du risque",
+            "Le médicament est contre-indiqué chez tout patient diabétique",
+            "Il augmente systématiquement l'HbA1c"
+          ],
+          "a": 1,
+          "e": "Les RCP des agonistes GLP-1 mentionnent des cas de pancréatite aiguë. Chez un patient ayant des antécédents de pancréatite, le bénéfice et le risque doivent être soigneusement évalués avant introduction (à vérifier dans le RCP).",
+          "s": "RCP ANSM des agonistes GLP-1 (à vérifier)"
+        },
+        {
+          "q": "Quelle est la conduite la plus adaptée devant une HbA1c à 8 % chez un DT2 déjà sous metformine, sans maladie cardiovasculaire ni MRC, avec obésité ?",
+          "c": [
+            "Garder la metformine seule et attendre un an",
+            "Ajouter un traitement à effet glycémique plus puissant, notamment un agoniste GLP-1 ou tirzépatide, en tenant compte du poids et des comorbidités",
+            "Ajouter systématiquement une sulfamide",
+            "Arrêter la metformine"
+          ],
+          "a": 1,
+          "e": "Quand la metformine ne suffit pas, l'intensification est à choisir selon les comorbidités, le poids et le risque hypoglycémique. Chez le patient en surpoids ou obèse, un agoniste GLP-1 ou tirzépatide est souvent privilégié (à vérifier dans le texte intégral).",
+          "s": "ADA Standards of Care 2026, section pharmacothérapie ; SFD 2025 (à vérifier)"
+        }
+      ]
     }
   ]
 }
