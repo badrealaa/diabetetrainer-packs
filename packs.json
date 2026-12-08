@@ -1370,6 +1370,166 @@
           "s": "ADA Standards of Care 2026, section pharmacothérapie ; SFD 2025 (à vérifier)"
         }
       ]
+    },
+    {
+      "format": "diabetetrainer-pack",
+      "version": 1,
+      "id": "pack-2026-12-08",
+      "titre": "Pack 10 : sick-day, iSGLT2 et acidocétose",
+      "date": "2026-12-08",
+      "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
+      "cas": [
+        {
+          "id": "pack-2026-12-08c1",
+          "titre": "Gastro-entérite chez une femme sous iSGLT2 et metformine",
+          "niveau": "Intermédiaire",
+          "enonce": "Femme de 54 ans, DT2 depuis 9 ans, traitée par metformine 1 g matin et soir et dapagliflozine 10 mg par jour, HbA1c 7,2 %. Elle consulte pour 48 heures de vomissements et de diarrhées, avec peu d'apports oraux. Elle est fatiguée, pouls à 104/min, TA 102/64 mmHg, muqueuses sèches. Glycémie capillaire 14,8 mmol/L, cétonémie capillaire 2,1 mmol/L. Patiente fictive.",
+          "questions": [
+            {
+              "q": "Quelle conduite initiale est la plus appropriée concernant les traitements oraux ?",
+              "c": [
+                "Poursuivre metformine et dapagliflozine sans modification",
+                "Suspendre metformine et dapagliflozine le temps de la déshydratation",
+                "Doubler la dose de dapagliflozine pour corriger la glycémie",
+                "Arrêter uniquement la metformine et poursuivre l'iSGLT2"
+              ],
+              "a": 1,
+              "e": "Pendant une déshydratation aiguë ou une maladie intercurrente avec apports oraux insuffisants, la metformine et l'iSGLT2 sont suspendus (règles de sick-day), puis repris après rétablissement d'une alimentation et d'une hydratation normales. Les IEC/ARA2 et diurétiques éventuels sont aussi à discuter (à vérifier dans le texte intégral des recommandations).",
+              "s": "Règles de sick-day ; RCP dapagliflozine (ANSM) (à vérifier dans le texte intégral)"
+            },
+            {
+              "q": "Quel élément doit être recherché avant de conclure à une simple hyperglycémie de maladie ?",
+              "c": [
+                "Une cétonémie élevée, car une acidocétose peut survenir sous iSGLT2 avec une glycémie modérée",
+                "Une protéinurie de 24 heures",
+                "Une TSH élevée",
+                "Une hyperuricémie isolée"
+              ],
+              "a": 0,
+              "e": "Sous iSGLT2, une acidocétose peut survenir avec une glycémie modérément élevée, voire normale. La cétonémie capillaire et, si besoin, les gaz du sang et l'anion gap orientent le diagnostic. Des vomissements persistants, des troubles de conscience ou une cétonémie élevée imposent une prise en charge hospitalière.",
+              "s": "RCP dapagliflozine (ANSM), rubrique mises en garde (à vérifier dans le texte intégral)"
+            },
+            {
+              "q": "Quelles sont les modalités de reprise de l'iSGLT2 après l'épisode ?",
+              "c": [
+                "Dès que la patiente boit à nouveau, à la même dose",
+                "Reprise après rétablissement d'une alimentation et d'une hydratation normales, avec contrôle de la fonction rénale et de l'ionogramme",
+                "Reprise le lendemain à double dose",
+                "Ne jamais reprendre l'iSGLT2 après un tel épisode"
+              ],
+              "a": 1,
+              "e": "La reprise se fait une fois l'alimentation et l'hydratation rétablies, avec contrôle de la créatinine et de l'ionogramme. Un épisode isolé de déshydratation ne contre-indique pas le traitement, mais sa cause et sa répétition doivent être évaluées.",
+              "s": "Règles de sick-day (à vérifier dans le texte intégral)"
+            }
+          ]
+        },
+        {
+          "id": "pack-2026-12-08c2",
+          "titre": "Chirurgie programmée sous empagliflozine",
+          "niveau": "Intermédiaire",
+          "enonce": "Homme de 68 ans, DT2, traité par empagliflozine 10 mg par jour et metformine 850 mg deux fois par jour, DFG à 68 mL/min/1,73 m². Il doit subir une cholécystectomie sous anesthésie générale dans 4 jours. Il est à jeun depuis la veille au soir ; sa glycémie à jeun à domicile est à 7,4 mmol/L. Patient fictif.",
+          "questions": [
+            {
+              "q": "Quelle est la conduite préopératoire la plus appropriée concernant l'empagliflozine ?",
+              "c": [
+                "La poursuivre jusqu'au matin de l'intervention",
+                "L'arrêter plusieurs jours avant l'intervention, selon la durée indiquée par le RCP",
+                "L'arrêter seulement après l'intervention",
+                "La doubler la veille pour éviter l'hyperglycémie"
+              ],
+              "a": 1,
+              "e": "Les iSGLT2 sont habituellement arrêtés avant une chirurgie programmée sous anesthésie générale, pour réduire le risque d'acidocétose périopératoire. La durée d'arrêt dépend du produit et des recommandations en vigueur (à vérifier dans le RCP et le texte intégral des recommandations).",
+              "s": "RCP empagliflozine (ANSM) ; recommandations périopératoires (à vérifier dans le texte intégral)"
+            },
+            {
+              "q": "Quelle est la meilleure gestion de la metformine le jour de l'intervention ?",
+              "c": [
+                "La prendre normalement avec un verre d'eau",
+                "La suspendre le jour de l'intervention, puis la reprendre avec l'alimentation et une fonction rénale stable",
+                "La doubler la veille de l'intervention",
+                "La remplacer systématiquement par une insuline rapide"
+              ],
+              "a": 1,
+              "e": "La metformine est en général suspendue le jour de l'intervention ou pendant un jeûne prolongé, puis reprise quand l'alimentation et la fonction rénale sont stables. Une surveillance glycémique rapprochée en périopératoire est conseillée, avec insuline si nécessaire.",
+              "s": "ADA Standards of Care 2026, section sur le diabète à l'hôpital et en périopératoire (à vérifier dans le texte intégral)"
+            },
+            {
+              "q": "Au retour à domicile, quel signe doit faire rechercher une acidocétose sous iSGLT2 ?",
+              "c": [
+                "Nausées, douleurs abdominales, asthénie ou dyspnée, même avec une glycémie peu élevée",
+                "Céphalées isolées",
+                "Prurit localisé",
+                "Rhinite sans fièvre"
+              ],
+              "a": 0,
+              "e": "Les signes évocateurs sont nausées, vomissements, douleurs abdominales, asthénie, dyspnée ou troubles de conscience, même avec une glycémie modérée. Il faut alors rechercher une cétonémie et consulter sans délai.",
+              "s": "RCP empagliflozine (ANSM), rubrique mises en garde (à vérifier dans le texte intégral)"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Parmi ces situations, laquelle justifie la suspension temporaire de la metformine ?",
+          "c": [
+            "Rhume sans fièvre avec alimentation normale",
+            "Déshydratation sévère avec vomissements",
+            "Vaccination antigrippale",
+            "Contrôle annuel de la rétinopathie"
+          ],
+          "a": 1,
+          "e": "Une déshydratation sévère avec vomissements, ou toute situation d'apports oraux insuffisants, est une indication classique de suspension temporaire de la metformine (à vérifier dans le RCP).",
+          "s": "RCP metformine (ANSM) (à vérifier dans le texte intégral)"
+        },
+        {
+          "q": "Un patient sous iSGLT2 a des douleurs abdominales, des vomissements et une dyspnée, avec une glycémie à 8 mmol/L. Que faire en premier ?",
+          "c": [
+            "Attendre une glycémie supérieure à 14 mmol/L avant tout avis",
+            "Rechercher une acidocétose et orienter vers les urgences si elle est confirmée ou non exclue",
+            "Donner une dose supplémentaire d'iSGLT2",
+            "Rassurer et revoir dans un mois"
+          ],
+          "a": 1,
+          "e": "La suspicion d'acidocétose impose un bilan urgent et une orientation hospitalière si elle est confirmée ou non exclue, indépendamment du niveau de glycémie.",
+          "s": "RCP dapagliflozine et empagliflozine (ANSM) (à vérifier dans le texte intégral)"
+        },
+        {
+          "q": "Quelle mesure est la plus utile pour prévenir la déshydratation chez un patient traité par iSGLT2 en période de fortes chaleurs ?",
+          "c": [
+            "Restriction hydrique stricte",
+            "Conseil d'hydratation adaptée, avec consignes écrites de sick-day",
+            "Arrêt systématique de l'iSGLT2 pendant l'été",
+            "Augmentation des doses de diurétiques"
+          ],
+          "a": 1,
+          "e": "L'éducation du patient à l'hydratation et aux règles de sick-day, avec consignes écrites, est la mesure la plus utile. Il ne faut ni restreindre excessivement les apports hydriques, ni augmenter les diurétiques, ni arrêter systématiquement le traitement.",
+          "s": "ADA Standards of Care 2026, section sur la pharmacothérapie (à vérifier dans le texte intégral)"
+        },
+        {
+          "q": "Chez un patient sous insuline basale qui présente une maladie aiguë avec anorexie, que faut-il faire de l'insuline ?",
+          "c": [
+            "Ne pas arrêter l'insuline basale sans avis médical et surveiller la glycémie plus souvent",
+            "Arrêter toute insuline immédiatement",
+            "Doubler l'insuline basale",
+            "La remplacer par une metformine seule"
+          ],
+          "a": 0,
+          "e": "En maladie aiguë, l'insuline basale n'est en général pas arrêtée brutalement. Elle est ajustée avec avis médical et une surveillance glycémique rapprochée, avec recherche de cétose si la glycémie est élevée.",
+          "s": "ADA Standards of Care 2026, section sur le diabète à l'hôpital (à vérifier dans le texte intégral)"
+        },
+        {
+          "q": "Qu'est-ce qui caractérise l'acidocétose euglycémique ?",
+          "c": [
+            "Une glycémie franchement élevée, supérieure à 25 mmol/L",
+            "Une acidocétose observée uniquement sous insuline",
+            "Une acidocétose avec glycémie modérée ou normale",
+            "Une acidocétose toujours associée à une hypoglycémie"
+          ],
+          "a": 2,
+          "e": "Elle associe une acidocétose à une glycémie modérée ou normale, typiquement sous iSGLT2, et peut être retardée dans son diagnostic si l'on ne recherche que l'hyperglycémie.",
+          "s": "RCP dapagliflozine (ANSM) (à vérifier dans le texte intégral)"
+        }
+      ]
     }
   ]
 }
