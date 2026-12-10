@@ -1,160 +1,155 @@
 {
   "format": "diabetetrainer-pack",
   "version": 1,
-  "id": "pack-2026-12-08",
-  "titre": "Pack 10 : sick-day, iSGLT2 et acidocétose",
-  "date": "2026-12-08",
+  "id": "pack-2026-12-10",
+  "titre": "Pack 11 : neuropathie douloureuse et intensification chez le patient obèse",
+  "date": "2026-12-10",
   "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
   "cas": [
     {
-      "id": "pack-2026-12-08c1",
-      "titre": "Gastro-entérite chez une femme sous iSGLT2 et metformine",
-      "niveau": "Intermédiaire",
-      "enonce": "Femme de 54 ans, DT2 depuis 9 ans, traitée par metformine 1 g matin et soir et dapagliflozine 10 mg par jour, HbA1c 7,2 %. Elle consulte pour 48 heures de vomissements et de diarrhées, avec peu d'apports oraux. Elle est fatiguée, pouls à 104/min, TA 102/64 mmHg, muqueuses sèches. Glycémie capillaire 14,8 mmol/L, cétonémie capillaire 2,1 mmol/L. Patiente fictive.",
+      "id": "pack-2026-12-10c1",
+      "titre": "Brûlures plantaires nocturnes chez un patient insuffisant rénal",
+      "niveau": "intermédiaire",
+      "enonce": "M. D., 67 ans, diabète de type 2 depuis 18 ans, HbA1c 7,8 %. Traitement : metformine 1 g matin et soir, ramipril, atorvastatine. DFG (CKD-EPI) à 52 mL/min/1,73 m², albuminurie modérée. Il consulte pour des brûlures et des douleurs en décharge plantaire, pires la nuit, évoluant depuis 6 mois. L'examen confirme une diminution de la sensibilité au monofilament aux deux pieds, sans plaie. Il ne souhaite pas de traitement sédatif et n'a pas d'antécédent d'arythmie ni de glaucome.",
       "questions": [
         {
-          "q": "Quelle conduite initiale est la plus appropriée concernant les traitements oraux ?",
+          "q": "Quel est le traitement de première intention de la douleur neuropathique périphérique diabétique ?",
           "c": [
-            "Poursuivre metformine et dapagliflozine sans modification",
-            "Suspendre metformine et dapagliflozine le temps de la déshydratation",
-            "Doubler la dose de dapagliflozine pour corriger la glycémie",
-            "Arrêter uniquement la metformine et poursuivre l'iSGLT2"
+            "Tramadol en monothérapie",
+            "Duloxétine ou prégabaline (ou gabapentine)",
+            "Paracétamol seul, à dose maximale",
+            "Amitriptyline à forte dose d'emblée, sans réévaluation"
           ],
           "a": 1,
-          "e": "Pendant une déshydratation aiguë ou une maladie intercurrente avec apports oraux insuffisants, la metformine et l'iSGLT2 sont suspendus (règles de sick-day), puis repris après rétablissement d'une alimentation et d'une hydratation normales. Les IEC/ARA2 et diurétiques éventuels sont aussi à discuter (à vérifier dans le texte intégral des recommandations).",
-          "s": "Règles de sick-day ; RCP dapagliflozine (ANSM) (à vérifier dans le texte intégral)"
+          "e": "Les recommandations (ADA Standards of Care in Diabetes 2026, chapitre sur les complications, à vérifier dans le texte intégral) placent la duloxétine, la prégabaline et la gabapentine en première ligne médicamenteuse. Les antidépresseurs tricycliques sont une alternative, moins bien tolérée chez le sujet âgé. Le paracétamol seul et le tramadol ne sont pas des traitements de première intention de cette douleur.",
+          "s": "ADA Standards of Care in Diabetes 2026 (complications, neuropathie)"
         },
         {
-          "q": "Quel élément doit être recherché avant de conclure à une simple hyperglycémie de maladie ?",
+          "q": "Chez ce patient, quelle molécule de première intention doit être évitée ou adaptée en raison de la fonction rénale ?",
           "c": [
-            "Une cétonémie élevée, car une acidocétose peut survenir sous iSGLT2 avec une glycémie modérée",
-            "Une protéinurie de 24 heures",
-            "Une TSH élevée",
-            "Une hyperuricémie isolée"
-          ],
-          "a": 0,
-          "e": "Sous iSGLT2, une acidocétose peut survenir avec une glycémie modérément élevée, voire normale. La cétonémie capillaire et, si besoin, les gaz du sang et l'anion gap orientent le diagnostic. Des vomissements persistants, des troubles de conscience ou une cétonémie élevée imposent une prise en charge hospitalière.",
-          "s": "RCP dapagliflozine (ANSM), rubrique mises en garde (à vérifier dans le texte intégral)"
-        },
-        {
-          "q": "Quelles sont les modalités de reprise de l'iSGLT2 après l'épisode ?",
-          "c": [
-            "Dès que la patiente boit à nouveau, à la même dose",
-            "Reprise après rétablissement d'une alimentation et d'une hydratation normales, avec contrôle de la fonction rénale et de l'ionogramme",
-            "Reprise le lendemain à double dose",
-            "Ne jamais reprendre l'iSGLT2 après un tel épisode"
+            "La duloxétine ne doit pas être utilisée si le DFG est supérieur à 60 mL/min",
+            "La duloxétine est contre-indiquée en cas d'insuffisance rénale sévère (clairance inférieure à 30 mL/min) ; à DFG 52 mL/min, elle reste utilisable",
+            "La prégabaline doit être doublée à partir de 50 mL/min",
+            "La gabapentine n'est jamais adaptée à la fonction rénale"
           ],
           "a": 1,
-          "e": "La reprise se fait une fois l'alimentation et l'hydratation rétablies, avec contrôle de la créatinine et de l'ionogramme. Un épisode isolé de déshydratation ne contre-indique pas le traitement, mais sa cause et sa répétition doivent être évaluées.",
-          "s": "Règles de sick-day (à vérifier dans le texte intégral)"
+          "e": "Le RCP de la duloxétine contre-indique son usage en cas d'insuffisance rénale sévère (clairance inférieure à 30 mL/min) ; à 52 mL/min, elle peut être utilisée avec prudence. Le RCP de la prégabaline impose au contraire une réduction de dose proportionnelle à la clairance de la créatinine. Les seuils exacts figurent dans les RCP (à vérifier).",
+          "s": "RCP duloxétine et RCP prégabaline (ANSM)"
+        },
+        {
+          "q": "Un traitement par prégabaline est initié. Quel point de surveillance est le plus pertinent ?",
+          "c": [
+            "Aucun, la prégabaline n'a pas d'effet indésirable",
+            "Somnolence, vertiges, prise de poids et œdème périphérique ; adapter la dose à la clairance rénale",
+            "Hypoglycémie systématique, qui impose l'arrêt du traitement",
+            "Hyperkaliémie sévère, à surveiller par ECG hebdomadaire"
+          ],
+          "a": 1,
+          "e": "Les effets indésirables fréquents de la prégabaline sont la somnolence, les vertiges, la prise de poids et les œdèmes périphériques ; la posologie doit être adaptée au DFG et réévaluée au fil de l'évolution. L'hypoglycémie et l'hyperkaliémie ne sont pas des effets typiques de ce traitement. (Détails à vérifier dans le RCP.)",
+          "s": "RCP prégabaline (ANSM)"
         }
       ]
     },
     {
-      "id": "pack-2026-12-08c2",
-      "titre": "Chirurgie programmée sous empagliflozine",
-      "niveau": "Intermédiaire",
-      "enonce": "Homme de 68 ans, DT2, traité par empagliflozine 10 mg par jour et metformine 850 mg deux fois par jour, DFG à 68 mL/min/1,73 m². Il doit subir une cholécystectomie sous anesthésie générale dans 4 jours. Il est à jeun depuis la veille au soir ; sa glycémie à jeun à domicile est à 7,4 mmol/L. Patient fictif.",
+      "id": "pack-2026-12-10c2",
+      "titre": "Intensification chez un patient obèse avec HbA1c à 8,2 %",
+      "niveau": "intermédiaire",
+      "enonce": "Mme L., 58 ans, diabète de type 2 diagnostiqué il y a 4 ans, IMC 36 kg/m², HbA1c 8,2 % sous metformine 2 g/j seule. Elle n'a pas d'insuffisance cardiaque, pas de maladie cardiovasculaire athéromateuse connue et un DFG à 85 mL/min. Elle souhaite perdre du poids et ne veut pas de prise d'insuline quotidienne. Antécédents familiaux : cancer médullaire de la thyroïde chez sa mère (à vérifier : statut génétique non connu).",
       "questions": [
         {
-          "q": "Quelle est la conduite préopératoire la plus appropriée concernant l'empagliflozine ?",
+          "q": "Quelle intensification est la plus adaptée, en privilégiant la perte de poids et sans insuline d'emblée ?",
           "c": [
-            "La poursuivre jusqu'au matin de l'intervention",
-            "L'arrêter plusieurs jours avant l'intervention, selon la durée indiquée par le RCP",
-            "L'arrêter seulement après l'intervention",
-            "La doubler la veille pour éviter l'hyperglycémie"
+            "Ajout d'une insuline basale à dose fixe de 20 UI",
+            "Ajout d'un agoniste GLP-1 ou d'un double agoniste GIP/GLP-1 (tirzépatide)",
+            "Ajout d'une glinide en complément, à prendre à chaque repas",
+            "Arrêt de la metformine pour passer à un inhibiteur de la DPP-4 seul"
           ],
           "a": 1,
-          "e": "Les iSGLT2 sont habituellement arrêtés avant une chirurgie programmée sous anesthésie générale, pour réduire le risque d'acidocétose périopératoire. La durée d'arrêt dépend du produit et des recommandations en vigueur (à vérifier dans le RCP et le texte intégral des recommandations).",
-          "s": "RCP empagliflozine (ANSM) ; recommandations périopératoires (à vérifier dans le texte intégral)"
+          "e": "Chez un patient obèse dont l'objectif inclut la perte de poids, les recommandations (ADA 2026) privilégient les agonistes GLP-1 ou le double agoniste GIP/GLP-1 en ajout à la metformine, plutôt que l'insuline d'emblée. L'arrêt de la metformine n'est pas justifié ici, et les inhibiteurs de la DPP-4 ont peu d'effet sur le poids.",
+          "s": "ADA Standards of Care in Diabetes 2026 (pharmacothérapie, obésité)"
         },
         {
-          "q": "Quelle est la meilleure gestion de la metformine le jour de l'intervention ?",
+          "q": "Avant de prescrire le tirzépatide ou un agoniste GLP-1, quel élément de l'anamnèse est une contre-indication à rechercher impérativement ?",
           "c": [
-            "La prendre normalement avec un verre d'eau",
-            "La suspendre le jour de l'intervention, puis la reprendre avec l'alimentation et une fonction rénale stable",
-            "La doubler la veille de l'intervention",
-            "La remplacer systématiquement par une insuline rapide"
+            "Une allergie aux sulfamides",
+            "Un antécédent personnel ou familial de cancer médullaire de la thyroïde, ou une néoplasie endocrinienne multiple de type 2",
+            "Une dyslipidémie traitée par statine",
+            "Une HbA1c supérieure à 7 %"
           ],
           "a": 1,
-          "e": "La metformine est en général suspendue le jour de l'intervention ou pendant un jeûne prolongé, puis reprise quand l'alimentation et la fonction rénale sont stables. Une surveillance glycémique rapprochée en périopératoire est conseillée, avec insuline si nécessaire.",
-          "s": "ADA Standards of Care 2026, section sur le diabète à l'hôpital et en périopératoire (à vérifier dans le texte intégral)"
+          "e": "Le RCP de ces molécules contre-indique leur usage en cas d'antécédent personnel ou familial de cancer médullaire de la thyroïde et de néoplasie endocrinienne multiple de type 2. Ce point doit être recherché et documenté avant la prescription. (Vérifier le libellé exact dans le RCP.)",
+          "s": "RCP tirzépatide et RCP agonistes GLP-1 (ANSM)"
         },
         {
-          "q": "Au retour à domicile, quel signe doit faire rechercher une acidocétose sous iSGLT2 ?",
+          "q": "Quelle précaution est utile lors de l'initiation d'un agoniste GLP-1 ou du tirzépatide chez cette patiente ?",
           "c": [
-            "Nausées, douleurs abdominales, asthénie ou dyspnée, même avec une glycémie peu élevée",
-            "Céphalées isolées",
-            "Prurit localisé",
-            "Rhinite sans fièvre"
+            "Augmenter immédiatement la dose maximale pour un effet rapide",
+            "Débuter à la dose initiale recommandée et augmenter progressivement ; prévenir des troubles digestifs et de la déshydratation",
+            "Associer systématiquement un sulfamide hypoglycémiant",
+            "Interrompre la metformine pendant 3 mois"
           ],
-          "a": 0,
-          "e": "Les signes évocateurs sont nausées, vomissements, douleurs abdominales, asthénie, dyspnée ou troubles de conscience, même avec une glycémie modérée. Il faut alors rechercher une cétonémie et consulter sans délai.",
-          "s": "RCP empagliflozine (ANSM), rubrique mises en garde (à vérifier dans le texte intégral)"
+          "a": 1,
+          "e": "La titration progressive limite les effets digestifs (nausées, vomissements, diarrhée), dont la déshydratation peut favoriser une insuffisance rénale fonctionnelle. Si un sulfamide est déjà associé, un ajustement de sa dose peut être nécessaire pour limiter le risque d'hypoglycémie. Les modalités exactes figurent dans les RCP.",
+          "s": "RCP tirzépatide et RCP agonistes GLP-1 (ANSM) ; ADA Standards of Care 2026"
         }
       ]
     }
   ],
   "quiz": [
     {
-      "q": "Parmi ces situations, laquelle justifie la suspension temporaire de la metformine ?",
-      "c": [
-        "Rhume sans fièvre avec alimentation normale",
-        "Déshydratation sévère avec vomissements",
-        "Vaccination antigrippale",
-        "Contrôle annuel de la rétinopathie"
-      ],
+      "q": "Quelle cible d'HbA1c est généralement proposée à un adulte diabétique de type 2 non enceinte, en l'absence de contre-indication ?",
+      "c": ["Inférieure à 6,5 %", "Environ 7 % (individualisée)", "Inférieure à 8 %", "Inférieure à 9 %"],
       "a": 1,
-      "e": "Une déshydratation sévère avec vomissements, ou toute situation d'apports oraux insuffisants, est une indication classique de suspension temporaire de la metformine (à vérifier dans le RCP).",
-      "s": "RCP metformine (ANSM) (à vérifier dans le texte intégral)"
+      "e": "La cible classique est proche de 7 %, à individualiser selon l'âge, les comorbidités et le risque d'hypoglycémie (ADA 2026, à vérifier dans le texte intégral).",
+      "s": "ADA Standards of Care in Diabetes 2026 (objectifs glycémiques)"
     },
     {
-      "q": "Un patient sous iSGLT2 a des douleurs abdominales, des vomissements et une dyspnée, avec une glycémie à 8 mmol/L. Que faire en premier ?",
+      "q": "Chez un patient diabétique de type 2 avec maladie cardiovasculaire athéromateuse établie, quel choix est recommandé pour le traitement de deuxième intention, indépendamment de l'HbA1c ?",
       "c": [
-        "Attendre une glycémie supérieure à 14 mmol/L avant tout avis",
-        "Rechercher une acidocétose et orienter vers les urgences si elle est confirmée ou non exclue",
-        "Donner une dose supplémentaire d'iSGLT2",
-        "Rassurer et revoir dans un mois"
-      ],
-      "a": 1,
-      "e": "La suspicion d'acidocétose impose un bilan urgent et une orientation hospitalière si elle est confirmée ou non exclue, indépendamment du niveau de glycémie.",
-      "s": "RCP dapagliflozine et empagliflozine (ANSM) (à vérifier dans le texte intégral)"
-    },
-    {
-      "q": "Quelle mesure est la plus utile pour prévenir la déshydratation chez un patient traité par iSGLT2 en période de fortes chaleurs ?",
-      "c": [
-        "Restriction hydrique stricte",
-        "Conseil d'hydratation adaptée, avec consignes écrites de sick-day",
-        "Arrêt systématique de l'iSGLT2 pendant l'été",
-        "Augmentation des doses de diurétiques"
-      ],
-      "a": 1,
-      "e": "L'éducation du patient à l'hydratation et aux règles de sick-day, avec consignes écrites, est la mesure la plus utile. Il ne faut ni restreindre excessivement les apports hydriques, ni augmenter les diurétiques, ni arrêter systématiquement le traitement.",
-      "s": "ADA Standards of Care 2026, section sur la pharmacothérapie (à vérifier dans le texte intégral)"
-    },
-    {
-      "q": "Chez un patient sous insuline basale qui présente une maladie aiguë avec anorexie, que faut-il faire de l'insuline ?",
-      "c": [
-        "Ne pas arrêter l'insuline basale sans avis médical et surveiller la glycémie plus souvent",
-        "Arrêter toute insuline immédiatement",
-        "Doubler l'insuline basale",
-        "La remplacer par une metformine seule"
-      ],
-      "a": 0,
-      "e": "En maladie aiguë, l'insuline basale n'est en général pas arrêtée brutalement. Elle est ajustée avec avis médical et une surveillance glycémique rapprochée, avec recherche de cétose si la glycémie est élevée.",
-      "s": "ADA Standards of Care 2026, section sur le diabète à l'hôpital (à vérifier dans le texte intégral)"
-    },
-    {
-      "q": "Qu'est-ce qui caractérise l'acidocétose euglycémique ?",
-      "c": [
-        "Une glycémie franchement élevée, supérieure à 25 mmol/L",
-        "Une acidocétose observée uniquement sous insuline",
-        "Une acidocétose avec glycémie modérée ou normale",
-        "Une acidocétose toujours associée à une hypoglycémie"
+        "Un sulfamide hypoglycémiant",
+        "Une glinide à chaque repas",
+        "Un agent à bénéfice cardiovasculaire démontré (agoniste GLP-1 ou iSGLT2)",
+        "Une insuline rapide systématique"
       ],
       "a": 2,
-      "e": "Elle associe une acidocétose à une glycémie modérée ou normale, typiquement sous iSGLT2, et peut être retardée dans son diagnostic si l'on ne recherche que l'hyperglycémie.",
-      "s": "RCP dapagliflozine (ANSM) (à vérifier dans le texte intégral)"
+      "e": "Les recommandations ADA 2026 privilégient un agoniste GLP-1 ou un iSGLT2 à bénéfice cardiovasculaire démontré chez ces patients, indépendamment de la HbA1c.",
+      "s": "ADA Standards of Care in Diabetes 2026 (maladie cardiovasculaire)"
+    },
+    {
+      "q": "Quelle définition correspond à une hypoglycémie de niveau 1 selon la classification internationale ?",
+      "c": [
+        "Glycémie inférieure à 54 mg/dL (3,0 mmol/L)",
+        "Glycémie inférieure à 70 mg/dL (3,9 mmol/L) sans signe de gravité",
+        "Glycémie inférieure à 100 mg/dL (5,5 mmol/L)",
+        "Glycémie inférieure à 40 mg/dL (2,2 mmol/L) seulement"
+      ],
+      "a": 1,
+      "e": "Le niveau 1 correspond à une glycémie inférieure à 70 mg/dL (3,9 mmol/L) et au moins 54 mg/dL. Le niveau 2 est inférieur à 54 mg/dL (3,0 mmol/L), le niveau 3 étant un événement grave avec altération de l'état de conscience ou besoin d'aide.",
+      "s": "ADA Standards of Care in Diabetes 2026 (hypoglycémies, classification internationale)"
+    },
+    {
+      "q": "À quelle fréquence un examen complet des pieds (recherche de neuropathie et d'artériopathie) est-il recommandé chez un adulte diabétique de type 2 ?",
+      "c": [
+        "Jamais, sauf plaie visible",
+        "Tous les 5 ans",
+        "Au moins une fois par an",
+        "Uniquement lors d'une hospitalisation"
+      ],
+      "a": 2,
+      "e": "Un examen annuel des pieds est recommandé chez tous les patients diabétiques, avec un dépistage plus fréquent en cas de facteurs de risque.",
+      "s": "ADA Standards of Care in Diabetes 2026 (pied diabétique)"
+    },
+    {
+      "q": "Quel dépistage de la néphropathie diabétique doit être réalisé au moins une fois par an chez le diabétique de type 2 ?",
+      "c": [
+        "Une glycémie à jeun seule",
+        "Une radiographie des reins",
+        "Le DFG (créatinine) et le rapport albumine/créatinine urinaire",
+        "Une mesure de la pression veineuse centrale"
+      ],
+      "a": 2,
+      "e": "Le dépistage combine le DFG estimé à partir de la créatinine sérique et l'albuminurie (rapport albumine/créatinine urinaire), au moins annuellement, selon les recommandations.",
+      "s": "ADA Standards of Care in Diabetes 2026 ; KDIGO 2022 (maladie rénale diabétique)"
     }
   ]
 }
