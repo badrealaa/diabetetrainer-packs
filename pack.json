@@ -1,155 +1,160 @@
 {
   "format": "diabetetrainer-pack",
   "version": 1,
-  "id": "pack-2026-12-10",
-  "titre": "Pack 11 : neuropathie douloureuse et intensification chez le patient obèse",
-  "date": "2026-12-10",
+  "id": "pack-2026-12-11",
+  "titre": "Pack 12 : dépistage psychosocial, vaccination et bilan annuel",
+  "date": "2026-12-11",
   "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
   "cas": [
     {
-      "id": "pack-2026-12-10c1",
-      "titre": "Brûlures plantaires nocturnes chez un patient insuffisant rénal",
-      "niveau": "intermédiaire",
-      "enonce": "M. D., 67 ans, diabète de type 2 depuis 18 ans, HbA1c 7,8 %. Traitement : metformine 1 g matin et soir, ramipril, atorvastatine. DFG (CKD-EPI) à 52 mL/min/1,73 m², albuminurie modérée. Il consulte pour des brûlures et des douleurs en décharge plantaire, pires la nuit, évoluant depuis 6 mois. L'examen confirme une diminution de la sensibilité au monofilament aux deux pieds, sans plaie. Il ne souhaite pas de traitement sédatif et n'a pas d'antécédent d'arythmie ni de glaucome.",
+      "id": "pack-2026-12-11c1",
+      "titre": "Femme de 54 ans, DT2, humeur basse et observance irrégulière",
+      "niveau": "Intermédiaire",
+      "enonce": "Femme de 54 ans, DT2 diagnostiqué il y a 6 ans, traitée par metformine 2 g/j et sitagliptine 100 mg/j. HbA1c à 8,4 %. Elle décrit un manque d'élan depuis plusieurs mois, un sommeil perturbé, des oublis fréquents de la metformine et une perte de poids de 4 kg en trois mois. Elle dit : « je n'y arrive plus ». Elle ne rapporte pas d'idées suicidaires à ce stade. Le cas est fictif.",
       "questions": [
         {
-          "q": "Quel est le traitement de première intention de la douleur neuropathique périphérique diabétique ?",
+          "q": "Quelle est la première démarche la plus pertinente devant ce tableau ?",
           "c": [
-            "Tramadol en monothérapie",
-            "Duloxétine ou prégabaline (ou gabapentine)",
-            "Paracétamol seul, à dose maximale",
-            "Amitriptyline à forte dose d'emblée, sans réévaluation"
+            "Modifier immédiatement le traitement antidiabétique sans autre évaluation",
+            "Dépister les symptômes dépressifs par un questionnaire court (PHQ-2, puis PHQ-9 si positif) et explorer le risque suicidaire",
+            "Adresser en urgence en psychiatrie sans aucune évaluation en consultation",
+            "Attendre la prochaine HbA1c avant tout autre geste"
           ],
           "a": 1,
-          "e": "Les recommandations (ADA Standards of Care in Diabetes 2026, chapitre sur les complications, à vérifier dans le texte intégral) placent la duloxétine, la prégabaline et la gabapentine en première ligne médicamenteuse. Les antidépresseurs tricycliques sont une alternative, moins bien tolérée chez le sujet âgé. Le paracétamol seul et le tramadol ne sont pas des traitements de première intention de cette douleur.",
-          "s": "ADA Standards of Care in Diabetes 2026 (complications, neuropathie)"
+          "e": "Le dépistage de la dépression fait partie du suivi psychosocial du diabète et doit être répété au fil du suivi. Un PHQ-2 positif (score ≥ 3) justifie un PHQ-9 et l'évaluation du risque suicidaire. Les seuils précis et la conduite à tenir sont à vérifier dans le texte intégral.",
+          "s": "ADA Standards of Care in Diabetes 2026, soins psychosociaux (à vérifier dans le texte intégral)"
         },
         {
-          "q": "Chez ce patient, quelle molécule de première intention doit être évitée ou adaptée en raison de la fonction rénale ?",
+          "q": "Le PHQ-2 est positif (score 4) et le PHQ-9 confirme un épisode dépressif d'intensité modérée. Quelle attitude est la plus appropriée en médecine générale ?",
           "c": [
-            "La duloxétine ne doit pas être utilisée si le DFG est supérieur à 60 mL/min",
-            "La duloxétine est contre-indiquée en cas d'insuffisance rénale sévère (clairance inférieure à 30 mL/min) ; à DFG 52 mL/min, elle reste utilisable",
-            "La prégabaline doit être doublée à partir de 50 mL/min",
-            "La gabapentine n'est jamais adaptée à la fonction rénale"
+            "Ne rien proposer, la dépression ne concerne pas la prise en charge du diabète",
+            "Proposer une prise en charge adaptée (psychothérapie et/ou traitement antidépresseur selon la sévérité), avec coordination avec un psychiatre si besoin",
+            "Prescrire directement une insuline pour améliorer l'humeur",
+            "Arrêter la metformine car elle favorise la dépression"
           ],
           "a": 1,
-          "e": "Le RCP de la duloxétine contre-indique son usage en cas d'insuffisance rénale sévère (clairance inférieure à 30 mL/min) ; à 52 mL/min, elle peut être utilisée avec prudence. Le RCP de la prégabaline impose au contraire une réduction de dose proportionnelle à la clairance de la créatinine. Les seuils exacts figurent dans les RCP (à vérifier).",
-          "s": "RCP duloxétine et RCP prégabaline (ANSM)"
+          "e": "Une dépression comorbide doit être traitée. Le choix du traitement tient compte de la sévérité, des interactions médicamenteuses, des effets sur le poids et du risque suicidaire. Les modalités sont à vérifier dans le texte intégral.",
+          "s": "HAS, recommandations sur la prise en charge de la dépression de l'adulte (à vérifier dans le texte intégral) ; ADA Standards of Care 2026"
         },
         {
-          "q": "Un traitement par prégabaline est initié. Quel point de surveillance est le plus pertinent ?",
+          "q": "Concernant la metformine prise au long cours chez cette patiente, quel point est pertinent ?",
           "c": [
-            "Aucun, la prégabaline n'a pas d'effet indésirable",
-            "Somnolence, vertiges, prise de poids et œdème périphérique ; adapter la dose à la clairance rénale",
-            "Hypoglycémie systématique, qui impose l'arrêt du traitement",
-            "Hyperkaliémie sévère, à surveiller par ECG hebdomadaire"
+            "La metformine n'a aucun effet sur la vitamine B12",
+            "Il faut arrêter la metformine dès que la glycémie est normale",
+            "Un traitement prolongé justifie un dosage périodique de la vitamine B12, notamment si des symptômes neurologiques ou une anémie apparaissent",
+            "La sitagliptine provoque systématiquement une carence en vitamine B12"
           ],
-          "a": 1,
-          "e": "Les effets indésirables fréquents de la prégabaline sont la somnolence, les vertiges, la prise de poids et les œdèmes périphériques ; la posologie doit être adaptée au DFG et réévaluée au fil de l'évolution. L'hypoglycémie et l'hyperkaliémie ne sont pas des effets typiques de ce traitement. (Détails à vérifier dans le RCP.)",
-          "s": "RCP prégabaline (ANSM)"
+          "a": 2,
+          "e": "La metformine au long cours peut diminuer l'absorption de la vitamine B12. Un dosage périodique est recommandé, la fréquence exacte étant à vérifier dans le texte intégral et le RCP.",
+          "s": "ADA Standards of Care in Diabetes 2026 ; RCP metformine (ANSM), à vérifier"
         }
       ]
     },
     {
-      "id": "pack-2026-12-10c2",
-      "titre": "Intensification chez un patient obèse avec HbA1c à 8,2 %",
-      "niveau": "intermédiaire",
-      "enonce": "Mme L., 58 ans, diabète de type 2 diagnostiqué il y a 4 ans, IMC 36 kg/m², HbA1c 8,2 % sous metformine 2 g/j seule. Elle n'a pas d'insuffisance cardiaque, pas de maladie cardiovasculaire athéromateuse connue et un DFG à 85 mL/min. Elle souhaite perdre du poids et ne veut pas de prise d'insuline quotidienne. Antécédents familiaux : cancer médullaire de la thyroïde chez sa mère (à vérifier : statut génétique non connu).",
+      "id": "pack-2026-12-11c2",
+      "titre": "Homme de 71 ans, DT2 stable, bilan annuel et vaccination",
+      "niveau": "Débutant",
+      "enonce": "Homme de 71 ans, DT2 depuis 12 ans, traité par metformine seule. HbA1c à 7,1 %. Aucune hypoglycémie rapportée. Il vient pour le bilan annuel et demande quelles vaccinations sont utiles. Pas de maladie rénale connue, mais un DFG à 62 mL/min/1,73 m² et une albuminurie non mesurée depuis deux ans. Le cas est fictif.",
       "questions": [
         {
-          "q": "Quelle intensification est la plus adaptée, en privilégiant la perte de poids et sans insuline d'emblée ?",
+          "q": "Quelle vaccination est recommandée chaque année chez un adulte diabétique ?",
           "c": [
-            "Ajout d'une insuline basale à dose fixe de 20 UI",
-            "Ajout d'un agoniste GLP-1 ou d'un double agoniste GIP/GLP-1 (tirzépatide)",
-            "Ajout d'une glinide en complément, à prendre à chaque repas",
-            "Arrêt de la metformine pour passer à un inhibiteur de la DPP-4 seul"
+            "Vaccination antigrippale annuelle",
+            "Aucune, le diabète ne modifie pas l'indication vaccinale",
+            "Vaccination contre la varicelle, une seule fois dans la vie",
+            "Vaccination contre la coqueluche tous les dix ans uniquement"
           ],
-          "a": 1,
-          "e": "Chez un patient obèse dont l'objectif inclut la perte de poids, les recommandations (ADA 2026) privilégient les agonistes GLP-1 ou le double agoniste GIP/GLP-1 en ajout à la metformine, plutôt que l'insuline d'emblée. L'arrêt de la metformine n'est pas justifié ici, et les inhibiteurs de la DPP-4 ont peu d'effet sur le poids.",
-          "s": "ADA Standards of Care in Diabetes 2026 (pharmacothérapie, obésité)"
+          "a": 0,
+          "e": "Le diabète fait partie des situations à risque de complications de la grippe, et la vaccination antigrippale est recommandée chaque année. Le calendrier vaccinal en vigueur précise les autres indications, à vérifier dans le texte intégral.",
+          "s": "HAS, calendrier des vaccinations en vigueur (à vérifier dans le texte intégral) ; ADA Standards of Care 2026 (immunisation)"
         },
         {
-          "q": "Avant de prescrire le tirzépatide ou un agoniste GLP-1, quel élément de l'anamnèse est une contre-indication à rechercher impérativement ?",
+          "q": "Quel bilan rénal est le plus pertinent à programmer pour ce patient ?",
           "c": [
-            "Une allergie aux sulfamides",
-            "Un antécédent personnel ou familial de cancer médullaire de la thyroïde, ou une néoplasie endocrinienne multiple de type 2",
-            "Une dyslipidémie traitée par statine",
-            "Une HbA1c supérieure à 7 %"
+            "Une glycémie à jeun seule, suffisante pour le suivi rénal",
+            "Une échographie thyroïdienne",
+            "Une créatinine avec estimation du DFG et recherche d'albuminurie (rapport albumine/créatinine urinaire)",
+            "Un électromyogramme des membres inférieurs"
           ],
-          "a": 1,
-          "e": "Le RCP de ces molécules contre-indique leur usage en cas d'antécédent personnel ou familial de cancer médullaire de la thyroïde et de néoplasie endocrinienne multiple de type 2. Ce point doit être recherché et documenté avant la prescription. (Vérifier le libellé exact dans le RCP.)",
-          "s": "RCP tirzépatide et RCP agonistes GLP-1 (ANSM)"
+          "a": 2,
+          "e": "Le suivi du diabète de type 2 comprend l'estimation du DFG et la recherche d'albuminurie au moins une fois par an. Une surveillance plus rapprochée est justifiée si le DFG est bas ou si l'albuminurie est élevée. Les seuils et la fréquence sont à vérifier dans le texte intégral.",
+          "s": "KDIGO 2022, diabète et maladie rénale chronique ; ADA Standards of Care in Diabetes 2026, complications rénales (à vérifier)"
         },
         {
-          "q": "Quelle précaution est utile lors de l'initiation d'un agoniste GLP-1 ou du tirzépatide chez cette patiente ?",
+          "q": "Quel est le principe pour l'objectif glycémique de ce patient âgé de 71 ans, HbA1c à 7,1 %, sans hypoglycémie ?",
           "c": [
-            "Augmenter immédiatement la dose maximale pour un effet rapide",
-            "Débuter à la dose initiale recommandée et augmenter progressivement ; prévenir des troubles digestifs et de la déshydratation",
-            "Associer systématiquement un sulfamide hypoglycémiant",
-            "Interrompre la metformine pendant 3 mois"
+            "Une cible HbA1c systématique de 5,5 % pour tous les patients",
+            "Ajouter une insuline basale d'emblée",
+            "Arrêter la metformine au-delà de 70 ans",
+            "Une cible individualisée, sans intensifier inutilement une glycémie déjà proche de l'objectif"
           ],
-          "a": 1,
-          "e": "La titration progressive limite les effets digestifs (nausées, vomissements, diarrhée), dont la déshydratation peut favoriser une insuffisance rénale fonctionnelle. Si un sulfamide est déjà associé, un ajustement de sa dose peut être nécessaire pour limiter le risque d'hypoglycémie. Les modalités exactes figurent dans les RCP.",
-          "s": "RCP tirzépatide et RCP agonistes GLP-1 (ANSM) ; ADA Standards of Care 2026"
+          "a": 3,
+          "e": "Chez le sujet âgé, l'objectif glycémique est individualisé selon l'espérance de vie, les comorbidités et le risque d'hypoglycémie. Une HbA1c proche de la cible ne justifie pas d'intensifier le traitement. La valeur cible précise est à vérifier dans le texte intégral.",
+          "s": "ADA Standards of Care in Diabetes 2026, personnes âgées (à vérifier dans le texte intégral) ; HAS 2024"
         }
       ]
     }
   ],
   "quiz": [
     {
-      "q": "Quelle cible d'HbA1c est généralement proposée à un adulte diabétique de type 2 non enceinte, en l'absence de contre-indication ?",
-      "c": ["Inférieure à 6,5 %", "Environ 7 % (individualisée)", "Inférieure à 8 %", "Inférieure à 9 %"],
-      "a": 1,
-      "e": "La cible classique est proche de 7 %, à individualiser selon l'âge, les comorbidités et le risque d'hypoglycémie (ADA 2026, à vérifier dans le texte intégral).",
-      "s": "ADA Standards of Care in Diabetes 2026 (objectifs glycémiques)"
+      "q": "Un patient sous insuline présente une glycémie capillaire à 0,62 g/L. Quelle classe d'hypoglycémie cela représente-t-il selon la classification internationale ?",
+      "c": [
+        "Niveau 1 (glycémie inférieure à 0,70 g/L et supérieure ou égale à 0,54 g/L)",
+        "Niveau 2 (glycémie inférieure à 0,54 g/L)",
+        "Niveau 3 (événement grave avec altération de l'état de conscience)",
+        "Ce n'est pas une hypoglycémie"
+      ],
+      "a": 0,
+      "e": "La classification internationale définit le niveau 1 par une glycémie inférieure à 0,70 g/L (3,9 mmol/L) et supérieure ou égale à 0,54 g/L (3,0 mmol/L). Le niveau 2 correspond à une glycémie inférieure à 0,54 g/L.",
+      "s": "Classification internationale des hypoglycémies (consensus 2017), reprise dans les ADA Standards of Care 2026"
     },
     {
-      "q": "Chez un patient diabétique de type 2 avec maladie cardiovasculaire athéromateuse établie, quel choix est recommandé pour le traitement de deuxième intention, indépendamment de l'HbA1c ?",
+      "q": "Quand la fructosamine est-elle plus utile que l'HbA1c pour suivre la glycémie moyenne ?",
       "c": [
-        "Un sulfamide hypoglycémiant",
-        "Une glinide à chaque repas",
-        "Un agent à bénéfice cardiovasculaire démontré (agoniste GLP-1 ou iSGLT2)",
-        "Une insuline rapide systématique"
+        "Pour remplacer l'HbA1c dans le suivi de routine de tout patient diabétique",
+        "Pour dépister un diabète de type 1",
+        "Pour mesurer la sévérité d'une néphropathie",
+        "En cas d'anémie hémolytique, d'hémoglobinopathie ou de transfusion récente, où l'HbA1c est peu fiable"
+      ],
+      "a": 3,
+      "e": "L'HbA1c peut être faussée par des situations modifiant la durée de vie des globules rouges. La fructosamine, qui reflète la glycémie des deux à trois dernières semaines, peut alors être utilisée en complément. Ses modalités d'interprétation sont à vérifier dans le texte intégral.",
+      "s": "ADA Standards of Care in Diabetes 2026, surveillance glycémique (à vérifier dans le texte intégral)"
+    },
+    {
+      "q": "Une patiente diabétique de type 2 sous metformine présente un DFG estimé à 38 mL/min/1,73 m². Quelle conduite est la plus appropriée ?",
+      "c": [
+        "Doubler la dose de metformine pour compenser la baisse de la fonction rénale",
+        "Arrêter systématiquement la metformine dès que le DFG passe sous 60",
+        "Ne pas initier la metformine à ce niveau de DFG, réévaluer le traitement en cours et réduire la dose si besoin, avec contre-indication sous 30 mL/min/1,73 m²",
+        "Remplacer la metformine par un sulfamide sans autre considération"
       ],
       "a": 2,
-      "e": "Les recommandations ADA 2026 privilégient un agoniste GLP-1 ou un iSGLT2 à bénéfice cardiovasculaire démontré chez ces patients, indépendamment de la HbA1c.",
-      "s": "ADA Standards of Care in Diabetes 2026 (maladie cardiovasculaire)"
+      "e": "Entre 30 et 45 mL/min/1,73 m², la metformine ne doit pas être initiée et le traitement en cours doit être réévalué avec réduction de dose si nécessaire. Elle est contre-indiquée en dessous de 30 mL/min/1,73 m². Les modalités exactes sont à vérifier dans le RCP.",
+      "s": "RCP metformine (ANSM), à vérifier ; KDIGO 2022, diabète et maladie rénale chronique"
     },
     {
-      "q": "Quelle définition correspond à une hypoglycémie de niveau 1 selon la classification internationale ?",
+      "q": "Un patient traité par insuline basale doit être à jeun pour une coloscopie demain matin. Quelle conduite est la plus pertinente ?",
       "c": [
-        "Glycémie inférieure à 54 mg/dL (3,0 mmol/L)",
-        "Glycémie inférieure à 70 mg/dL (3,9 mmol/L) sans signe de gravité",
-        "Glycémie inférieure à 100 mg/dL (5,5 mmol/L)",
-        "Glycémie inférieure à 40 mg/dL (2,2 mmol/L) seulement"
+        "Adapter la dose d'insuline basale sur avis spécialisé, ne pas l'arrêter complètement, maintenir l'hydratation et surveiller la glycémie",
+        "Arrêter toute insuline pendant 48 heures",
+        "Doubler la dose d'insuline basale par précaution",
+        "Ne rien modifier et ne pas contrôler la glycémie pendant le jeûne"
       ],
-      "a": 1,
-      "e": "Le niveau 1 correspond à une glycémie inférieure à 70 mg/dL (3,9 mmol/L) et au moins 54 mg/dL. Le niveau 2 est inférieur à 54 mg/dL (3,0 mmol/L), le niveau 3 étant un événement grave avec altération de l'état de conscience ou besoin d'aide.",
-      "s": "ADA Standards of Care in Diabetes 2026 (hypoglycémies, classification internationale)"
+      "a": 0,
+      "e": "Le jeûne prolongé expose au risque d'hypoglycémie. Une insuline basale ne doit généralement pas être arrêtée complètement mais réduite selon des règles à vérifier dans le texte intégral, avec surveillance glycémique rapprochée.",
+      "s": "ADA Standards of Care in Diabetes 2026, soins en situation de jeûne (à vérifier dans le texte intégral)"
     },
     {
-      "q": "À quelle fréquence un examen complet des pieds (recherche de neuropathie et d'artériopathie) est-il recommandé chez un adulte diabétique de type 2 ?",
+      "q": "Quel examen permet le dépistage de la rétinopathie diabétique en soins primaires ?",
       "c": [
-        "Jamais, sauf plaie visible",
-        "Tous les 5 ans",
-        "Au moins une fois par an",
-        "Uniquement lors d'une hospitalisation"
+        "Photographie du fond d'œil (rétinographie) avec interprétation par un professionnel formé",
+        "Mesure de la tension oculaire seule",
+        "Scanner cérébral",
+        "Test de la vision des couleurs"
       ],
-      "a": 2,
-      "e": "Un examen annuel des pieds est recommandé chez tous les patients diabétiques, avec un dépistage plus fréquent en cas de facteurs de risque.",
-      "s": "ADA Standards of Care in Diabetes 2026 (pied diabétique)"
-    },
-    {
-      "q": "Quel dépistage de la néphropathie diabétique doit être réalisé au moins une fois par an chez le diabétique de type 2 ?",
-      "c": [
-        "Une glycémie à jeun seule",
-        "Une radiographie des reins",
-        "Le DFG (créatinine) et le rapport albumine/créatinine urinaire",
-        "Une mesure de la pression veineuse centrale"
-      ],
-      "a": 2,
-      "e": "Le dépistage combine le DFG estimé à partir de la créatinine sérique et l'albuminurie (rapport albumine/créatinine urinaire), au moins annuellement, selon les recommandations.",
-      "s": "ADA Standards of Care in Diabetes 2026 ; KDIGO 2022 (maladie rénale diabétique)"
+      "a": 0,
+      "e": "Le dépistage repose sur l'examen du fond d'œil, idéalement par rétinographie avec interprétation par un professionnel formé. La périodicité dépend du stade et du contexte, à vérifier dans le texte intégral.",
+      "s": "ADA Standards of Care in Diabetes 2026, rétinopathie (à vérifier dans le texte intégral) ; HAS, recommandations sur le diabète de type 2"
     }
   ]
 }

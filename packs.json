@@ -1690,6 +1690,166 @@
           "s": "ADA Standards of Care in Diabetes 2026 ; KDIGO 2022 (maladie rénale diabétique)"
         }
       ]
+    },
+    {
+      "format": "diabetetrainer-pack",
+      "version": 1,
+      "id": "pack-2026-12-11",
+      "titre": "Pack 12 : dépistage psychosocial, vaccination et bilan annuel",
+      "date": "2026-12-11",
+      "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
+      "cas": [
+        {
+          "id": "pack-2026-12-11c1",
+          "titre": "Femme de 54 ans, DT2, humeur basse et observance irrégulière",
+          "niveau": "Intermédiaire",
+          "enonce": "Femme de 54 ans, DT2 diagnostiqué il y a 6 ans, traitée par metformine 2 g/j et sitagliptine 100 mg/j. HbA1c à 8,4 %. Elle décrit un manque d'élan depuis plusieurs mois, un sommeil perturbé, des oublis fréquents de la metformine et une perte de poids de 4 kg en trois mois. Elle dit : « je n'y arrive plus ». Elle ne rapporte pas d'idées suicidaires à ce stade. Le cas est fictif.",
+          "questions": [
+            {
+              "q": "Quelle est la première démarche la plus pertinente devant ce tableau ?",
+              "c": [
+                "Modifier immédiatement le traitement antidiabétique sans autre évaluation",
+                "Dépister les symptômes dépressifs par un questionnaire court (PHQ-2, puis PHQ-9 si positif) et explorer le risque suicidaire",
+                "Adresser en urgence en psychiatrie sans aucune évaluation en consultation",
+                "Attendre la prochaine HbA1c avant tout autre geste"
+              ],
+              "a": 1,
+              "e": "Le dépistage de la dépression fait partie du suivi psychosocial du diabète et doit être répété au fil du suivi. Un PHQ-2 positif (score ≥ 3) justifie un PHQ-9 et l'évaluation du risque suicidaire. Les seuils précis et la conduite à tenir sont à vérifier dans le texte intégral.",
+              "s": "ADA Standards of Care in Diabetes 2026, soins psychosociaux (à vérifier dans le texte intégral)"
+            },
+            {
+              "q": "Le PHQ-2 est positif (score 4) et le PHQ-9 confirme un épisode dépressif d'intensité modérée. Quelle attitude est la plus appropriée en médecine générale ?",
+              "c": [
+                "Ne rien proposer, la dépression ne concerne pas la prise en charge du diabète",
+                "Proposer une prise en charge adaptée (psychothérapie et/ou traitement antidépresseur selon la sévérité), avec coordination avec un psychiatre si besoin",
+                "Prescrire directement une insuline pour améliorer l'humeur",
+                "Arrêter la metformine car elle favorise la dépression"
+              ],
+              "a": 1,
+              "e": "Une dépression comorbide doit être traitée. Le choix du traitement tient compte de la sévérité, des interactions médicamenteuses, des effets sur le poids et du risque suicidaire. Les modalités sont à vérifier dans le texte intégral.",
+              "s": "HAS, recommandations sur la prise en charge de la dépression de l'adulte (à vérifier dans le texte intégral) ; ADA Standards of Care 2026"
+            },
+            {
+              "q": "Concernant la metformine prise au long cours chez cette patiente, quel point est pertinent ?",
+              "c": [
+                "La metformine n'a aucun effet sur la vitamine B12",
+                "Il faut arrêter la metformine dès que la glycémie est normale",
+                "Un traitement prolongé justifie un dosage périodique de la vitamine B12, notamment si des symptômes neurologiques ou une anémie apparaissent",
+                "La sitagliptine provoque systématiquement une carence en vitamine B12"
+              ],
+              "a": 2,
+              "e": "La metformine au long cours peut diminuer l'absorption de la vitamine B12. Un dosage périodique est recommandé, la fréquence exacte étant à vérifier dans le texte intégral et le RCP.",
+              "s": "ADA Standards of Care in Diabetes 2026 ; RCP metformine (ANSM), à vérifier"
+            }
+          ]
+        },
+        {
+          "id": "pack-2026-12-11c2",
+          "titre": "Homme de 71 ans, DT2 stable, bilan annuel et vaccination",
+          "niveau": "Débutant",
+          "enonce": "Homme de 71 ans, DT2 depuis 12 ans, traité par metformine seule. HbA1c à 7,1 %. Aucune hypoglycémie rapportée. Il vient pour le bilan annuel et demande quelles vaccinations sont utiles. Pas de maladie rénale connue, mais un DFG à 62 mL/min/1,73 m² et une albuminurie non mesurée depuis deux ans. Le cas est fictif.",
+          "questions": [
+            {
+              "q": "Quelle vaccination est recommandée chaque année chez un adulte diabétique ?",
+              "c": [
+                "Vaccination antigrippale annuelle",
+                "Aucune, le diabète ne modifie pas l'indication vaccinale",
+                "Vaccination contre la varicelle, une seule fois dans la vie",
+                "Vaccination contre la coqueluche tous les dix ans uniquement"
+              ],
+              "a": 0,
+              "e": "Le diabète fait partie des situations à risque de complications de la grippe, et la vaccination antigrippale est recommandée chaque année. Le calendrier vaccinal en vigueur précise les autres indications, à vérifier dans le texte intégral.",
+              "s": "HAS, calendrier des vaccinations en vigueur (à vérifier dans le texte intégral) ; ADA Standards of Care 2026 (immunisation)"
+            },
+            {
+              "q": "Quel bilan rénal est le plus pertinent à programmer pour ce patient ?",
+              "c": [
+                "Une glycémie à jeun seule, suffisante pour le suivi rénal",
+                "Une échographie thyroïdienne",
+                "Une créatinine avec estimation du DFG et recherche d'albuminurie (rapport albumine/créatinine urinaire)",
+                "Un électromyogramme des membres inférieurs"
+              ],
+              "a": 2,
+              "e": "Le suivi du diabète de type 2 comprend l'estimation du DFG et la recherche d'albuminurie au moins une fois par an. Une surveillance plus rapprochée est justifiée si le DFG est bas ou si l'albuminurie est élevée. Les seuils et la fréquence sont à vérifier dans le texte intégral.",
+              "s": "KDIGO 2022, diabète et maladie rénale chronique ; ADA Standards of Care in Diabetes 2026, complications rénales (à vérifier)"
+            },
+            {
+              "q": "Quel est le principe pour l'objectif glycémique de ce patient âgé de 71 ans, HbA1c à 7,1 %, sans hypoglycémie ?",
+              "c": [
+                "Une cible HbA1c systématique de 5,5 % pour tous les patients",
+                "Ajouter une insuline basale d'emblée",
+                "Arrêter la metformine au-delà de 70 ans",
+                "Une cible individualisée, sans intensifier inutilement une glycémie déjà proche de l'objectif"
+              ],
+              "a": 3,
+              "e": "Chez le sujet âgé, l'objectif glycémique est individualisé selon l'espérance de vie, les comorbidités et le risque d'hypoglycémie. Une HbA1c proche de la cible ne justifie pas d'intensifier le traitement. La valeur cible précise est à vérifier dans le texte intégral.",
+              "s": "ADA Standards of Care in Diabetes 2026, personnes âgées (à vérifier dans le texte intégral) ; HAS 2024"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Un patient sous insuline présente une glycémie capillaire à 0,62 g/L. Quelle classe d'hypoglycémie cela représente-t-il selon la classification internationale ?",
+          "c": [
+            "Niveau 1 (glycémie inférieure à 0,70 g/L et supérieure ou égale à 0,54 g/L)",
+            "Niveau 2 (glycémie inférieure à 0,54 g/L)",
+            "Niveau 3 (événement grave avec altération de l'état de conscience)",
+            "Ce n'est pas une hypoglycémie"
+          ],
+          "a": 0,
+          "e": "La classification internationale définit le niveau 1 par une glycémie inférieure à 0,70 g/L (3,9 mmol/L) et supérieure ou égale à 0,54 g/L (3,0 mmol/L). Le niveau 2 correspond à une glycémie inférieure à 0,54 g/L.",
+          "s": "Classification internationale des hypoglycémies (consensus 2017), reprise dans les ADA Standards of Care 2026"
+        },
+        {
+          "q": "Quand la fructosamine est-elle plus utile que l'HbA1c pour suivre la glycémie moyenne ?",
+          "c": [
+            "Pour remplacer l'HbA1c dans le suivi de routine de tout patient diabétique",
+            "Pour dépister un diabète de type 1",
+            "Pour mesurer la sévérité d'une néphropathie",
+            "En cas d'anémie hémolytique, d'hémoglobinopathie ou de transfusion récente, où l'HbA1c est peu fiable"
+          ],
+          "a": 3,
+          "e": "L'HbA1c peut être faussée par des situations modifiant la durée de vie des globules rouges. La fructosamine, qui reflète la glycémie des deux à trois dernières semaines, peut alors être utilisée en complément. Ses modalités d'interprétation sont à vérifier dans le texte intégral.",
+          "s": "ADA Standards of Care in Diabetes 2026, surveillance glycémique (à vérifier dans le texte intégral)"
+        },
+        {
+          "q": "Une patiente diabétique de type 2 sous metformine présente un DFG estimé à 38 mL/min/1,73 m². Quelle conduite est la plus appropriée ?",
+          "c": [
+            "Doubler la dose de metformine pour compenser la baisse de la fonction rénale",
+            "Arrêter systématiquement la metformine dès que le DFG passe sous 60",
+            "Ne pas initier la metformine à ce niveau de DFG, réévaluer le traitement en cours et réduire la dose si besoin, avec contre-indication sous 30 mL/min/1,73 m²",
+            "Remplacer la metformine par un sulfamide sans autre considération"
+          ],
+          "a": 2,
+          "e": "Entre 30 et 45 mL/min/1,73 m², la metformine ne doit pas être initiée et le traitement en cours doit être réévalué avec réduction de dose si nécessaire. Elle est contre-indiquée en dessous de 30 mL/min/1,73 m². Les modalités exactes sont à vérifier dans le RCP.",
+          "s": "RCP metformine (ANSM), à vérifier ; KDIGO 2022, diabète et maladie rénale chronique"
+        },
+        {
+          "q": "Un patient traité par insuline basale doit être à jeun pour une coloscopie demain matin. Quelle conduite est la plus pertinente ?",
+          "c": [
+            "Adapter la dose d'insuline basale sur avis spécialisé, ne pas l'arrêter complètement, maintenir l'hydratation et surveiller la glycémie",
+            "Arrêter toute insuline pendant 48 heures",
+            "Doubler la dose d'insuline basale par précaution",
+            "Ne rien modifier et ne pas contrôler la glycémie pendant le jeûne"
+          ],
+          "a": 0,
+          "e": "Le jeûne prolongé expose au risque d'hypoglycémie. Une insuline basale ne doit généralement pas être arrêtée complètement mais réduite selon des règles à vérifier dans le texte intégral, avec surveillance glycémique rapprochée.",
+          "s": "ADA Standards of Care in Diabetes 2026, soins en situation de jeûne (à vérifier dans le texte intégral)"
+        },
+        {
+          "q": "Quel examen permet le dépistage de la rétinopathie diabétique en soins primaires ?",
+          "c": [
+            "Photographie du fond d'œil (rétinographie) avec interprétation par un professionnel formé",
+            "Mesure de la tension oculaire seule",
+            "Scanner cérébral",
+            "Test de la vision des couleurs"
+          ],
+          "a": 0,
+          "e": "Le dépistage repose sur l'examen du fond d'œil, idéalement par rétinographie avec interprétation par un professionnel formé. La périodicité dépend du stade et du contexte, à vérifier dans le texte intégral.",
+          "s": "ADA Standards of Care in Diabetes 2026, rétinopathie (à vérifier dans le texte intégral) ; HAS, recommandations sur le diabète de type 2"
+        }
+      ]
     }
   ]
 }
