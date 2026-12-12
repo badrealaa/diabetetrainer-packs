@@ -1,0 +1,160 @@
+{
+  "format": "diabetetrainer-pack",
+  "version": 1,
+  "id": "pack-2026-12-12",
+  "titre": "Pack 13 : jeûne du Ramadan et hyperglycémie sous corticoïdes",
+  "date": "2026-12-12",
+  "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
+  "cas": [
+    {
+      "id": "pack-2026-12-12c1",
+      "titre": "Homme de 57 ans, DT2 sous metformine et gliclazide, souhaite jeûner",
+      "niveau": "Contexte de soins primaires",
+      "enonce": "Homme de 57 ans, DT2 depuis 8 ans, traité par metformine 1 g matin et soir et gliclazide à libération modifiée 60 mg le matin. HbA1c à 7,3 %, DFG à 78 mL/min/1,73 m², pas d'antécédent cardiovasculaire, pas d'hypoglycémie sévère. Il consulte un mois et demi avant le Ramadan et souhaite jeûner comme chaque année. Il travaille sur un chantier en extérieur. Le cas est fictif.",
+      "questions": [
+        {
+          "q": "Quelle est la démarche la plus adaptée lors de cette consultation pré-Ramadan ?",
+          "c": [
+            "Interdire le jeûne à tout patient diabétique de type 2",
+            "Évaluer le risque individuel lié au jeûne (traitement, hypoglycémies, complications, activité physique), éduquer le patient et adapter le traitement avec lui",
+            "Autoriser le jeûne sans changer le traitement ni donner de consignes",
+            "Remplacer systématiquement tout le traitement par une insuline basale"
+          ],
+          "a": 1,
+          "e": "Les recommandations IDF-DAR proposent une consultation pré-Ramadan quelques semaines avant le jeûne (idéalement 6 à 8 semaines, à vérifier dans le texte intégral), avec stratification du risque (faible, modéré, élevé), éducation structurée (autosurveillance, signes d'hypoglycémie, hydratation) et adaptation thérapeutique. La décision de jeûner reste celle du patient, éclairée par l'avis médical. Ici, le sulfamide et le travail physique en extérieur augmentent le risque.",
+          "s": "IDF-DAR Diabetes and Ramadan Practical Guidelines 2021"
+        },
+        {
+          "q": "Comment adapter le gliclazide LM 60 mg pendant le Ramadan ?",
+          "c": [
+            "Le garder le matin au shour (sohour), à la même dose",
+            "Le prendre au ftour (iftar), en envisageant une réduction de dose si la glycémie est déjà bien contrôlée",
+            "Le doubler pour compenser le repas copieux du ftour",
+            "Le remplacer par du glibenclamide, plus maniable"
+          ],
+          "a": 1,
+          "e": "Pour un sulfamide en une prise par jour, IDF-DAR conseille de le prendre au repas de rupture du jeûne (ftour), avec une réduction de dose possible chez le patient bien équilibré. Les sulfamides de nouvelle génération (gliclazide) sont préférés au glibenclamide, plus hypoglycémiant. La metformine peut être poursuivie en répartissant la dose totale entre le ftour et le shour (modalités à vérifier dans le texte intégral).",
+          "s": "IDF-DAR Diabetes and Ramadan Practical Guidelines 2021"
+        },
+        {
+          "q": "Pendant le jeûne, dans quelle situation doit-il rompre le jeûne immédiatement ?",
+          "c": [
+            "Glycémie capillaire à 135 mg/dL (7,5 mmol/L) en fin d'après-midi",
+            "Glycémie capillaire inférieure à 70 mg/dL (3,9 mmol/L), ou supérieure à 300 mg/dL (16,7 mmol/L), ou symptômes d'hypoglycémie ou de déshydratation",
+            "Simple sensation de soif modérée en début d'après-midi",
+            "Jamais : l'autosurveillance glycémique rompt le jeûne"
+          ],
+          "a": 1,
+          "e": "IDF-DAR recommande de rompre le jeûne si la glycémie est < 70 mg/dL (3,9 mmol/L), > 300 mg/dL (16,7 mmol/L), ou en cas de symptômes d'hypoglycémie, de malaise ou de maladie aiguë. L'autosurveillance glycémique par piqûre au doigt ne rompt pas le jeûne et doit être encouragée, surtout sous sulfamide.",
+          "s": "IDF-DAR Diabetes and Ramadan Practical Guidelines 2021"
+        }
+      ]
+    },
+    {
+      "id": "pack-2026-12-12c2",
+      "titre": "Femme de 66 ans, DT2, hyperglycémie sous prednisone",
+      "niveau": "Médecine générale, suivi chronique et intercurrence aiguë",
+      "enonce": "Femme de 66 ans, DT2 traitée par metformine 1 g matin et soir, HbA1c à 6,9 %. Une pseudopolyarthrite rhizomélique vient d'être diagnostiquée et une prednisone à 20 mg/j en une prise le matin a été débutée il y a 5 jours. Ses glycémies capillaires à jeun sont entre 110 et 125 mg/dL, mais elle mesure 250 à 290 mg/dL en fin d'après-midi et avant le dîner. Elle n'a ni signe de déshydratation ni cétose. Le cas est fictif.",
+      "questions": [
+        {
+          "q": "Quel est le profil glycémique attendu sous prednisone en une prise matinale ?",
+          "c": [
+            "Une hyperglycémie surtout à jeun le matin, avec des glycémies normales l'après-midi",
+            "Une hyperglycémie prédominant l'après-midi et le soir, avec une glycémie à jeun souvent peu modifiée",
+            "Une hypoglycémie dans l'après-midi",
+            "Aucun effet glycémique à cette dose"
+          ],
+          "a": 1,
+          "e": "Une prise matinale de prednisone (corticoïde d'action intermédiaire) entraîne une hyperglycémie surtout post-prandiale, maximale l'après-midi et en soirée, qui s'estompe la nuit. La glycémie à jeun peut donc rester presque normale : surveiller les glycémies avant le déjeuner et avant le dîner (ou 2 heures après le déjeuner) plutôt que la seule glycémie à jeun.",
+          "s": "Joint British Diabetes Societies (JBDS), Management of hyperglycaemia and steroid (glucocorticoid) therapy ; ADA Standards of Care in Diabetes 2026, soins hospitaliers (à vérifier dans le texte intégral)"
+        },
+        {
+          "q": "Les glycémies restent au-dessus de 250 mg/dL l'après-midi malgré la metformine. Quelle option est la plus logique si une insuline est nécessaire ?",
+          "c": [
+            "Insuline basale analogue (glargine) injectée au coucher",
+            "Insuline NPH le matin, en même temps que la prednisone, à dose adaptée à la dose de corticoïde et au poids",
+            "Insuline rapide le soir au coucher seulement",
+            "Aucune insuline : attendre l'HbA1c dans 3 mois"
+          ],
+          "a": 1,
+          "e": "Le pic d'action de l'insuline NPH, injectée le matin avec la prednisone, coïncide avec l'hyperglycémie de l'après-midi. Les recommandations proposent une dose initiale calculée selon le poids et la dose de corticoïde, puis une titration sur les glycémies de l'après-midi (algorithme précis à vérifier dans le texte intégral). Une basale au coucher expose à des hypoglycémies nocturnes et matinales.",
+          "s": "Joint British Diabetes Societies (JBDS), Management of hyperglycaemia and steroid (glucocorticoid) therapy ; ADA Standards of Care in Diabetes 2026, soins hospitaliers (à vérifier dans le texte intégral)"
+        },
+        {
+          "q": "La prednisone est diminuée progressivement sur plusieurs semaines. Que faire de l'insuline NPH ?",
+          "c": [
+            "La garder à dose fixe jusqu'à l'arrêt complet de la corticothérapie",
+            "La réduire parallèlement à la décroissance des corticoïdes, en suivant les glycémies, pour éviter les hypoglycémies",
+            "L'augmenter à chaque palier de décroissance",
+            "L'arrêter dès le premier palier, sans surveillance"
+          ],
+          "a": 1,
+          "e": "Les besoins en insuline baissent avec la dose de corticoïde : la dose de NPH doit être réduite à chaque palier, guidée par l'autosurveillance, afin d'éviter des hypoglycémies, surtout chez la personne âgée. Prévenir la patiente et planifier la surveillance à chaque modification de la corticothérapie.",
+          "s": "Joint British Diabetes Societies (JBDS), Management of hyperglycaemia and steroid (glucocorticoid) therapy (à vérifier dans le texte intégral)"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Patient sous dapagliflozine qui souhaite jeûner pendant le Ramadan. Quel conseil est le plus adapté ?",
+      "c": [
+        "Arrêter définitivement l'iSGLT2 avant tout jeûne",
+        "Prendre l'iSGLT2 au ftour, assurer une hydratation suffisante entre ftour et shour, et rester prudent chez les sujets âgés, sous diurétiques ou exposés à la chaleur",
+        "Le prendre au shour juste avant une journée de travail physique à la chaleur",
+        "Doubler la dose pour compenser l'absence de prise diurne"
+      ],
+      "a": 1,
+      "e": "Les iSGLT2 exposent au risque de déshydratation et d'hypotension pendant le jeûne. IDF-DAR conseille une prise au ftour, une bonne hydratation nocturne et une vigilance accrue chez les patients à risque de déplétion volémique. Le risque d'hypoglycémie est faible en monothérapie.",
+      "s": "IDF-DAR Diabetes and Ramadan Practical Guidelines 2021"
+    },
+    {
+      "q": "Chez un patient sous prednisone le matin, quelle mesure isolée risque le plus de méconnaître une hyperglycémie cortico-induite ?",
+      "c": [
+        "La glycémie capillaire avant le dîner",
+        "La glycémie capillaire 2 heures après le déjeuner",
+        "La glycémie à jeun du matin",
+        "La glycémie capillaire en milieu d'après-midi"
+      ],
+      "a": 2,
+      "e": "L'effet hyperglycémiant d'une prise matinale de prednisone est maximal l'après-midi et s'atténue la nuit : la glycémie à jeun peut rester normale alors que les glycémies de l'après-midi sont très élevées.",
+      "s": "Joint British Diabetes Societies (JBDS), Management of hyperglycaemia and steroid (glucocorticoid) therapy (à vérifier dans le texte intégral)"
+    },
+    {
+      "q": "Parmi ces patientes et patients, lequel relève de la catégorie de risque la plus élevée pour le jeûne du Ramadan ?",
+      "c": [
+        "Homme de 50 ans, DT2 sous metformine seule, HbA1c à 6,8 %",
+        "Femme enceinte ayant un diabète traité par insuline",
+        "Femme de 45 ans, DT2 sous metformine et iDPP-4, sans complication",
+        "Homme de 60 ans, DT2 sous metformine et agoniste du GLP-1, bien équilibré"
+      ],
+      "a": 1,
+      "e": "La grossesse chez une femme diabétique fait partie des situations à très haut risque pour lesquelles le jeûne est déconseillé, comme le diabète de type 1, une hypoglycémie sévère récente ou une insuffisance rénale chronique avancée. Les traitements à faible risque hypoglycémique (metformine, iDPP-4, agoniste du GLP-1) placent plutôt le patient en risque faible ou modéré.",
+      "s": "IDF-DAR Diabetes and Ramadan Practical Guidelines 2021"
+    },
+    {
+      "q": "Un agoniste du récepteur du GLP-1 est envisagé chez un patient qui jeûnera pendant le Ramadan. Quelle attitude est la plus prudente ?",
+      "c": [
+        "Le débuter le premier jour du Ramadan",
+        "Le débuter plusieurs semaines avant le Ramadan, pour que la titration et les effets digestifs soient passés au début du jeûne",
+        "Il est contre-indiqué de façon absolue pendant le jeûne",
+        "L'associer à un doublement de la dose de sulfamide"
+      ],
+      "a": 1,
+      "e": "Les agonistes du GLP-1 ont un faible risque hypoglycémique et peuvent être poursuivis pendant le jeûne, mais nausées et vomissements en début de traitement aggravent le risque de déshydratation. IDF-DAR conseille de les débuter suffisamment tôt avant le Ramadan (délai exact à vérifier dans le texte intégral).",
+      "s": "IDF-DAR Diabetes and Ramadan Practical Guidelines 2021"
+    },
+    {
+      "q": "Patient sous insuline glargine une fois par jour qui jeûne pendant le Ramadan. Quelle adaptation est généralement proposée ?",
+      "c": [
+        "Augmenter la dose de 30 % et l'injecter le matin",
+        "Injecter l'insuline basale au ftour et réduire la dose, de l'ordre de 15 à 30 %, puis titrer selon l'autosurveillance",
+        "Arrêter l'insuline pendant tout le mois",
+        "Remplacer la glargine par une insuline rapide au shour"
+      ],
+      "a": 1,
+      "e": "IDF-DAR propose de prendre l'insuline basale au ftour et de réduire la dose (environ 15 à 30 %, à vérifier dans le texte intégral) pour limiter le risque d'hypoglycémie en fin de journée de jeûne, puis d'ajuster sur les glycémies capillaires.",
+      "s": "IDF-DAR Diabetes and Ramadan Practical Guidelines 2021"
+    }
+  ]
+}
