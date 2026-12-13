@@ -1,160 +1,160 @@
 {
   "format": "diabetetrainer-pack",
   "version": 1,
-  "id": "pack-2026-12-12",
-  "titre": "Pack 13 : jeûne du Ramadan et hyperglycémie sous corticoïdes",
-  "date": "2026-12-12",
+  "id": "pack-2026-12-13",
+  "titre": "Pack 14 : diabète auto-immun de l'adulte (LADA) et état hyperglycémique hyperosmolaire",
+  "date": "2026-12-13",
   "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
   "cas": [
     {
-      "id": "pack-2026-12-12c1",
-      "titre": "Homme de 57 ans, DT2 sous metformine et gliclazide, souhaite jeûner",
-      "niveau": "Contexte de soins primaires",
-      "enonce": "Homme de 57 ans, DT2 depuis 8 ans, traité par metformine 1 g matin et soir et gliclazide à libération modifiée 60 mg le matin. HbA1c à 7,3 %, DFG à 78 mL/min/1,73 m², pas d'antécédent cardiovasculaire, pas d'hypoglycémie sévère. Il consulte un mois et demi avant le Ramadan et souhaite jeûner comme chaque année. Il travaille sur un chantier en extérieur. Le cas est fictif.",
+      "id": "pack-2026-12-13c1",
+      "titre": "Homme de 42 ans, « DT2 » mince, échec rapide des antidiabétiques oraux",
+      "niveau": "Diagnostic et classification",
+      "enonce": "Homme de 42 ans, IMC 22 kg/m², étiqueté diabétique de type 2 il y a 18 mois (HbA1c initiale 7,6 %). Sous metformine 1 g matin et soir puis ajout de gliclazide LM, l'HbA1c remonte à 9,4 %. Il a perdu 5 kg en 3 mois sans régime, signale soif et polyurie. Antécédent personnel de thyroïdite d'Hashimoto. Pas de signe clinique d'insulinorésistance, bandelette urinaire : cétonurie à une croix. DFG 95 mL/min/1,73 m². Le cas est fictif.",
       "questions": [
         {
-          "q": "Quelle est la démarche la plus adaptée lors de cette consultation pré-Ramadan ?",
+          "q": "Quel élément du tableau doit faire remettre en question le diagnostic de diabète de type 2 ?",
           "c": [
-            "Interdire le jeûne à tout patient diabétique de type 2",
-            "Évaluer le risque individuel lié au jeûne (traitement, hypoglycémies, complications, activité physique), éduquer le patient et adapter le traitement avec lui",
-            "Autoriser le jeûne sans changer le traitement ni donner de consignes",
-            "Remplacer systématiquement tout le traitement par une insuline basale"
+            "L'âge supérieur à 40 ans",
+            "L'association d'un IMC normal, d'un échec rapide des traitements oraux, d'une perte de poids, d'une cétonurie et d'une maladie auto-immune personnelle",
+            "Une HbA1c initiale à 7,6 %",
+            "La prise de metformine à 2 g par jour"
           ],
           "a": 1,
-          "e": "Les recommandations IDF-DAR proposent une consultation pré-Ramadan quelques semaines avant le jeûne (idéalement 6 à 8 semaines, à vérifier dans le texte intégral), avec stratification du risque (faible, modéré, élevé), éducation structurée (autosurveillance, signes d'hypoglycémie, hydratation) et adaptation thérapeutique. La décision de jeûner reste celle du patient, éclairée par l'avis médical. Ici, le sulfamide et le travail physique en extérieur augmentent le risque.",
-          "s": "IDF-DAR Diabetes and Ramadan Practical Guidelines 2021"
+          "e": "Les Standards ADA rappellent que le diabète de type 1 peut survenir à tout âge et qu'une forme auto-immune d'évolution lente (souvent appelée LADA) est fréquemment classée à tort comme un type 2. Les signaux d'alerte : poids normal ou bas, absence de syndrome métabolique, perte de poids, cétose, échec rapide des antidiabétiques oraux, antécédents personnels ou familiaux d'auto-immunité (thyroïde, maladie cœliaque, etc.).",
+          "s": "ADA Standards of Care 2026, section 2 (Diagnosis and Classification of Diabetes)"
         },
         {
-          "q": "Comment adapter le gliclazide LM 60 mg pendant le Ramadan ?",
+          "q": "Quel examen faut-il demander en premier pour confirmer une origine auto-immune ?",
           "c": [
-            "Le garder le matin au shour (sohour), à la même dose",
-            "Le prendre au ftour (iftar), en envisageant une réduction de dose si la glycémie est déjà bien contrôlée",
-            "Le doubler pour compenser le repas copieux du ftour",
-            "Le remplacer par du glibenclamide, plus maniable"
+            "Le dosage des anticorps anti-GAD (GAD65), complété au besoin par d'autres auto-anticorps (IA-2, ZnT8)",
+            "Le peptide C seul, sans aucun auto-anticorps",
+            "Une échographie pancréatique",
+            "Une HGPO 75 g"
           ],
-          "a": 1,
-          "e": "Pour un sulfamide en une prise par jour, IDF-DAR conseille de le prendre au repas de rupture du jeûne (ftour), avec une réduction de dose possible chez le patient bien équilibré. Les sulfamides de nouvelle génération (gliclazide) sont préférés au glibenclamide, plus hypoglycémiant. La metformine peut être poursuivie en répartissant la dose totale entre le ftour et le shour (modalités à vérifier dans le texte intégral).",
-          "s": "IDF-DAR Diabetes and Ramadan Practical Guidelines 2021"
+          "a": 0,
+          "e": "Les anticorps anti-GAD sont les plus sensibles chez l'adulte et constituent le premier dosage recommandé ; si négatifs et que la suspicion persiste, on peut rechercher IA-2 et ZnT8. Le peptide C complète l'évaluation de la réserve insulinique, mais ne prouve pas l'auto-immunité. L'HGPO n'apporte rien ici : le diabète est déjà établi.",
+          "s": "ADA Standards of Care 2026, section 2 ; consensus ADA/EASD sur le diabète de type 1 de l'adulte (Holt et al., Diabetes Care 2021)"
         },
         {
-          "q": "Pendant le jeûne, dans quelle situation doit-il rompre le jeûne immédiatement ?",
+          "q": "Les anti-GAD reviennent fortement positifs et le peptide C est bas. Quelle conduite thérapeutique est la plus adaptée ?",
           "c": [
-            "Glycémie capillaire à 135 mg/dL (7,5 mmol/L) en fin d'après-midi",
-            "Glycémie capillaire inférieure à 70 mg/dL (3,9 mmol/L), ou supérieure à 300 mg/dL (16,7 mmol/L), ou symptômes d'hypoglycémie ou de déshydratation",
-            "Simple sensation de soif modérée en début d'après-midi",
-            "Jamais : l'autosurveillance glycémique rompt le jeûne"
+            "Ajouter un troisième antidiabétique oral et revoir dans 6 mois",
+            "Augmenter le gliclazide à la dose maximale",
+            "Instaurer une insulinothérapie (schéma basal-bolus le plus souvent), arrêter le sulfamide, éduquer à la gestion de l'insuline et à la cétose, et adresser au diabétologue",
+            "Prescrire un iSGLT2 seul en remplacement de tous les traitements"
           ],
-          "a": 1,
-          "e": "IDF-DAR recommande de rompre le jeûne si la glycémie est < 70 mg/dL (3,9 mmol/L), > 300 mg/dL (16,7 mmol/L), ou en cas de symptômes d'hypoglycémie, de malaise ou de maladie aiguë. L'autosurveillance glycémique par piqûre au doigt ne rompt pas le jeûne et doit être encouragée, surtout sous sulfamide.",
-          "s": "IDF-DAR Diabetes and Ramadan Practical Guidelines 2021"
+          "a": 2,
+          "e": "Avec une auto-immunité confirmée et une réserve insulinique faible, le patient doit être pris en charge comme un diabète de type 1 : insuline sans délai, éducation (adaptation des doses, hypoglycémie, cétones), dépistage des autres maladies auto-immunes. Le sulfamide épuise la cellule bêta et doit être arrêté. Les iSGLT2 exposent à l'acidocétose en cas de carence en insuline et ne sont pas indiqués ici. Le consensus LADA propose des seuils de peptide C pour orienter le traitement (environ < 0,3 nmol/L : traiter comme un type 1 ; zone intermédiaire jusqu'à environ 0,7 nmol/L) (seuils à vérifier dans le texte intégral).",
+          "s": "Consensus international sur la prise en charge du LADA (Buzzetti et al., Diabetes 2020) ; ADA Standards of Care 2026, section 9"
         }
       ]
     },
     {
-      "id": "pack-2026-12-12c2",
-      "titre": "Femme de 66 ans, DT2, hyperglycémie sous prednisone",
-      "niveau": "Médecine générale, suivi chronique et intercurrence aiguë",
-      "enonce": "Femme de 66 ans, DT2 traitée par metformine 1 g matin et soir, HbA1c à 6,9 %. Une pseudopolyarthrite rhizomélique vient d'être diagnostiquée et une prednisone à 20 mg/j en une prise le matin a été débutée il y a 5 jours. Ses glycémies capillaires à jeun sont entre 110 et 125 mg/dL, mais elle mesure 250 à 290 mg/dL en fin d'après-midi et avant le dîner. Elle n'a ni signe de déshydratation ni cétose. Le cas est fictif.",
+      "id": "pack-2026-12-13c2",
+      "titre": "Femme de 79 ans, confusion et déshydratation sous diurétique",
+      "niveau": "Urgence en soins primaires",
+      "enonce": "Femme de 79 ans, DT2 traité par metformine, hypertendue sous indapamide. Vit seule. Sa fille la trouve somnolente et confuse après 4 jours de toux fébrile ; elle buvait peu. Pouls 112/min, PA 98/60 mmHg, muqueuses sèches, pli cutané. Glycémie capillaire affichée « HI » (> 6 g/L), cétonémie capillaire 0,4 mmol/L. Le cas est fictif.",
       "questions": [
         {
-          "q": "Quel est le profil glycémique attendu sous prednisone en une prise matinale ?",
+          "q": "Quel diagnostic évoquer en priorité ?",
           "c": [
-            "Une hyperglycémie surtout à jeun le matin, avec des glycémies normales l'après-midi",
-            "Une hyperglycémie prédominant l'après-midi et le soir, avec une glycémie à jeun souvent peu modifiée",
-            "Une hypoglycémie dans l'après-midi",
-            "Aucun effet glycémique à cette dose"
+            "Une acidocétose diabétique sévère",
+            "Un état hyperglycémique hyperosmolaire déclenché par une infection et une déshydratation",
+            "Une hypoglycémie sévère",
+            "Une simple décompensation glycémique sans gravité"
           ],
           "a": 1,
-          "e": "Une prise matinale de prednisone (corticoïde d'action intermédiaire) entraîne une hyperglycémie surtout post-prandiale, maximale l'après-midi et en soirée, qui s'estompe la nuit. La glycémie à jeun peut donc rester presque normale : surveiller les glycémies avant le déjeuner et avant le dîner (ou 2 heures après le déjeuner) plutôt que la seule glycémie à jeun.",
-          "s": "Joint British Diabetes Societies (JBDS), Management of hyperglycaemia and steroid (glucocorticoid) therapy ; ADA Standards of Care in Diabetes 2026, soins hospitaliers (à vérifier dans le texte intégral)"
+          "e": "Sujet âgé DT2, hyperglycémie majeure, déshydratation profonde, troubles de la vigilance et cétonémie peu élevée : tableau typique d'état hyperglycémique hyperosmolaire (EHH). Les facteurs déclenchants classiques sont l'infection, l'apport hydrique insuffisant (sujet âgé, isolement, soif émoussée) et certains médicaments (diurétiques, corticoïdes). Le consensus 2024 retient notamment une glycémie ≥ 6 g/L (33,3 mmol/L), une osmolalité efficace > 300 mOsm/kg et l'absence de cétose ou d'acidose marquées (seuils détaillés à vérifier dans le texte intégral).",
+          "s": "Consensus ADA/EASD/JBDS/AACE/DTS sur les crises hyperglycémiques de l'adulte (Umpierrez et al., Diabetes Care 2024)"
         },
         {
-          "q": "Les glycémies restent au-dessus de 250 mg/dL l'après-midi malgré la metformine. Quelle option est la plus logique si une insuline est nécessaire ?",
+          "q": "Quelle est la conduite à tenir immédiate au cabinet ou à domicile ?",
           "c": [
-            "Insuline basale analogue (glargine) injectée au coucher",
-            "Insuline NPH le matin, en même temps que la prednisone, à dose adaptée à la dose de corticoïde et au poids",
-            "Insuline rapide le soir au coucher seulement",
-            "Aucune insuline : attendre l'HbA1c dans 3 mois"
+            "Faire une injection d'insuline rapide sous-cutanée et la laisser à domicile",
+            "Augmenter la metformine et revoir dans 48 heures",
+            "Organiser un transfert urgent à l'hôpital (SAMU/urgences) ; si possible, débuter une réhydratation par sérum salé isotonique, arrêter metformine et diurétique",
+            "Prescrire un antibiotique et une surveillance glycémique à domicile"
           ],
-          "a": 1,
-          "e": "Le pic d'action de l'insuline NPH, injectée le matin avec la prednisone, coïncide avec l'hyperglycémie de l'après-midi. Les recommandations proposent une dose initiale calculée selon le poids et la dose de corticoïde, puis une titration sur les glycémies de l'après-midi (algorithme précis à vérifier dans le texte intégral). Une basale au coucher expose à des hypoglycémies nocturnes et matinales.",
-          "s": "Joint British Diabetes Societies (JBDS), Management of hyperglycaemia and steroid (glucocorticoid) therapy ; ADA Standards of Care in Diabetes 2026, soins hospitaliers (à vérifier dans le texte intégral)"
+          "a": 2,
+          "e": "L'EHH est une urgence vitale (mortalité élevée chez le sujet âgé) qui relève d'une prise en charge hospitalière. La priorité thérapeutique est la réhydratation intraveineuse par soluté isotonique ; l'insuline IV n'est introduite qu'ensuite, à faible débit, une fois la réhydratation débutée et la kaliémie connue. Une insuline sous-cutanée isolée à domicile peut aggraver le collapsus. La metformine (risque d'acidose lactique en cas d'hypoperfusion et d'insuffisance rénale aiguë) et le diurétique sont suspendus.",
+          "s": "Consensus ADA/EASD/JBDS/AACE/DTS sur les crises hyperglycémiques de l'adulte (Umpierrez et al., Diabetes Care 2024) ; RCP metformine (ANSM)"
         },
         {
-          "q": "La prednisone est diminuée progressivement sur plusieurs semaines. Que faire de l'insuline NPH ?",
+          "q": "Pourquoi la correction de la glycémie et de l'osmolalité doit-elle être progressive à l'hôpital ?",
           "c": [
-            "La garder à dose fixe jusqu'à l'arrêt complet de la corticothérapie",
-            "La réduire parallèlement à la décroissance des corticoïdes, en suivant les glycémies, pour éviter les hypoglycémies",
-            "L'augmenter à chaque palier de décroissance",
-            "L'arrêter dès le premier palier, sans surveillance"
+            "Pour limiter le risque d'œdème cérébral et de troubles neurologiques liés à une baisse trop rapide de l'osmolalité",
+            "Parce que l'insuline est inefficace en cas de déshydratation",
+            "Pour éviter une hyperkaliémie liée à l'insuline",
+            "Parce que la glycémie remonte toujours après correction"
           ],
-          "a": 1,
-          "e": "Les besoins en insuline baissent avec la dose de corticoïde : la dose de NPH doit être réduite à chaque palier, guidée par l'autosurveillance, afin d'éviter des hypoglycémies, surtout chez la personne âgée. Prévenir la patiente et planifier la surveillance à chaque modification de la corticothérapie.",
-          "s": "Joint British Diabetes Societies (JBDS), Management of hyperglycaemia and steroid (glucocorticoid) therapy (à vérifier dans le texte intégral)"
+          "a": 0,
+          "e": "Une chute rapide de l'osmolalité expose à des déplacements hydriques intracérébraux (œdème cérébral, myélinolyse en cas de variations rapides de la natrémie). La correction est donc graduelle. Autres risques à surveiller : hypokaliémie (l'insuline fait entrer le potassium dans les cellules) et thromboses veineuses (prophylaxie anticoagulante habituellement proposée).",
+          "s": "Consensus ADA/EASD/JBDS/AACE/DTS sur les crises hyperglycémiques de l'adulte (Umpierrez et al., Diabetes Care 2024)"
         }
       ]
     }
   ],
   "quiz": [
     {
-      "q": "Patient sous dapagliflozine qui souhaite jeûner pendant le Ramadan. Quel conseil est le plus adapté ?",
+      "q": "Comment calcule-t-on l'osmolalité plasmatique efficace (en mOsm/kg) ?",
       "c": [
-        "Arrêter définitivement l'iSGLT2 avant tout jeûne",
-        "Prendre l'iSGLT2 au ftour, assurer une hydratation suffisante entre ftour et shour, et rester prudent chez les sujets âgés, sous diurétiques ou exposés à la chaleur",
-        "Le prendre au shour juste avant une journée de travail physique à la chaleur",
-        "Doubler la dose pour compenser l'absence de prise diurne"
+        "Natrémie + glycémie (mmol/L)",
+        "2 × natrémie (mmol/L) + glycémie (mmol/L)",
+        "2 × (natrémie + urée) (mmol/L)",
+        "Glycémie (mmol/L) × 2"
       ],
       "a": 1,
-      "e": "Les iSGLT2 exposent au risque de déshydratation et d'hypotension pendant le jeûne. IDF-DAR conseille une prise au ftour, une bonne hydratation nocturne et une vigilance accrue chez les patients à risque de déplétion volémique. Le risque d'hypoglycémie est faible en monothérapie.",
-      "s": "IDF-DAR Diabetes and Ramadan Practical Guidelines 2021"
+      "e": "Osmolalité efficace = 2 × Na (mmol/L) + glucose (mmol/L). L'urée diffuse librement et n'est pas « efficace » ; elle entre dans l'osmolalité totale. Pour convertir une glycémie en g/L vers mmol/L, multiplier par environ 5,55.",
+      "s": "Consensus ADA/EASD/JBDS/AACE/DTS sur les crises hyperglycémiques de l'adulte (Umpierrez et al., Diabetes Care 2024)"
     },
     {
-      "q": "Chez un patient sous prednisone le matin, quelle mesure isolée risque le plus de méconnaître une hyperglycémie cortico-induite ?",
+      "q": "Quelle différence principale distingue l'état hyperglycémique hyperosmolaire de l'acidocétose diabétique ?",
       "c": [
-        "La glycémie capillaire avant le dîner",
-        "La glycémie capillaire 2 heures après le déjeuner",
-        "La glycémie à jeun du matin",
-        "La glycémie capillaire en milieu d'après-midi"
+        "L'EHH s'accompagne toujours d'une glycémie normale",
+        "L'acidocétose ne survient jamais dans le diabète de type 2",
+        "Dans l'EHH, la carence en insuline est relative : cétose et acidose sont absentes ou modérées, alors que déshydratation et hyperosmolalité dominent",
+        "L'EHH se traite d'abord par bicarbonates"
       ],
       "a": 2,
-      "e": "L'effet hyperglycémiant d'une prise matinale de prednisone est maximal l'après-midi et s'atténue la nuit : la glycémie à jeun peut rester normale alors que les glycémies de l'après-midi sont très élevées.",
-      "s": "Joint British Diabetes Societies (JBDS), Management of hyperglycaemia and steroid (glucocorticoid) therapy (à vérifier dans le texte intégral)"
+      "e": "Dans l'EHH, l'insuline résiduelle suffit à freiner la cétogenèse, mais pas l'hyperglycémie : la diurèse osmotique prolongée entraîne une déshydratation majeure. L'acidocétose peut survenir dans le DT2 (infection, iSGLT2, carence insulinique) et des formes mixtes existent. Les bicarbonates ne font pas partie du traitement de l'EHH.",
+      "s": "Consensus ADA/EASD/JBDS/AACE/DTS sur les crises hyperglycémiques de l'adulte (Umpierrez et al., Diabetes Care 2024)"
     },
     {
-      "q": "Parmi ces patientes et patients, lequel relève de la catégorie de risque la plus élevée pour le jeûne du Ramadan ?",
+      "q": "Chez un adulte récemment diagnostiqué, quel tableau doit faire suspecter un diabète de type 1 plutôt qu'un type 2 ?",
       "c": [
-        "Homme de 50 ans, DT2 sous metformine seule, HbA1c à 6,8 %",
-        "Femme enceinte ayant un diabète traité par insuline",
-        "Femme de 45 ans, DT2 sous metformine et iDPP-4, sans complication",
-        "Homme de 60 ans, DT2 sous metformine et agoniste du GLP-1, bien équilibré"
+        "Surpoids abdominal, hypertension et hypertriglycéridémie",
+        "Découverte fortuite d'une HbA1c à 6,7 % lors d'un bilan systématique",
+        "Antécédents familiaux de DT2 au premier degré",
+        "Perte de poids involontaire, cétose, hyperglycémie rapidement progressive et IMC normal"
       ],
-      "a": 1,
-      "e": "La grossesse chez une femme diabétique fait partie des situations à très haut risque pour lesquelles le jeûne est déconseillé, comme le diabète de type 1, une hypoglycémie sévère récente ou une insuffisance rénale chronique avancée. Les traitements à faible risque hypoglycémique (metformine, iDPP-4, agoniste du GLP-1) placent plutôt le patient en risque faible ou modéré.",
-      "s": "IDF-DAR Diabetes and Ramadan Practical Guidelines 2021"
+      "a": 3,
+      "e": "Perte de poids, cétose, installation rapide, IMC bas ou normal, maladie auto-immune personnelle ou familiale orientent vers un type 1 (y compris chez l'adulte de plus de 35 ans). Le syndrome métabolique et une découverte fortuite modérée orientent plutôt vers un type 2. En cas de doute : auto-anticorps (anti-GAD d'abord) puis peptide C.",
+      "s": "ADA Standards of Care 2026, section 2 ; consensus ADA/EASD sur le diabète de type 1 de l'adulte (Holt et al., Diabetes Care 2021)"
     },
     {
-      "q": "Un agoniste du récepteur du GLP-1 est envisagé chez un patient qui jeûnera pendant le Ramadan. Quelle attitude est la plus prudente ?",
+      "q": "Chez un patient avec LADA confirmé (anti-GAD positifs), quelle classe d'antidiabétique oral est à éviter ?",
       "c": [
-        "Le débuter le premier jour du Ramadan",
-        "Le débuter plusieurs semaines avant le Ramadan, pour que la titration et les effets digestifs soient passés au début du jeûne",
-        "Il est contre-indiqué de façon absolue pendant le jeûne",
-        "L'associer à un doublement de la dose de sulfamide"
+        "Les sulfamides hypoglycémiants",
+        "La metformine",
+        "Les inhibiteurs de la DPP-4",
+        "Aucune, toutes les classes sont équivalentes"
       ],
-      "a": 1,
-      "e": "Les agonistes du GLP-1 ont un faible risque hypoglycémique et peuvent être poursuivis pendant le jeûne, mais nausées et vomissements en début de traitement aggravent le risque de déshydratation. IDF-DAR conseille de les débuter suffisamment tôt avant le Ramadan (délai exact à vérifier dans le texte intégral).",
-      "s": "IDF-DAR Diabetes and Ramadan Practical Guidelines 2021"
+      "a": 0,
+      "e": "Les sulfamides sont déconseillés dans le LADA : ils n'améliorent pas la préservation de la fonction bêta et pourraient accélérer la progression vers l'insulinodépendance, tout en exposant à l'hypoglycémie. La metformine peut se discuter chez un patient avec réserve insulinique conservée et insulinorésistance. Les iDPP-4 et agonistes GLP-1 ont été étudiés dans ce contexte (niveau de preuve limité, à vérifier dans le texte intégral).",
+      "s": "Consensus international sur la prise en charge du LADA (Buzzetti et al., Diabetes 2020)"
     },
     {
-      "q": "Patient sous insuline glargine une fois par jour qui jeûne pendant le Ramadan. Quelle adaptation est généralement proposée ?",
+      "q": "Chez une personne âgée diabétique de type 2, quelle mesure de prévention de l'état hyperglycémique hyperosmolaire est la plus pertinente en soins primaires ?",
       "c": [
-        "Augmenter la dose de 30 % et l'injecter le matin",
-        "Injecter l'insuline basale au ftour et réduire la dose, de l'ordre de 15 à 30 %, puis titrer selon l'autosurveillance",
-        "Arrêter l'insuline pendant tout le mois",
-        "Remplacer la glargine par une insuline rapide au shour"
+        "Arrêter définitivement tout antidiabétique après 75 ans",
+        "Prescrire systématiquement des bicarbonates en cas de fièvre",
+        "Éduquer le patient et l'entourage aux règles des jours de maladie : hydratation suffisante, surveillance glycémique rapprochée, consultation précoce en cas de fièvre, vomissements ou somnolence",
+        "Supprimer toute surveillance glycémique pour éviter l'anxiété"
       ],
-      "a": 1,
-      "e": "IDF-DAR propose de prendre l'insuline basale au ftour et de réduire la dose (environ 15 à 30 %, à vérifier dans le texte intégral) pour limiter le risque d'hypoglycémie en fin de journée de jeûne, puis d'ajuster sur les glycémies capillaires.",
-      "s": "IDF-DAR Diabetes and Ramadan Practical Guidelines 2021"
+      "a": 2,
+      "e": "La prévention repose sur l'éducation aux « sick-day rules » : boire régulièrement, renforcer l'autosurveillance, suspendre temporairement certains médicaments en cas de déshydratation (metformine, iSGLT2, diurétiques selon avis), et alerter rapidement. L'isolement social et la soif émoussée du sujet âgé sont des facteurs de risque majeurs.",
+      "s": "ADA Standards of Care 2026, sections 13 (Older Adults) et 16 (Diabetes Care in the Hospital) ; consensus crises hyperglycémiques (Umpierrez et al., Diabetes Care 2024)"
     }
   ]
 }

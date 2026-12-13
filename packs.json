@@ -2010,6 +2010,166 @@
           "s": "IDF-DAR Diabetes and Ramadan Practical Guidelines 2021"
         }
       ]
+    },
+    {
+      "format": "diabetetrainer-pack",
+      "version": 1,
+      "id": "pack-2026-12-13",
+      "titre": "Pack 14 : diabète auto-immun de l'adulte (LADA) et état hyperglycémique hyperosmolaire",
+      "date": "2026-12-13",
+      "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
+      "cas": [
+        {
+          "id": "pack-2026-12-13c1",
+          "titre": "Homme de 42 ans, « DT2 » mince, échec rapide des antidiabétiques oraux",
+          "niveau": "Diagnostic et classification",
+          "enonce": "Homme de 42 ans, IMC 22 kg/m², étiqueté diabétique de type 2 il y a 18 mois (HbA1c initiale 7,6 %). Sous metformine 1 g matin et soir puis ajout de gliclazide LM, l'HbA1c remonte à 9,4 %. Il a perdu 5 kg en 3 mois sans régime, signale soif et polyurie. Antécédent personnel de thyroïdite d'Hashimoto. Pas de signe clinique d'insulinorésistance, bandelette urinaire : cétonurie à une croix. DFG 95 mL/min/1,73 m². Le cas est fictif.",
+          "questions": [
+            {
+              "q": "Quel élément du tableau doit faire remettre en question le diagnostic de diabète de type 2 ?",
+              "c": [
+                "L'âge supérieur à 40 ans",
+                "L'association d'un IMC normal, d'un échec rapide des traitements oraux, d'une perte de poids, d'une cétonurie et d'une maladie auto-immune personnelle",
+                "Une HbA1c initiale à 7,6 %",
+                "La prise de metformine à 2 g par jour"
+              ],
+              "a": 1,
+              "e": "Les Standards ADA rappellent que le diabète de type 1 peut survenir à tout âge et qu'une forme auto-immune d'évolution lente (souvent appelée LADA) est fréquemment classée à tort comme un type 2. Les signaux d'alerte : poids normal ou bas, absence de syndrome métabolique, perte de poids, cétose, échec rapide des antidiabétiques oraux, antécédents personnels ou familiaux d'auto-immunité (thyroïde, maladie cœliaque, etc.).",
+              "s": "ADA Standards of Care 2026, section 2 (Diagnosis and Classification of Diabetes)"
+            },
+            {
+              "q": "Quel examen faut-il demander en premier pour confirmer une origine auto-immune ?",
+              "c": [
+                "Le dosage des anticorps anti-GAD (GAD65), complété au besoin par d'autres auto-anticorps (IA-2, ZnT8)",
+                "Le peptide C seul, sans aucun auto-anticorps",
+                "Une échographie pancréatique",
+                "Une HGPO 75 g"
+              ],
+              "a": 0,
+              "e": "Les anticorps anti-GAD sont les plus sensibles chez l'adulte et constituent le premier dosage recommandé ; si négatifs et que la suspicion persiste, on peut rechercher IA-2 et ZnT8. Le peptide C complète l'évaluation de la réserve insulinique, mais ne prouve pas l'auto-immunité. L'HGPO n'apporte rien ici : le diabète est déjà établi.",
+              "s": "ADA Standards of Care 2026, section 2 ; consensus ADA/EASD sur le diabète de type 1 de l'adulte (Holt et al., Diabetes Care 2021)"
+            },
+            {
+              "q": "Les anti-GAD reviennent fortement positifs et le peptide C est bas. Quelle conduite thérapeutique est la plus adaptée ?",
+              "c": [
+                "Ajouter un troisième antidiabétique oral et revoir dans 6 mois",
+                "Augmenter le gliclazide à la dose maximale",
+                "Instaurer une insulinothérapie (schéma basal-bolus le plus souvent), arrêter le sulfamide, éduquer à la gestion de l'insuline et à la cétose, et adresser au diabétologue",
+                "Prescrire un iSGLT2 seul en remplacement de tous les traitements"
+              ],
+              "a": 2,
+              "e": "Avec une auto-immunité confirmée et une réserve insulinique faible, le patient doit être pris en charge comme un diabète de type 1 : insuline sans délai, éducation (adaptation des doses, hypoglycémie, cétones), dépistage des autres maladies auto-immunes. Le sulfamide épuise la cellule bêta et doit être arrêté. Les iSGLT2 exposent à l'acidocétose en cas de carence en insuline et ne sont pas indiqués ici. Le consensus LADA propose des seuils de peptide C pour orienter le traitement (environ < 0,3 nmol/L : traiter comme un type 1 ; zone intermédiaire jusqu'à environ 0,7 nmol/L) (seuils à vérifier dans le texte intégral).",
+              "s": "Consensus international sur la prise en charge du LADA (Buzzetti et al., Diabetes 2020) ; ADA Standards of Care 2026, section 9"
+            }
+          ]
+        },
+        {
+          "id": "pack-2026-12-13c2",
+          "titre": "Femme de 79 ans, confusion et déshydratation sous diurétique",
+          "niveau": "Urgence en soins primaires",
+          "enonce": "Femme de 79 ans, DT2 traité par metformine, hypertendue sous indapamide. Vit seule. Sa fille la trouve somnolente et confuse après 4 jours de toux fébrile ; elle buvait peu. Pouls 112/min, PA 98/60 mmHg, muqueuses sèches, pli cutané. Glycémie capillaire affichée « HI » (> 6 g/L), cétonémie capillaire 0,4 mmol/L. Le cas est fictif.",
+          "questions": [
+            {
+              "q": "Quel diagnostic évoquer en priorité ?",
+              "c": [
+                "Une acidocétose diabétique sévère",
+                "Un état hyperglycémique hyperosmolaire déclenché par une infection et une déshydratation",
+                "Une hypoglycémie sévère",
+                "Une simple décompensation glycémique sans gravité"
+              ],
+              "a": 1,
+              "e": "Sujet âgé DT2, hyperglycémie majeure, déshydratation profonde, troubles de la vigilance et cétonémie peu élevée : tableau typique d'état hyperglycémique hyperosmolaire (EHH). Les facteurs déclenchants classiques sont l'infection, l'apport hydrique insuffisant (sujet âgé, isolement, soif émoussée) et certains médicaments (diurétiques, corticoïdes). Le consensus 2024 retient notamment une glycémie ≥ 6 g/L (33,3 mmol/L), une osmolalité efficace > 300 mOsm/kg et l'absence de cétose ou d'acidose marquées (seuils détaillés à vérifier dans le texte intégral).",
+              "s": "Consensus ADA/EASD/JBDS/AACE/DTS sur les crises hyperglycémiques de l'adulte (Umpierrez et al., Diabetes Care 2024)"
+            },
+            {
+              "q": "Quelle est la conduite à tenir immédiate au cabinet ou à domicile ?",
+              "c": [
+                "Faire une injection d'insuline rapide sous-cutanée et la laisser à domicile",
+                "Augmenter la metformine et revoir dans 48 heures",
+                "Organiser un transfert urgent à l'hôpital (SAMU/urgences) ; si possible, débuter une réhydratation par sérum salé isotonique, arrêter metformine et diurétique",
+                "Prescrire un antibiotique et une surveillance glycémique à domicile"
+              ],
+              "a": 2,
+              "e": "L'EHH est une urgence vitale (mortalité élevée chez le sujet âgé) qui relève d'une prise en charge hospitalière. La priorité thérapeutique est la réhydratation intraveineuse par soluté isotonique ; l'insuline IV n'est introduite qu'ensuite, à faible débit, une fois la réhydratation débutée et la kaliémie connue. Une insuline sous-cutanée isolée à domicile peut aggraver le collapsus. La metformine (risque d'acidose lactique en cas d'hypoperfusion et d'insuffisance rénale aiguë) et le diurétique sont suspendus.",
+              "s": "Consensus ADA/EASD/JBDS/AACE/DTS sur les crises hyperglycémiques de l'adulte (Umpierrez et al., Diabetes Care 2024) ; RCP metformine (ANSM)"
+            },
+            {
+              "q": "Pourquoi la correction de la glycémie et de l'osmolalité doit-elle être progressive à l'hôpital ?",
+              "c": [
+                "Pour limiter le risque d'œdème cérébral et de troubles neurologiques liés à une baisse trop rapide de l'osmolalité",
+                "Parce que l'insuline est inefficace en cas de déshydratation",
+                "Pour éviter une hyperkaliémie liée à l'insuline",
+                "Parce que la glycémie remonte toujours après correction"
+              ],
+              "a": 0,
+              "e": "Une chute rapide de l'osmolalité expose à des déplacements hydriques intracérébraux (œdème cérébral, myélinolyse en cas de variations rapides de la natrémie). La correction est donc graduelle. Autres risques à surveiller : hypokaliémie (l'insuline fait entrer le potassium dans les cellules) et thromboses veineuses (prophylaxie anticoagulante habituellement proposée).",
+              "s": "Consensus ADA/EASD/JBDS/AACE/DTS sur les crises hyperglycémiques de l'adulte (Umpierrez et al., Diabetes Care 2024)"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Comment calcule-t-on l'osmolalité plasmatique efficace (en mOsm/kg) ?",
+          "c": [
+            "Natrémie + glycémie (mmol/L)",
+            "2 × natrémie (mmol/L) + glycémie (mmol/L)",
+            "2 × (natrémie + urée) (mmol/L)",
+            "Glycémie (mmol/L) × 2"
+          ],
+          "a": 1,
+          "e": "Osmolalité efficace = 2 × Na (mmol/L) + glucose (mmol/L). L'urée diffuse librement et n'est pas « efficace » ; elle entre dans l'osmolalité totale. Pour convertir une glycémie en g/L vers mmol/L, multiplier par environ 5,55.",
+          "s": "Consensus ADA/EASD/JBDS/AACE/DTS sur les crises hyperglycémiques de l'adulte (Umpierrez et al., Diabetes Care 2024)"
+        },
+        {
+          "q": "Quelle différence principale distingue l'état hyperglycémique hyperosmolaire de l'acidocétose diabétique ?",
+          "c": [
+            "L'EHH s'accompagne toujours d'une glycémie normale",
+            "L'acidocétose ne survient jamais dans le diabète de type 2",
+            "Dans l'EHH, la carence en insuline est relative : cétose et acidose sont absentes ou modérées, alors que déshydratation et hyperosmolalité dominent",
+            "L'EHH se traite d'abord par bicarbonates"
+          ],
+          "a": 2,
+          "e": "Dans l'EHH, l'insuline résiduelle suffit à freiner la cétogenèse, mais pas l'hyperglycémie : la diurèse osmotique prolongée entraîne une déshydratation majeure. L'acidocétose peut survenir dans le DT2 (infection, iSGLT2, carence insulinique) et des formes mixtes existent. Les bicarbonates ne font pas partie du traitement de l'EHH.",
+          "s": "Consensus ADA/EASD/JBDS/AACE/DTS sur les crises hyperglycémiques de l'adulte (Umpierrez et al., Diabetes Care 2024)"
+        },
+        {
+          "q": "Chez un adulte récemment diagnostiqué, quel tableau doit faire suspecter un diabète de type 1 plutôt qu'un type 2 ?",
+          "c": [
+            "Surpoids abdominal, hypertension et hypertriglycéridémie",
+            "Découverte fortuite d'une HbA1c à 6,7 % lors d'un bilan systématique",
+            "Antécédents familiaux de DT2 au premier degré",
+            "Perte de poids involontaire, cétose, hyperglycémie rapidement progressive et IMC normal"
+          ],
+          "a": 3,
+          "e": "Perte de poids, cétose, installation rapide, IMC bas ou normal, maladie auto-immune personnelle ou familiale orientent vers un type 1 (y compris chez l'adulte de plus de 35 ans). Le syndrome métabolique et une découverte fortuite modérée orientent plutôt vers un type 2. En cas de doute : auto-anticorps (anti-GAD d'abord) puis peptide C.",
+          "s": "ADA Standards of Care 2026, section 2 ; consensus ADA/EASD sur le diabète de type 1 de l'adulte (Holt et al., Diabetes Care 2021)"
+        },
+        {
+          "q": "Chez un patient avec LADA confirmé (anti-GAD positifs), quelle classe d'antidiabétique oral est à éviter ?",
+          "c": [
+            "Les sulfamides hypoglycémiants",
+            "La metformine",
+            "Les inhibiteurs de la DPP-4",
+            "Aucune, toutes les classes sont équivalentes"
+          ],
+          "a": 0,
+          "e": "Les sulfamides sont déconseillés dans le LADA : ils n'améliorent pas la préservation de la fonction bêta et pourraient accélérer la progression vers l'insulinodépendance, tout en exposant à l'hypoglycémie. La metformine peut se discuter chez un patient avec réserve insulinique conservée et insulinorésistance. Les iDPP-4 et agonistes GLP-1 ont été étudiés dans ce contexte (niveau de preuve limité, à vérifier dans le texte intégral).",
+          "s": "Consensus international sur la prise en charge du LADA (Buzzetti et al., Diabetes 2020)"
+        },
+        {
+          "q": "Chez une personne âgée diabétique de type 2, quelle mesure de prévention de l'état hyperglycémique hyperosmolaire est la plus pertinente en soins primaires ?",
+          "c": [
+            "Arrêter définitivement tout antidiabétique après 75 ans",
+            "Prescrire systématiquement des bicarbonates en cas de fièvre",
+            "Éduquer le patient et l'entourage aux règles des jours de maladie : hydratation suffisante, surveillance glycémique rapprochée, consultation précoce en cas de fièvre, vomissements ou somnolence",
+            "Supprimer toute surveillance glycémique pour éviter l'anxiété"
+          ],
+          "a": 2,
+          "e": "La prévention repose sur l'éducation aux « sick-day rules » : boire régulièrement, renforcer l'autosurveillance, suspendre temporairement certains médicaments en cas de déshydratation (metformine, iSGLT2, diurétiques selon avis), et alerter rapidement. L'isolement social et la soif émoussée du sujet âgé sont des facteurs de risque majeurs.",
+          "s": "ADA Standards of Care 2026, sections 13 (Older Adults) et 16 (Diabetes Care in the Hospital) ; consensus crises hyperglycémiques (Umpierrez et al., Diabetes Care 2024)"
+        }
+      ]
     }
   ]
 }
