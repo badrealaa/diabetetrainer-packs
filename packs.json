@@ -2170,6 +2170,166 @@
           "s": "ADA Standards of Care 2026, sections 13 (Older Adults) et 16 (Diabetes Care in the Hospital) ; consensus crises hyperglycémiques (Umpierrez et al., Diabetes Care 2024)"
         }
       ]
+    },
+    {
+      "format": "diabetetrainer-pack",
+      "version": 1,
+      "id": "pack-2026-12-14",
+      "titre": "Pack 15 : diabète gestationnel et artériopathie des membres inférieurs",
+      "date": "2026-12-14",
+      "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
+      "cas": [
+        {
+          "id": "pack-2026-12-14c1",
+          "titre": "Femme de 36 ans, enceinte de 26 SA, HGPO perturbée",
+          "niveau": "Grossesse",
+          "enonce": "Femme de 36 ans, deuxième grossesse, 26 semaines d'aménorrhée. IMC avant grossesse 29 kg/m², mère diabétique de type 2, premier enfant né à terme à 4 150 g. La glycémie à jeun du premier trimestre était à 0,86 g/L. L'HGPO à 75 g montre : à jeun 0,90 g/L, à 1 heure 1,88 g/L, à 2 heures 1,49 g/L. Elle se sent bien, l'examen obstétrical est normal. Le cas est fictif.",
+          "questions": [
+            {
+              "q": "Comment interpréter cette HGPO ?",
+              "c": [
+                "Elle est normale, car la glycémie à jeun est inférieure à 0,92 g/L",
+                "Elle est ininterprétable : il faut doser l'HbA1c pour trancher",
+                "Elle affirme un diabète gestationnel, car une seule valeur au-dessus du seuil suffit",
+                "Elle affirme un diabète de type 2 méconnu"
+              ],
+              "a": 2,
+              "e": "Entre 24 et 28 SA, les seuils de l'HGPO à 75 g sont : à jeun 0,92 g/L, à 1 heure 1,80 g/L, à 2 heures 1,53 g/L. Une seule valeur atteinte ou dépassée suffit : ici, celle de 1 heure (1,88 g/L). Les valeurs ne sont pas celles d'un diabète patent (à jeun ≥ 1,26 g/L). L'HbA1c manque de sensibilité pour ce diagnostic. En France, le dépistage est ciblé sur les facteurs de risque : âge ≥ 35 ans, IMC ≥ 25 kg/m², antécédent familial au premier degré, antécédent de diabète gestationnel ou de macrosomie.",
+              "s": "CNGOF/SFD, recommandations pour la pratique clinique « Le diabète gestationnel » (2010) ; ADA Standards of Care 2026, section 2 (Diagnosis and Classification of Diabetes)"
+            },
+            {
+              "q": "Après 10 jours de mesures diététiques bien suivies et d'activité physique adaptée, la plupart des glycémies à jeun sont entre 1,00 et 1,08 g/L. Quelle est la conduite de référence ?",
+              "c": [
+                "Instaurer une insulinothérapie, en lien avec l'équipe de diabétologie et d'obstétrique",
+                "Prescrire du glibenclamide",
+                "Prescrire un agoniste du récepteur du GLP-1",
+                "Réduire les apports à moins de 1 000 kcal par jour"
+              ],
+              "a": 0,
+              "e": "Les objectifs usuels sont une glycémie à jeun < 0,95 g/L et < 1,20 g/L à 2 heures du repas. S'ils ne sont pas atteints malgré les mesures hygiéno-diététiques, l'insuline est le traitement de référence. La metformine et le glibenclamide passent la barrière placentaire et ne sont pas des traitements de première intention. Les agonistes du GLP-1 et les iSGLT2 ne doivent pas être utilisés pendant la grossesse. Une restriction calorique sévère expose à la cétose.",
+              "s": "ADA Standards of Care 2026, section 15 (Management of Diabetes in Pregnancy) ; CNGOF/SFD, recommandations pour la pratique clinique « Le diabète gestationnel » (2010)"
+            },
+            {
+              "q": "Elle accouche à terme, les glycémies se normalisent et l'insuline est arrêtée. Quel dépistage prévoir après l'accouchement ?",
+              "c": [
+                "Aucun, puisque les glycémies sont normales en maternité",
+                "Une HGPO à 75 g dans les premiers mois du post-partum, interprétée avec les critères hors grossesse, puis un dépistage régulier à vie",
+                "Une HbA1c seule, 2 semaines après l'accouchement",
+                "Une glycémie à jeun uniquement en cas de soif ou de polyurie"
+              ],
+              "a": 1,
+              "e": "Les Standards ADA proposent une HGPO à 75 g entre 4 et 12 semaines après l'accouchement, puis un dépistage tous les 1 à 3 ans, à vie. L'HbA1c est peu fiable à cette période : elle reste influencée par le renouvellement des globules rouges pendant la grossesse et par les pertes sanguines de l'accouchement. Un dépistage est aussi à prévoir avant toute nouvelle grossesse. En pratique, le médecin généraliste est souvent le seul à assurer ce suivi dans la durée.",
+              "s": "ADA Standards of Care 2026, section 15 (Management of Diabetes in Pregnancy)"
+            }
+          ]
+        },
+        {
+          "id": "pack-2026-12-14c2",
+          "titre": "Homme de 66 ans, DT2 et douleur du mollet à la marche",
+          "niveau": "Complications cardiovasculaires",
+          "enonce": "Homme de 66 ans, DT2 depuis 14 ans, fumeur (35 paquets-années), sous metformine 1 g matin et soir et amlodipine. Depuis 6 mois, il ressent une crampe du mollet droit après environ 250 mètres de marche, qui cède en quelques minutes au repos. Pouls pédieux et tibial postérieur droits non perçus, pas de plaie ni de douleur de repos. HbA1c 7,9 %, DFG 72 mL/min/1,73 m², LDL-c 1,28 g/L sans statine, IMC 31 kg/m². Le cas est fictif.",
+          "questions": [
+            {
+              "q": "Quel examen demander en premier pour confirmer l'artériopathie des membres inférieurs ?",
+              "c": [
+                "Un angioscanner des membres inférieurs d'emblée",
+                "Un électromyogramme",
+                "Un dosage des D-dimères",
+                "Une mesure de l'index de pression systolique (IPS) à la cheville"
+              ],
+              "a": 3,
+              "e": "La claudication intermittente avec pouls abolis évoque une artériopathie. L'IPS est l'examen de première intention : une valeur ≤ 0,90 confirme le diagnostic. L'écho-Doppler précise ensuite le siège des lésions. L'angioscanner ou l'angio-IRM se discutent surtout avant une revascularisation.",
+              "s": "Recommandations ESC 2024 sur les artériopathies périphériques et les maladies de l'aorte ; ADA Standards of Care 2026, section 12 (Retinopathy, Neuropathy, and Foot Care)"
+            },
+            {
+              "q": "L'IPS est à 0,68 à droite. Quel traitement de fond proposer pour réduire le risque cardiovasculaire ?",
+              "c": [
+                "Un vasodilatateur seul, avec contrôle dans un an",
+                "Une statine de forte intensité, un antiagrégant plaquettaire en monothérapie, l'arrêt du tabac et un programme de marche",
+                "Une anticoagulation à dose curative",
+                "Le repos strict et l'arrêt de la marche"
+              ],
+              "a": 1,
+              "e": "L'artériopathie symptomatique est une maladie athéromateuse établie : le risque d'infarctus et d'AVC est très élevé. La prise en charge associe l'arrêt du tabac, un entraînement à la marche (supervisé si possible), une statine de forte intensité avec un objectif de LDL-c < 0,55 g/L et une baisse d'au moins 50 %, un antiagrégant (aspirine à faible dose ou clopidogrel) et le contrôle tensionnel. L'association rivaroxaban à faible dose et aspirine peut se discuter en milieu spécialisé si le risque hémorragique est faible (à vérifier dans le texte intégral).",
+              "s": "Recommandations ESC 2024 sur les artériopathies périphériques et les maladies de l'aorte ; ADA Standards of Care 2026, section 10 (Cardiovascular Disease and Risk Management)"
+            },
+            {
+              "q": "Quel ajout au traitement du diabète est le plus pertinent chez ce patient ?",
+              "c": [
+                "Un agoniste du récepteur du GLP-1 à bénéfice cardiovasculaire démontré, comme le sémaglutide",
+                "Un sulfamide hypoglycémiant",
+                "Un inhibiteur de la DPP-4",
+                "Aucun : une HbA1c à 7,9 % ne justifie pas de modification"
+              ],
+              "a": 0,
+              "e": "En cas de maladie athéromateuse établie, un agoniste du GLP-1 et/ou un iSGLT2 à bénéfice démontré est recommandé, indépendamment de l'HbA1c. Ici, l'obésité et l'artériopathie orientent vers l'agoniste du GLP-1 : dans l'essai STRIDE, le sémaglutide hebdomadaire a augmenté la distance de marche chez des patients DT2 avec claudication. Sulfamides et iDPP-4 n'ont pas de bénéfice cardiovasculaire démontré. Avec un iSGLT2, la surveillance des pieds reste importante : un surcroît d'amputations a été observé avec la canagliflozine dans le programme CANVAS. Un examen de la rétine récent est utile avant le sémaglutide.",
+              "s": "ADA Standards of Care 2026, section 9 et 10 ; essai STRIDE (Bonaca et al., Lancet 2025) ; programme CANVAS (Neal et al., N Engl J Med 2017)"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Chez un patient diabétique, l'IPS est à 1,48 alors que les pouls distaux sont faibles. Comment l'interpréter ?",
+          "c": [
+            "L'IPS élimine une artériopathie",
+            "L'IPS traduit une excellente circulation artérielle",
+            "L'IPS est faussement élevé par des artères incompressibles : il faut mesurer la pression à l'orteil",
+            "L'IPS signe une thrombose veineuse"
+          ],
+          "a": 2,
+          "e": "Un IPS > 1,40 évoque une médiacalcose, fréquente en cas de diabète ancien ou de maladie rénale chronique. Il n'élimine donc pas une artériopathie. La pression systolique au gros orteil (ou l'index orteil-bras, anormal en général s'il est ≤ 0,70) et l'écho-Doppler prennent le relais.",
+          "s": "Recommandations ESC 2024 sur les artériopathies périphériques et les maladies de l'aorte"
+        },
+        {
+          "q": "Chez une femme ayant un diabète gestationnel, quels sont les objectifs glycémiques capillaires usuels ?",
+          "c": [
+            "À jeun < 0,95 g/L et 2 heures après le repas < 1,20 g/L",
+            "À jeun < 1,30 g/L et 2 heures après le repas < 1,80 g/L",
+            "À jeun < 0,60 g/L et 2 heures après le repas < 1,00 g/L",
+            "À jeun < 1,10 g/L, sans objectif après le repas"
+          ],
+          "a": 0,
+          "e": "Les objectifs sont plus stricts que hors grossesse, pour limiter la macrosomie et ses complications. Si le contrôle se fait 1 heure après le repas, l'objectif usuel est < 1,40 g/L. Des valeurs à jeun de 0,60 g/L ne sont pas un objectif : elles correspondent à une hypoglycémie chez une femme traitée par insuline.",
+          "s": "ADA Standards of Care 2026, section 15 (Management of Diabetes in Pregnancy) ; CNGOF/SFD, recommandations pour la pratique clinique « Le diabète gestationnel » (2010)"
+        },
+        {
+          "q": "Un patient DT2 artéritique décrit depuis 3 semaines une douleur du pied la nuit, soulagée en laissant pendre la jambe, avec une petite nécrose d'orteil. Que faire ?",
+          "c": [
+            "Prescrire un traitement de la neuropathie et revoir à 3 mois",
+            "Conseiller d'augmenter la marche et revoir à 6 mois",
+            "Prescrire des bas de compression forte",
+            "L'adresser en urgence à une équipe vasculaire : ischémie menaçant le membre"
+          ],
+          "a": 3,
+          "e": "Une douleur de décubitus ou un trouble trophique (ulcère, nécrose) chez un artéritique évoque une ischémie chronique menaçant le membre. Le risque d'amputation est élevé et une revascularisation doit être discutée rapidement. Une neuropathie associée peut atténuer la douleur et retarder le diagnostic. Une compression forte est contre-indiquée en cas d'ischémie sévère.",
+          "s": "Recommandations ESC 2024 sur les artériopathies périphériques et les maladies de l'aorte"
+        },
+        {
+          "q": "Une femme de 38 ans, antécédent de diabète gestationnel, a une HbA1c à 6,1 % et un IMC à 32 kg/m². Quelle mesure réduit le mieux son risque de diabète de type 2 ?",
+          "c": [
+            "Un simple contrôle dans 5 ans",
+            "Un programme intensif de changement du mode de vie, avec une discussion de la metformine",
+            "Un sulfamide à faible dose",
+            "Une insuline basale à titre préventif"
+          ],
+          "a": 1,
+          "e": "Après un diabète gestationnel, le risque de diabète de type 2 est nettement augmenté. Avec un prédiabète, les mesures sur le mode de vie (perte de poids, activité physique) et la metformine ont réduit ce risque dans l'essai DPP et son suivi. La metformine n'a pas d'indication dans le prédiabète dans toutes les AMM : vérifier le RCP local. Le seuil de prédiabète par l'HbA1c (5,7 à 6,4 %) est celui de l'ADA. Il faut aussi aborder la contraception et le projet de grossesse.",
+          "s": "ADA Standards of Care 2026, section 3 (Prevention or Delay of Diabetes) et section 15"
+        },
+        {
+          "q": "Un homme de 73 ans, DT2, sans maladie cardiovasculaire connue, demande s'il doit prendre de l'aspirine « pour protéger son cœur ». Quelle réponse est la plus adaptée ?",
+          "c": [
+            "Oui, l'aspirine est systématique chez tout diabétique",
+            "Oui, à dose antalgique",
+            "Non en règle générale : après 70 ans, sans maladie établie, le risque hémorragique dépasse le plus souvent le bénéfice",
+            "Oui, à la place de la statine"
+          ],
+          "a": 2,
+          "e": "En prévention primaire, l'aspirine n'est pas systématique. Elle peut se discuter au cas par cas chez un patient à haut risque cardiovasculaire et à faible risque hémorragique, mais la balance est en général défavorable après 70 ans. En prévention secondaire (infarctus, AVC ischémique, artériopathie symptomatique), un antiagrégant reste indiqué. La statine et le contrôle tensionnel gardent leur place.",
+          "s": "ADA Standards of Care 2026, section 10 (Cardiovascular Disease and Risk Management) ; essai ASCEND (N Engl J Med 2018)"
+        }
+      ]
     }
   ]
 }

@@ -1,160 +1,160 @@
 {
   "format": "diabetetrainer-pack",
   "version": 1,
-  "id": "pack-2026-12-13",
-  "titre": "Pack 14 : diabète auto-immun de l'adulte (LADA) et état hyperglycémique hyperosmolaire",
-  "date": "2026-12-13",
+  "id": "pack-2026-12-14",
+  "titre": "Pack 15 : diabète gestationnel et artériopathie des membres inférieurs",
+  "date": "2026-12-14",
   "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
   "cas": [
     {
-      "id": "pack-2026-12-13c1",
-      "titre": "Homme de 42 ans, « DT2 » mince, échec rapide des antidiabétiques oraux",
-      "niveau": "Diagnostic et classification",
-      "enonce": "Homme de 42 ans, IMC 22 kg/m², étiqueté diabétique de type 2 il y a 18 mois (HbA1c initiale 7,6 %). Sous metformine 1 g matin et soir puis ajout de gliclazide LM, l'HbA1c remonte à 9,4 %. Il a perdu 5 kg en 3 mois sans régime, signale soif et polyurie. Antécédent personnel de thyroïdite d'Hashimoto. Pas de signe clinique d'insulinorésistance, bandelette urinaire : cétonurie à une croix. DFG 95 mL/min/1,73 m². Le cas est fictif.",
+      "id": "pack-2026-12-14c1",
+      "titre": "Femme de 36 ans, enceinte de 26 SA, HGPO perturbée",
+      "niveau": "Grossesse",
+      "enonce": "Femme de 36 ans, deuxième grossesse, 26 semaines d'aménorrhée. IMC avant grossesse 29 kg/m², mère diabétique de type 2, premier enfant né à terme à 4 150 g. La glycémie à jeun du premier trimestre était à 0,86 g/L. L'HGPO à 75 g montre : à jeun 0,90 g/L, à 1 heure 1,88 g/L, à 2 heures 1,49 g/L. Elle se sent bien, l'examen obstétrical est normal. Le cas est fictif.",
       "questions": [
         {
-          "q": "Quel élément du tableau doit faire remettre en question le diagnostic de diabète de type 2 ?",
+          "q": "Comment interpréter cette HGPO ?",
           "c": [
-            "L'âge supérieur à 40 ans",
-            "L'association d'un IMC normal, d'un échec rapide des traitements oraux, d'une perte de poids, d'une cétonurie et d'une maladie auto-immune personnelle",
-            "Une HbA1c initiale à 7,6 %",
-            "La prise de metformine à 2 g par jour"
-          ],
-          "a": 1,
-          "e": "Les Standards ADA rappellent que le diabète de type 1 peut survenir à tout âge et qu'une forme auto-immune d'évolution lente (souvent appelée LADA) est fréquemment classée à tort comme un type 2. Les signaux d'alerte : poids normal ou bas, absence de syndrome métabolique, perte de poids, cétose, échec rapide des antidiabétiques oraux, antécédents personnels ou familiaux d'auto-immunité (thyroïde, maladie cœliaque, etc.).",
-          "s": "ADA Standards of Care 2026, section 2 (Diagnosis and Classification of Diabetes)"
-        },
-        {
-          "q": "Quel examen faut-il demander en premier pour confirmer une origine auto-immune ?",
-          "c": [
-            "Le dosage des anticorps anti-GAD (GAD65), complété au besoin par d'autres auto-anticorps (IA-2, ZnT8)",
-            "Le peptide C seul, sans aucun auto-anticorps",
-            "Une échographie pancréatique",
-            "Une HGPO 75 g"
-          ],
-          "a": 0,
-          "e": "Les anticorps anti-GAD sont les plus sensibles chez l'adulte et constituent le premier dosage recommandé ; si négatifs et que la suspicion persiste, on peut rechercher IA-2 et ZnT8. Le peptide C complète l'évaluation de la réserve insulinique, mais ne prouve pas l'auto-immunité. L'HGPO n'apporte rien ici : le diabète est déjà établi.",
-          "s": "ADA Standards of Care 2026, section 2 ; consensus ADA/EASD sur le diabète de type 1 de l'adulte (Holt et al., Diabetes Care 2021)"
-        },
-        {
-          "q": "Les anti-GAD reviennent fortement positifs et le peptide C est bas. Quelle conduite thérapeutique est la plus adaptée ?",
-          "c": [
-            "Ajouter un troisième antidiabétique oral et revoir dans 6 mois",
-            "Augmenter le gliclazide à la dose maximale",
-            "Instaurer une insulinothérapie (schéma basal-bolus le plus souvent), arrêter le sulfamide, éduquer à la gestion de l'insuline et à la cétose, et adresser au diabétologue",
-            "Prescrire un iSGLT2 seul en remplacement de tous les traitements"
+            "Elle est normale, car la glycémie à jeun est inférieure à 0,92 g/L",
+            "Elle est ininterprétable : il faut doser l'HbA1c pour trancher",
+            "Elle affirme un diabète gestationnel, car une seule valeur au-dessus du seuil suffit",
+            "Elle affirme un diabète de type 2 méconnu"
           ],
           "a": 2,
-          "e": "Avec une auto-immunité confirmée et une réserve insulinique faible, le patient doit être pris en charge comme un diabète de type 1 : insuline sans délai, éducation (adaptation des doses, hypoglycémie, cétones), dépistage des autres maladies auto-immunes. Le sulfamide épuise la cellule bêta et doit être arrêté. Les iSGLT2 exposent à l'acidocétose en cas de carence en insuline et ne sont pas indiqués ici. Le consensus LADA propose des seuils de peptide C pour orienter le traitement (environ < 0,3 nmol/L : traiter comme un type 1 ; zone intermédiaire jusqu'à environ 0,7 nmol/L) (seuils à vérifier dans le texte intégral).",
-          "s": "Consensus international sur la prise en charge du LADA (Buzzetti et al., Diabetes 2020) ; ADA Standards of Care 2026, section 9"
+          "e": "Entre 24 et 28 SA, les seuils de l'HGPO à 75 g sont : à jeun 0,92 g/L, à 1 heure 1,80 g/L, à 2 heures 1,53 g/L. Une seule valeur atteinte ou dépassée suffit : ici, celle de 1 heure (1,88 g/L). Les valeurs ne sont pas celles d'un diabète patent (à jeun ≥ 1,26 g/L). L'HbA1c manque de sensibilité pour ce diagnostic. En France, le dépistage est ciblé sur les facteurs de risque : âge ≥ 35 ans, IMC ≥ 25 kg/m², antécédent familial au premier degré, antécédent de diabète gestationnel ou de macrosomie.",
+          "s": "CNGOF/SFD, recommandations pour la pratique clinique « Le diabète gestationnel » (2010) ; ADA Standards of Care 2026, section 2 (Diagnosis and Classification of Diabetes)"
+        },
+        {
+          "q": "Après 10 jours de mesures diététiques bien suivies et d'activité physique adaptée, la plupart des glycémies à jeun sont entre 1,00 et 1,08 g/L. Quelle est la conduite de référence ?",
+          "c": [
+            "Instaurer une insulinothérapie, en lien avec l'équipe de diabétologie et d'obstétrique",
+            "Prescrire du glibenclamide",
+            "Prescrire un agoniste du récepteur du GLP-1",
+            "Réduire les apports à moins de 1 000 kcal par jour"
+          ],
+          "a": 0,
+          "e": "Les objectifs usuels sont une glycémie à jeun < 0,95 g/L et < 1,20 g/L à 2 heures du repas. S'ils ne sont pas atteints malgré les mesures hygiéno-diététiques, l'insuline est le traitement de référence. La metformine et le glibenclamide passent la barrière placentaire et ne sont pas des traitements de première intention. Les agonistes du GLP-1 et les iSGLT2 ne doivent pas être utilisés pendant la grossesse. Une restriction calorique sévère expose à la cétose.",
+          "s": "ADA Standards of Care 2026, section 15 (Management of Diabetes in Pregnancy) ; CNGOF/SFD, recommandations pour la pratique clinique « Le diabète gestationnel » (2010)"
+        },
+        {
+          "q": "Elle accouche à terme, les glycémies se normalisent et l'insuline est arrêtée. Quel dépistage prévoir après l'accouchement ?",
+          "c": [
+            "Aucun, puisque les glycémies sont normales en maternité",
+            "Une HGPO à 75 g dans les premiers mois du post-partum, interprétée avec les critères hors grossesse, puis un dépistage régulier à vie",
+            "Une HbA1c seule, 2 semaines après l'accouchement",
+            "Une glycémie à jeun uniquement en cas de soif ou de polyurie"
+          ],
+          "a": 1,
+          "e": "Les Standards ADA proposent une HGPO à 75 g entre 4 et 12 semaines après l'accouchement, puis un dépistage tous les 1 à 3 ans, à vie. L'HbA1c est peu fiable à cette période : elle reste influencée par le renouvellement des globules rouges pendant la grossesse et par les pertes sanguines de l'accouchement. Un dépistage est aussi à prévoir avant toute nouvelle grossesse. En pratique, le médecin généraliste est souvent le seul à assurer ce suivi dans la durée.",
+          "s": "ADA Standards of Care 2026, section 15 (Management of Diabetes in Pregnancy)"
         }
       ]
     },
     {
-      "id": "pack-2026-12-13c2",
-      "titre": "Femme de 79 ans, confusion et déshydratation sous diurétique",
-      "niveau": "Urgence en soins primaires",
-      "enonce": "Femme de 79 ans, DT2 traité par metformine, hypertendue sous indapamide. Vit seule. Sa fille la trouve somnolente et confuse après 4 jours de toux fébrile ; elle buvait peu. Pouls 112/min, PA 98/60 mmHg, muqueuses sèches, pli cutané. Glycémie capillaire affichée « HI » (> 6 g/L), cétonémie capillaire 0,4 mmol/L. Le cas est fictif.",
+      "id": "pack-2026-12-14c2",
+      "titre": "Homme de 66 ans, DT2 et douleur du mollet à la marche",
+      "niveau": "Complications cardiovasculaires",
+      "enonce": "Homme de 66 ans, DT2 depuis 14 ans, fumeur (35 paquets-années), sous metformine 1 g matin et soir et amlodipine. Depuis 6 mois, il ressent une crampe du mollet droit après environ 250 mètres de marche, qui cède en quelques minutes au repos. Pouls pédieux et tibial postérieur droits non perçus, pas de plaie ni de douleur de repos. HbA1c 7,9 %, DFG 72 mL/min/1,73 m², LDL-c 1,28 g/L sans statine, IMC 31 kg/m². Le cas est fictif.",
       "questions": [
         {
-          "q": "Quel diagnostic évoquer en priorité ?",
+          "q": "Quel examen demander en premier pour confirmer l'artériopathie des membres inférieurs ?",
           "c": [
-            "Une acidocétose diabétique sévère",
-            "Un état hyperglycémique hyperosmolaire déclenché par une infection et une déshydratation",
-            "Une hypoglycémie sévère",
-            "Une simple décompensation glycémique sans gravité"
+            "Un angioscanner des membres inférieurs d'emblée",
+            "Un électromyogramme",
+            "Un dosage des D-dimères",
+            "Une mesure de l'index de pression systolique (IPS) à la cheville"
+          ],
+          "a": 3,
+          "e": "La claudication intermittente avec pouls abolis évoque une artériopathie. L'IPS est l'examen de première intention : une valeur ≤ 0,90 confirme le diagnostic. L'écho-Doppler précise ensuite le siège des lésions. L'angioscanner ou l'angio-IRM se discutent surtout avant une revascularisation.",
+          "s": "Recommandations ESC 2024 sur les artériopathies périphériques et les maladies de l'aorte ; ADA Standards of Care 2026, section 12 (Retinopathy, Neuropathy, and Foot Care)"
+        },
+        {
+          "q": "L'IPS est à 0,68 à droite. Quel traitement de fond proposer pour réduire le risque cardiovasculaire ?",
+          "c": [
+            "Un vasodilatateur seul, avec contrôle dans un an",
+            "Une statine de forte intensité, un antiagrégant plaquettaire en monothérapie, l'arrêt du tabac et un programme de marche",
+            "Une anticoagulation à dose curative",
+            "Le repos strict et l'arrêt de la marche"
           ],
           "a": 1,
-          "e": "Sujet âgé DT2, hyperglycémie majeure, déshydratation profonde, troubles de la vigilance et cétonémie peu élevée : tableau typique d'état hyperglycémique hyperosmolaire (EHH). Les facteurs déclenchants classiques sont l'infection, l'apport hydrique insuffisant (sujet âgé, isolement, soif émoussée) et certains médicaments (diurétiques, corticoïdes). Le consensus 2024 retient notamment une glycémie ≥ 6 g/L (33,3 mmol/L), une osmolalité efficace > 300 mOsm/kg et l'absence de cétose ou d'acidose marquées (seuils détaillés à vérifier dans le texte intégral).",
-          "s": "Consensus ADA/EASD/JBDS/AACE/DTS sur les crises hyperglycémiques de l'adulte (Umpierrez et al., Diabetes Care 2024)"
+          "e": "L'artériopathie symptomatique est une maladie athéromateuse établie : le risque d'infarctus et d'AVC est très élevé. La prise en charge associe l'arrêt du tabac, un entraînement à la marche (supervisé si possible), une statine de forte intensité avec un objectif de LDL-c < 0,55 g/L et une baisse d'au moins 50 %, un antiagrégant (aspirine à faible dose ou clopidogrel) et le contrôle tensionnel. L'association rivaroxaban à faible dose et aspirine peut se discuter en milieu spécialisé si le risque hémorragique est faible (à vérifier dans le texte intégral).",
+          "s": "Recommandations ESC 2024 sur les artériopathies périphériques et les maladies de l'aorte ; ADA Standards of Care 2026, section 10 (Cardiovascular Disease and Risk Management)"
         },
         {
-          "q": "Quelle est la conduite à tenir immédiate au cabinet ou à domicile ?",
+          "q": "Quel ajout au traitement du diabète est le plus pertinent chez ce patient ?",
           "c": [
-            "Faire une injection d'insuline rapide sous-cutanée et la laisser à domicile",
-            "Augmenter la metformine et revoir dans 48 heures",
-            "Organiser un transfert urgent à l'hôpital (SAMU/urgences) ; si possible, débuter une réhydratation par sérum salé isotonique, arrêter metformine et diurétique",
-            "Prescrire un antibiotique et une surveillance glycémique à domicile"
-          ],
-          "a": 2,
-          "e": "L'EHH est une urgence vitale (mortalité élevée chez le sujet âgé) qui relève d'une prise en charge hospitalière. La priorité thérapeutique est la réhydratation intraveineuse par soluté isotonique ; l'insuline IV n'est introduite qu'ensuite, à faible débit, une fois la réhydratation débutée et la kaliémie connue. Une insuline sous-cutanée isolée à domicile peut aggraver le collapsus. La metformine (risque d'acidose lactique en cas d'hypoperfusion et d'insuffisance rénale aiguë) et le diurétique sont suspendus.",
-          "s": "Consensus ADA/EASD/JBDS/AACE/DTS sur les crises hyperglycémiques de l'adulte (Umpierrez et al., Diabetes Care 2024) ; RCP metformine (ANSM)"
-        },
-        {
-          "q": "Pourquoi la correction de la glycémie et de l'osmolalité doit-elle être progressive à l'hôpital ?",
-          "c": [
-            "Pour limiter le risque d'œdème cérébral et de troubles neurologiques liés à une baisse trop rapide de l'osmolalité",
-            "Parce que l'insuline est inefficace en cas de déshydratation",
-            "Pour éviter une hyperkaliémie liée à l'insuline",
-            "Parce que la glycémie remonte toujours après correction"
+            "Un agoniste du récepteur du GLP-1 à bénéfice cardiovasculaire démontré, comme le sémaglutide",
+            "Un sulfamide hypoglycémiant",
+            "Un inhibiteur de la DPP-4",
+            "Aucun : une HbA1c à 7,9 % ne justifie pas de modification"
           ],
           "a": 0,
-          "e": "Une chute rapide de l'osmolalité expose à des déplacements hydriques intracérébraux (œdème cérébral, myélinolyse en cas de variations rapides de la natrémie). La correction est donc graduelle. Autres risques à surveiller : hypokaliémie (l'insuline fait entrer le potassium dans les cellules) et thromboses veineuses (prophylaxie anticoagulante habituellement proposée).",
-          "s": "Consensus ADA/EASD/JBDS/AACE/DTS sur les crises hyperglycémiques de l'adulte (Umpierrez et al., Diabetes Care 2024)"
+          "e": "En cas de maladie athéromateuse établie, un agoniste du GLP-1 et/ou un iSGLT2 à bénéfice démontré est recommandé, indépendamment de l'HbA1c. Ici, l'obésité et l'artériopathie orientent vers l'agoniste du GLP-1 : dans l'essai STRIDE, le sémaglutide hebdomadaire a augmenté la distance de marche chez des patients DT2 avec claudication. Sulfamides et iDPP-4 n'ont pas de bénéfice cardiovasculaire démontré. Avec un iSGLT2, la surveillance des pieds reste importante : un surcroît d'amputations a été observé avec la canagliflozine dans le programme CANVAS. Un examen de la rétine récent est utile avant le sémaglutide.",
+          "s": "ADA Standards of Care 2026, section 9 et 10 ; essai STRIDE (Bonaca et al., Lancet 2025) ; programme CANVAS (Neal et al., N Engl J Med 2017)"
         }
       ]
     }
   ],
   "quiz": [
     {
-      "q": "Comment calcule-t-on l'osmolalité plasmatique efficace (en mOsm/kg) ?",
+      "q": "Chez un patient diabétique, l'IPS est à 1,48 alors que les pouls distaux sont faibles. Comment l'interpréter ?",
       "c": [
-        "Natrémie + glycémie (mmol/L)",
-        "2 × natrémie (mmol/L) + glycémie (mmol/L)",
-        "2 × (natrémie + urée) (mmol/L)",
-        "Glycémie (mmol/L) × 2"
-      ],
-      "a": 1,
-      "e": "Osmolalité efficace = 2 × Na (mmol/L) + glucose (mmol/L). L'urée diffuse librement et n'est pas « efficace » ; elle entre dans l'osmolalité totale. Pour convertir une glycémie en g/L vers mmol/L, multiplier par environ 5,55.",
-      "s": "Consensus ADA/EASD/JBDS/AACE/DTS sur les crises hyperglycémiques de l'adulte (Umpierrez et al., Diabetes Care 2024)"
-    },
-    {
-      "q": "Quelle différence principale distingue l'état hyperglycémique hyperosmolaire de l'acidocétose diabétique ?",
-      "c": [
-        "L'EHH s'accompagne toujours d'une glycémie normale",
-        "L'acidocétose ne survient jamais dans le diabète de type 2",
-        "Dans l'EHH, la carence en insuline est relative : cétose et acidose sont absentes ou modérées, alors que déshydratation et hyperosmolalité dominent",
-        "L'EHH se traite d'abord par bicarbonates"
+        "L'IPS élimine une artériopathie",
+        "L'IPS traduit une excellente circulation artérielle",
+        "L'IPS est faussement élevé par des artères incompressibles : il faut mesurer la pression à l'orteil",
+        "L'IPS signe une thrombose veineuse"
       ],
       "a": 2,
-      "e": "Dans l'EHH, l'insuline résiduelle suffit à freiner la cétogenèse, mais pas l'hyperglycémie : la diurèse osmotique prolongée entraîne une déshydratation majeure. L'acidocétose peut survenir dans le DT2 (infection, iSGLT2, carence insulinique) et des formes mixtes existent. Les bicarbonates ne font pas partie du traitement de l'EHH.",
-      "s": "Consensus ADA/EASD/JBDS/AACE/DTS sur les crises hyperglycémiques de l'adulte (Umpierrez et al., Diabetes Care 2024)"
+      "e": "Un IPS > 1,40 évoque une médiacalcose, fréquente en cas de diabète ancien ou de maladie rénale chronique. Il n'élimine donc pas une artériopathie. La pression systolique au gros orteil (ou l'index orteil-bras, anormal en général s'il est ≤ 0,70) et l'écho-Doppler prennent le relais.",
+      "s": "Recommandations ESC 2024 sur les artériopathies périphériques et les maladies de l'aorte"
     },
     {
-      "q": "Chez un adulte récemment diagnostiqué, quel tableau doit faire suspecter un diabète de type 1 plutôt qu'un type 2 ?",
+      "q": "Chez une femme ayant un diabète gestationnel, quels sont les objectifs glycémiques capillaires usuels ?",
       "c": [
-        "Surpoids abdominal, hypertension et hypertriglycéridémie",
-        "Découverte fortuite d'une HbA1c à 6,7 % lors d'un bilan systématique",
-        "Antécédents familiaux de DT2 au premier degré",
-        "Perte de poids involontaire, cétose, hyperglycémie rapidement progressive et IMC normal"
-      ],
-      "a": 3,
-      "e": "Perte de poids, cétose, installation rapide, IMC bas ou normal, maladie auto-immune personnelle ou familiale orientent vers un type 1 (y compris chez l'adulte de plus de 35 ans). Le syndrome métabolique et une découverte fortuite modérée orientent plutôt vers un type 2. En cas de doute : auto-anticorps (anti-GAD d'abord) puis peptide C.",
-      "s": "ADA Standards of Care 2026, section 2 ; consensus ADA/EASD sur le diabète de type 1 de l'adulte (Holt et al., Diabetes Care 2021)"
-    },
-    {
-      "q": "Chez un patient avec LADA confirmé (anti-GAD positifs), quelle classe d'antidiabétique oral est à éviter ?",
-      "c": [
-        "Les sulfamides hypoglycémiants",
-        "La metformine",
-        "Les inhibiteurs de la DPP-4",
-        "Aucune, toutes les classes sont équivalentes"
+        "À jeun < 0,95 g/L et 2 heures après le repas < 1,20 g/L",
+        "À jeun < 1,30 g/L et 2 heures après le repas < 1,80 g/L",
+        "À jeun < 0,60 g/L et 2 heures après le repas < 1,00 g/L",
+        "À jeun < 1,10 g/L, sans objectif après le repas"
       ],
       "a": 0,
-      "e": "Les sulfamides sont déconseillés dans le LADA : ils n'améliorent pas la préservation de la fonction bêta et pourraient accélérer la progression vers l'insulinodépendance, tout en exposant à l'hypoglycémie. La metformine peut se discuter chez un patient avec réserve insulinique conservée et insulinorésistance. Les iDPP-4 et agonistes GLP-1 ont été étudiés dans ce contexte (niveau de preuve limité, à vérifier dans le texte intégral).",
-      "s": "Consensus international sur la prise en charge du LADA (Buzzetti et al., Diabetes 2020)"
+      "e": "Les objectifs sont plus stricts que hors grossesse, pour limiter la macrosomie et ses complications. Si le contrôle se fait 1 heure après le repas, l'objectif usuel est < 1,40 g/L. Des valeurs à jeun de 0,60 g/L ne sont pas un objectif : elles correspondent à une hypoglycémie chez une femme traitée par insuline.",
+      "s": "ADA Standards of Care 2026, section 15 (Management of Diabetes in Pregnancy) ; CNGOF/SFD, recommandations pour la pratique clinique « Le diabète gestationnel » (2010)"
     },
     {
-      "q": "Chez une personne âgée diabétique de type 2, quelle mesure de prévention de l'état hyperglycémique hyperosmolaire est la plus pertinente en soins primaires ?",
+      "q": "Un patient DT2 artéritique décrit depuis 3 semaines une douleur du pied la nuit, soulagée en laissant pendre la jambe, avec une petite nécrose d'orteil. Que faire ?",
       "c": [
-        "Arrêter définitivement tout antidiabétique après 75 ans",
-        "Prescrire systématiquement des bicarbonates en cas de fièvre",
-        "Éduquer le patient et l'entourage aux règles des jours de maladie : hydratation suffisante, surveillance glycémique rapprochée, consultation précoce en cas de fièvre, vomissements ou somnolence",
-        "Supprimer toute surveillance glycémique pour éviter l'anxiété"
+        "Prescrire un traitement de la neuropathie et revoir à 3 mois",
+        "Conseiller d'augmenter la marche et revoir à 6 mois",
+        "Prescrire des bas de compression forte",
+        "L'adresser en urgence à une équipe vasculaire : ischémie menaçant le membre"
+      ],
+      "a": 3,
+      "e": "Une douleur de décubitus ou un trouble trophique (ulcère, nécrose) chez un artéritique évoque une ischémie chronique menaçant le membre. Le risque d'amputation est élevé et une revascularisation doit être discutée rapidement. Une neuropathie associée peut atténuer la douleur et retarder le diagnostic. Une compression forte est contre-indiquée en cas d'ischémie sévère.",
+      "s": "Recommandations ESC 2024 sur les artériopathies périphériques et les maladies de l'aorte"
+    },
+    {
+      "q": "Une femme de 38 ans, antécédent de diabète gestationnel, a une HbA1c à 6,1 % et un IMC à 32 kg/m². Quelle mesure réduit le mieux son risque de diabète de type 2 ?",
+      "c": [
+        "Un simple contrôle dans 5 ans",
+        "Un programme intensif de changement du mode de vie, avec une discussion de la metformine",
+        "Un sulfamide à faible dose",
+        "Une insuline basale à titre préventif"
+      ],
+      "a": 1,
+      "e": "Après un diabète gestationnel, le risque de diabète de type 2 est nettement augmenté. Avec un prédiabète, les mesures sur le mode de vie (perte de poids, activité physique) et la metformine ont réduit ce risque dans l'essai DPP et son suivi. La metformine n'a pas d'indication dans le prédiabète dans toutes les AMM : vérifier le RCP local. Le seuil de prédiabète par l'HbA1c (5,7 à 6,4 %) est celui de l'ADA. Il faut aussi aborder la contraception et le projet de grossesse.",
+      "s": "ADA Standards of Care 2026, section 3 (Prevention or Delay of Diabetes) et section 15"
+    },
+    {
+      "q": "Un homme de 73 ans, DT2, sans maladie cardiovasculaire connue, demande s'il doit prendre de l'aspirine « pour protéger son cœur ». Quelle réponse est la plus adaptée ?",
+      "c": [
+        "Oui, l'aspirine est systématique chez tout diabétique",
+        "Oui, à dose antalgique",
+        "Non en règle générale : après 70 ans, sans maladie établie, le risque hémorragique dépasse le plus souvent le bénéfice",
+        "Oui, à la place de la statine"
       ],
       "a": 2,
-      "e": "La prévention repose sur l'éducation aux « sick-day rules » : boire régulièrement, renforcer l'autosurveillance, suspendre temporairement certains médicaments en cas de déshydratation (metformine, iSGLT2, diurétiques selon avis), et alerter rapidement. L'isolement social et la soif émoussée du sujet âgé sont des facteurs de risque majeurs.",
-      "s": "ADA Standards of Care 2026, sections 13 (Older Adults) et 16 (Diabetes Care in the Hospital) ; consensus crises hyperglycémiques (Umpierrez et al., Diabetes Care 2024)"
+      "e": "En prévention primaire, l'aspirine n'est pas systématique. Elle peut se discuter au cas par cas chez un patient à haut risque cardiovasculaire et à faible risque hémorragique, mais la balance est en général défavorable après 70 ans. En prévention secondaire (infarctus, AVC ischémique, artériopathie symptomatique), un antiagrégant reste indiqué. La statine et le contrôle tensionnel gardent leur place.",
+      "s": "ADA Standards of Care 2026, section 10 (Cardiovascular Disease and Risk Management) ; essai ASCEND (N Engl J Med 2018)"
     }
   ]
 }
