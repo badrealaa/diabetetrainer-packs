@@ -1,0 +1,160 @@
+{
+  "format": "diabetetrainer-pack",
+  "version": 1,
+  "id": "pack-2026-12-15",
+  "titre": "Pack 16 : prédiabète et diabète de type 2 après un syndrome coronarien aigu",
+  "date": "2026-12-15",
+  "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
+  "cas": [
+    {
+      "id": "pack-2026-12-15c1",
+      "titre": "Homme de 47 ans, glycémie à jeun à 1,16 g/L et surpoids abdominal",
+      "niveau": "Diagnostic et prévention",
+      "enonce": "Homme de 47 ans, chauffeur de taxi, vu pour un certificat. Sédentaire, IMC 31 kg/m², tour de taille 108 cm, père diabétique de type 2. Pression artérielle 134/84 mmHg. Bilan à jeun : glycémie 1,16 g/L, contrôlée à 1,14 g/L une semaine plus tard ; HbA1c 6,1 % ; triglycérides 1,9 g/L ; HDL-c 0,38 g/L. Pas de symptôme. Il ne prend aucun traitement. Le cas est fictif.",
+      "questions": [
+        {
+          "q": "Comment interpréter ce bilan ?",
+          "c": [
+            "Diabète de type 2 confirmé par deux glycémies à jeun supérieures à 1,10 g/L",
+            "Bilan normal, car l'HbA1c est inférieure à 6,5 %",
+            "Prédiabète (hyperglycémie modérée à jeun avec HbA1c entre 5,7 et 6,4 %), sans diabète",
+            "Diabète débutant, à confirmer par une HGPO avant toute mesure"
+          ],
+          "a": 2,
+          "e": "Le diabète se définit par une glycémie à jeun ≥ 1,26 g/L (7 mmol/L) à deux reprises, ou une HbA1c ≥ 6,5 % selon l'ADA. Une glycémie à jeun entre 1,10 et 1,25 g/L correspond à l'hyperglycémie modérée à jeun (seuil OMS, repris en France) ; l'ADA retient un seuil bas à 1,00 g/L. Une HbA1c entre 5,7 et 6,4 % définit aussi le prédiabète selon l'ADA. Ici, les deux critères concordent : prédiabète, sans diabète. L'HGPO n'est pas nécessaire pour décider de la prise en charge.",
+          "s": "ADA Standards of Care in Diabetes 2026, section 2 (Diagnosis and Classification of Diabetes)"
+        },
+        {
+          "q": "Quelle est la mesure prioritaire ?",
+          "c": [
+            "Programme structuré de modification du mode de vie, visant une perte d'au moins 7 % du poids et au moins 150 minutes d'activité physique modérée par semaine",
+            "Metformine d'emblée à dose pleine, sans mesure hygiéno-diététique",
+            "Simple surveillance de la glycémie dans 5 ans",
+            "Sulfamide hypoglycémiant à faible dose pour « protéger » le pancréas"
+          ],
+          "a": 0,
+          "e": "Les programmes de type Diabetes Prevention Program réduisent d'environ 58 % le passage au diabète sur 3 ans. Les objectifs sont une perte de poids d'au moins 7 % et au moins 150 minutes par semaine d'activité d'intensité modérée. La metformine peut être discutée en complément selon l'ADA, surtout si IMC ≥ 35 kg/m², âge < 60 ans ou antécédent de diabète gestationnel. En France, cette indication de prévention est hors AMM (à vérifier dans le RCP). Il faut aussi prendre en charge les autres facteurs de risque cardiovasculaire (lipides, tension, tabac).",
+          "s": "ADA Standards of Care in Diabetes 2026, section 3 (Prevention or Delay of Diabetes and Associated Comorbidities) ; HAS, diabète de type 2 (2024)"
+        },
+        {
+          "q": "À quel rythme surveiller la glycémie chez ce patient ?",
+          "c": [
+            "Tous les 3 mois, avec autosurveillance glycémique quotidienne",
+            "Au moins une fois par an",
+            "Uniquement en cas de symptômes cardinaux (polyurie, polydipsie)",
+            "Tous les 10 ans"
+          ],
+          "a": 1,
+          "e": "En cas de prédiabète, l'ADA recommande un contrôle au moins annuel (glycémie à jeun ou HbA1c) pour dépister l'évolution vers le diabète. L'autosurveillance glycémique n'a pas d'intérêt à ce stade. Attendre des symptômes ferait méconnaître un diabète souvent asymptomatique pendant des années.",
+          "s": "ADA Standards of Care in Diabetes 2026, sections 2 et 3"
+        }
+      ]
+    },
+    {
+      "id": "pack-2026-12-15c2",
+      "titre": "Femme de 63 ans, DT2, sortie d'hospitalisation pour syndrome coronarien aigu",
+      "niveau": "Complications cardiovasculaires",
+      "enonce": "Femme de 63 ans, diabète de type 2 depuis 9 ans, sous metformine 1 000 mg deux fois par jour. Hospitalisée il y a 3 semaines pour un syndrome coronarien aigu sans sus-décalage du segment ST, traité par angioplastie avec stent actif. Traitement de sortie : aspirine, ticagrélor, atorvastatine 80 mg, bisoprolol, ramipril. Fraction d'éjection 55 %. HbA1c 7,4 %. DFG 68 mL/min/1,73 m², albuminurie normale. LDL-c à 0,82 g/L (2,1 mmol/L) un mois après l'introduction de la statine. IMC 29 kg/m². Le cas est fictif.",
+      "questions": [
+        {
+          "q": "Quelle modification du traitement antidiabétique est la plus justifiée ?",
+          "c": [
+            "Aucune, car l'HbA1c est proche de 7 %",
+            "Ajouter un sulfamide hypoglycémiant pour atteindre une HbA1c < 6,5 %",
+            "Remplacer la metformine par de l'insuline basale",
+            "Ajouter un iSGLT2 ou un agoniste du récepteur du GLP-1 à bénéfice cardiovasculaire démontré, indépendamment de l'HbA1c"
+          ],
+          "a": 3,
+          "e": "En cas de maladie cardiovasculaire athéromateuse avérée, l'ESC (2023) et l'ADA recommandent d'ajouter un iSGLT2 ou un agoniste du récepteur du GLP-1 ayant montré un bénéfice cardiovasculaire, quel que soit le niveau d'HbA1c et le traitement en cours. Le choix tient compte du poids, de la fonction rénale, de la tolérance et de l'accès au médicament. Les sulfamides exposent à l'hypoglycémie sans bénéfice cardiovasculaire démontré. L'insuline n'est pas indiquée ici.",
+          "s": "ESC 2023, recommandations sur la prise en charge des maladies cardiovasculaires chez le patient diabétique ; ADA Standards of Care in Diabetes 2026, sections 9 et 10"
+        },
+        {
+          "q": "Quelle conduite adopter pour le LDL-cholestérol ?",
+          "c": [
+            "Ajouter l'ézétimibe, car la cible est < 0,55 g/L (1,4 mmol/L) avec une baisse d'au moins 50 %",
+            "Ne rien changer, la cible étant < 1,0 g/L",
+            "Remplacer l'atorvastatine par de la pravastatine, mieux tolérée",
+            "Arrêter la statine dans 1 an si le LDL-c est normalisé"
+          ],
+          "a": 0,
+          "e": "Diabète et maladie coronaire définissent un risque cardiovasculaire très élevé. L'ESC fixe une cible de LDL-c < 1,4 mmol/L (0,55 g/L) et une réduction d'au moins 50 % par rapport à la valeur initiale. Sous statine à forte intensité à dose maximale tolérée, l'étape suivante est l'ajout d'ézétimibe, puis, si besoin, un inhibiteur de PCSK9 selon les conditions de prise en charge. La statine se poursuit au long cours.",
+          "s": "ESC/EAS 2019 sur les dyslipidémies (mise à jour ciblée 2025, à vérifier dans le texte intégral) ; ESC 2023, diabète et maladies cardiovasculaires"
+        },
+        {
+          "q": "Concernant la double antiagrégation plaquettaire (aspirine + ticagrélor), quel message est juste ?",
+          "c": [
+            "Elle s'arrête à la sortie de l'hôpital chez le diabétique",
+            "Elle est prévue en règle pour 12 mois après le syndrome coronarien aigu ; ne pas l'interrompre sans avis du cardiologue",
+            "Le ticagrélor doit être remplacé par un AVK pendant 3 mois",
+            "L'aspirine peut être arrêtée sans avis dès que l'HbA1c est < 7 %"
+          ],
+          "a": 1,
+          "e": "Après un syndrome coronarien aigu traité par angioplastie, la durée habituelle de la double antiagrégation est de 12 mois. Elle peut être raccourcie ou adaptée selon le risque hémorragique et ischémique, mais cette décision revient au cardiologue. Un arrêt prématuré expose à la thrombose de stent. Le médecin généraliste vérifie l'observance et le risque hémorragique (par exemple en cas d'association à un AINS).",
+          "s": "ESC 2023, recommandations sur les syndromes coronariens aigus"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Selon l'ADA, à partir de quel âge dépister le diabète de type 2 chez tous les adultes, même sans facteur de risque ?",
+      "c": [
+        "25 ans",
+        "35 ans",
+        "50 ans",
+        "65 ans"
+      ],
+      "a": 1,
+      "e": "L'ADA recommande un dépistage chez tous les adultes à partir de 35 ans, et plus tôt en cas de surpoids ou d'obésité associés à au moins un facteur de risque. Si le résultat est normal, le dépistage est répété au moins tous les 3 ans. En France, la HAS propose un dépistage ciblé sur les facteurs de risque, à partir de 45 ans notamment (à vérifier dans le texte intégral).",
+      "s": "ADA Standards of Care in Diabetes 2026, section 2"
+    },
+    {
+      "q": "Quelle définition de la rémission du diabète de type 2 est retenue par le consensus international de 2021 ?",
+      "c": [
+        "Glycémie à jeun < 1,00 g/L sous metformine",
+        "HbA1c < 7 % sous un seul antidiabétique",
+        "Disparition des complications microvasculaires",
+        "HbA1c < 6,5 % au moins 3 mois après l'arrêt de tout traitement hypoglycémiant"
+      ],
+      "a": 3,
+      "e": "Le consensus ADA/EASD/Diabetes UK de 2021 définit la rémission par une HbA1c < 6,5 % mesurée au moins 3 mois après l'arrêt de tout traitement hypoglycémiant. Une perte de poids importante (environ 15 kg dans l'essai DiRECT) peut y conduire. La rémission n'est pas une guérison : le suivi des complications et le contrôle au moins annuel de l'HbA1c restent nécessaires.",
+      "s": "Riddle MC et al., Consensus Report: Definition and Interpretation of Remission in Type 2 Diabetes, Diabetes Care 2021 ; essai DiRECT (Lean et al., Lancet 2018)"
+    },
+    {
+      "q": "Chez un patient diabétique de type 2 avec maladie coronaire avérée, quand l'ESC recommande-t-elle un iSGLT2 ou un agoniste du récepteur du GLP-1 à bénéfice cardiovasculaire démontré ?",
+      "c": [
+        "Seulement si l'HbA1c dépasse 8 %",
+        "Seulement après échec de la metformine et d'un sulfamide",
+        "Indépendamment de l'HbA1c et du traitement hypoglycémiant en cours",
+        "Seulement en présence d'une insuffisance cardiaque"
+      ],
+      "a": 2,
+      "e": "L'ESC 2023 recommande ces classes en cas de maladie cardiovasculaire athéromateuse pour réduire les événements cardiovasculaires, indépendamment de l'HbA1c et du traitement en cours. Il s'agit d'une indication de protection cardiovasculaire, pas seulement glycémique.",
+      "s": "ESC 2023, recommandations sur la prise en charge des maladies cardiovasculaires chez le patient diabétique"
+    },
+    {
+      "q": "Quelle est la cible de LDL-c recommandée par l'ESC chez un patient diabétique à risque cardiovasculaire très élevé ?",
+      "c": [
+        "< 0,55 g/L (1,4 mmol/L) et baisse d'au moins 50 %",
+        "< 1,0 g/L (2,6 mmol/L)",
+        "< 1,3 g/L (3,4 mmol/L)",
+        "Pas de cible : seule la dose de statine compte"
+      ],
+      "a": 0,
+      "e": "Chez le patient à risque très élevé (maladie cardiovasculaire avérée, ou atteinte d'organe cible sévère), la cible est un LDL-c < 1,4 mmol/L (0,55 g/L) avec une réduction d'au moins 50 %. La cible < 1,8 mmol/L (0,70 g/L) concerne le risque élevé.",
+      "s": "ESC/EAS 2019 sur les dyslipidémies ; ESC 2023, diabète et maladies cardiovasculaires"
+    },
+    {
+      "q": "Chez une personne prédiabétique, quel profil incite le plus, selon l'ADA, à discuter la metformine en prévention ?",
+      "c": [
+        "Homme de 75 ans, IMC 24 kg/m²",
+        "Femme de 38 ans, IMC 36 kg/m², antécédent de diabète gestationnel",
+        "Homme de 68 ans avec DFG à 25 mL/min/1,73 m²",
+        "Adolescent de 15 ans de poids normal"
+      ],
+      "a": 1,
+      "e": "L'ADA propose de discuter la metformine en prévention du diabète surtout chez les personnes de 25 à 59 ans avec un IMC ≥ 35 kg/m², une glycémie plus élevée ou un antécédent de diabète gestationnel, groupes chez qui le bénéfice était le plus net dans le DPP. Le DFG < 30 mL/min/1,73 m² contre-indique la metformine. En France, cet usage préventif est hors AMM (à vérifier dans le RCP). Le mode de vie reste la base.",
+      "s": "ADA Standards of Care in Diabetes 2026, section 3 ; RCP metformine (ANSM)"
+    }
+  ]
+}
