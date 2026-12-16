@@ -2490,6 +2490,166 @@
           "s": "ADA Standards of Care in Diabetes 2026, section 3 ; RCP metformine (ANSM)"
         }
       ]
+    },
+    {
+      "format": "diabetetrainer-pack",
+      "version": 1,
+      "id": "pack-2026-12-16",
+      "titre": "Pack 17 : hypoglycémie au volant sous sulfamide et sur-basalisation de l'insuline",
+      "date": "2026-12-16",
+      "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
+      "cas": [
+        {
+          "id": "pack-2026-12-16c1",
+          "titre": "Homme de 59 ans, chauffeur poids lourd, malaise au volant sous gliclazide",
+          "niveau": "Hypoglycémie et sécurité",
+          "enonce": "Homme de 59 ans, chauffeur poids lourd, diabétique de type 2 depuis 9 ans. Traitement : metformine 1 g matin et soir, gliclazide LM 120 mg le matin. Il consulte après un épisode survenu hier en fin de matinée, après avoir sauté son petit-déjeuner : sueurs, tremblements, vision floue au volant ; il s'est arrêté sur une aire et a mesuré 0,58 g/L, puis s'est resucré. Deux épisodes plus légers le mois dernier. HbA1c 6,6 % ; DFG 72 mL/min/1,73 m² ; IMC 29 kg/m² ; pas de maladie cardiovasculaire ni d'albuminurie connues. Le cas est fictif.",
+          "questions": [
+            {
+              "q": "Quelle modification thérapeutique est la plus appropriée ?",
+              "c": [
+                "Arrêter le gliclazide ; si un traitement complémentaire de la metformine reste nécessaire, choisir une classe qui n'expose pas à l'hypoglycémie (iDPP4, iSGLT2 ou agoniste du récepteur du GLP-1)",
+                "Maintenir le gliclazide et conseiller simplement de ne plus sauter de repas",
+                "Arrêter la metformine, responsable des hypoglycémies",
+                "Augmenter le gliclazide le soir et le diminuer le matin pour mieux couvrir les trajets"
+              ],
+              "a": 0,
+              "e": "Les sulfamides hypoglycémiants stimulent la sécrétion d'insuline indépendamment de la glycémie et sont la principale cause d'hypoglycémie parmi les antidiabétiques oraux ; la metformine seule n'en provoque pas. Avec une HbA1c à 6,6 %, des hypoglycémies répétées et un métier à risque, le sulfamide doit être arrêté (une simple réduction est moins sûre ici). Si l'HbA1c remonte au-dessus de la cible individualisée, on ajoute un traitement sans risque hypoglycémique propre ; le choix tient compte du poids, du rein et du risque cardiovasculaire.",
+              "s": "ADA Standards of Care in Diabetes 2026, sections 6 (Glycemic Goals and Hypoglycemia) et 9 (Pharmacologic Approaches) ; HAS 2024, stratégie thérapeutique du diabète de type 2"
+            },
+            {
+              "q": "Le patient propose de remplacer le gliclazide par du répaglinide, « plus court ». Qu'en pensez-vous ?",
+              "c": [
+                "C'est une bonne solution : les glinides n'exposent pas à l'hypoglycémie",
+                "Ce n'est pas adapté : les glinides sont aussi des insulinosécréteurs et exposent au risque d'hypoglycémie",
+                "Le répaglinide est contre-indiqué avec la metformine",
+                "C'est la seule alternative possible chez un chauffeur professionnel"
+              ],
+              "a": 1,
+              "e": "Les glinides (répaglinide) stimulent la sécrétion d'insuline comme les sulfamides. Leur durée d'action est plus courte, mais le risque d'hypoglycémie persiste, surtout en cas de repas sauté. Chez un conducteur professionnel ayant déjà fait des hypoglycémies, on privilégie les classes sans risque hypoglycémique propre. L'association répaglinide-metformine n'est pas contre-indiquée.",
+              "s": "RCP du répaglinide (ANSM), rubrique mises en garde ; ADA Standards of Care in Diabetes 2026, section 9"
+            },
+            {
+              "q": "Quel conseil concernant la conduite est le plus juste ?",
+              "c": [
+                "Aucun conseil n'est nécessaire, car l'hypoglycémie était modérée",
+                "Interdire définitivement toute conduite à cause du diabète",
+                "Conseiller de conduire uniquement la nuit, quand les glycémies sont plus stables",
+                "Contrôler la glycémie avant de conduire et lors des longs trajets, garder du sucre à portée de main, s'arrêter dès les premiers symptômes ; informer que le diabète traité par un médicament hypoglycémiant relève d'un avis médical d'aptitude, plus strict pour les permis du groupe lourd"
+              ],
+              "a": 3,
+              "e": "En cas d'hypoglycémie au volant, il faut s'arrêter, se resucrer et ne reprendre la route qu'après récupération complète et contrôle de la glycémie. En France, l'arrêté du 28 mars 2022 classe le diabète traité par un médicament pouvant provoquer une hypoglycémie parmi les affections soumises à un avis médical pour le permis de conduire, avec des exigences renforcées pour le groupe lourd ; les hypoglycémies sévères récurrentes peuvent être incompatibles avec la conduite professionnelle (modalités précises à vérifier dans le texte intégral). Le médecin traitant informe le patient et trace cette information dans le dossier ; il ne fait pas lui-même le contrôle d'aptitude.",
+              "s": "Arrêté du 28 mars 2022 relatif aux affections médicales et au permis de conduire (Légifrance) ; ADA Standards of Care in Diabetes 2026, section 6"
+            }
+          ]
+        },
+        {
+          "id": "pack-2026-12-16c2",
+          "titre": "Femme de 68 ans, glargine 48 U/j et HbA1c à 8,4 %",
+          "niveau": "Intensification",
+          "enonce": "Femme de 68 ans, 78 kg, diabétique de type 2 depuis 14 ans, hypertendue. Traitement : metformine 1 g matin et soir, insuline glargine U100 48 U le soir (dose augmentée régulièrement depuis 1 an). Carnet : glycémies au coucher entre 2,40 et 2,80 g/L, glycémies au réveil entre 1,05 et 1,25 g/L ; une hypoglycémie à 0,62 g/L vers 4 h du matin la semaine dernière. HbA1c 8,4 %. DFG 64 mL/min/1,73 m², pas d'albuminurie, pas de maladie cardiovasculaire avérée. IMC 31 kg/m². Le cas est fictif.",
+          "questions": [
+            {
+              "q": "Comment interpréter cette situation ?",
+              "c": [
+                "Insuline basale encore insuffisante : il faut augmenter la glargine jusqu'à normaliser l'HbA1c",
+                "Effet Somogyi à corriger en augmentant la dose du soir",
+                "Sur-basalisation probable : dose de basale supérieure à environ 0,5 U/kg/j, grand écart entre la glycémie du coucher et celle du réveil, hypoglycémie nocturne, alors que la glycémie à jeun est déjà proche de la cible",
+                "Résistance à la metformine, qu'il faut arrêter"
+              ],
+              "a": 2,
+              "e": "L'ADA décrit des signes de sur-basalisation : dose de basale au-delà d'environ 0,5 U/kg/j, écart coucher-réveil important (de l'ordre de 0,50 g/L ou plus), hypoglycémies, forte variabilité. Ici, 48 U pour 78 kg font environ 0,6 U/kg/j. La glycémie du réveil est presque à la cible : l'HbA1c élevée vient des hyperglycémies post-prandiales et de la journée, que l'insuline basale ne corrige pas. Augmenter encore la basale accroît surtout le risque d'hypoglycémie nocturne.",
+              "s": "ADA Standards of Care in Diabetes 2026, section 9 (Pharmacologic Approaches to Glycemic Treatment), intensification du traitement injectable"
+            },
+            {
+              "q": "Quelle est l'étape d'intensification la plus appropriée ?",
+              "c": [
+                "Ajouter un agoniste du récepteur du GLP-1 (ou passer à une association fixe insuline basale + GLP-1), en réduisant la dose de glargine pour limiter les hypoglycémies",
+                "Passer d'emblée à un schéma basal-bolus avec 3 injections d'insuline rapide",
+                "Ajouter un sulfamide hypoglycémiant",
+                "Augmenter la glargine de 10 % tous les 3 jours"
+              ],
+              "a": 0,
+              "e": "Quand l'HbA1c reste au-dessus de la cible sous insuline basale, l'ADA recommande d'ajouter un agoniste du récepteur du GLP-1 (ou un double agoniste GIP/GLP-1) avant l'insuline prandiale : efficacité sur les glycémies post-prandiales, moins d'hypoglycémies et perte de poids. Des associations fixes existent (insuline dégludec + liraglutide, glargine + lixisénatide). La réduction de la basale (souvent de l'ordre de 10 à 20 %, à adapter au profil glycémique et au RCP — à vérifier dans le texte intégral) est justifiée ici par l'hypoglycémie nocturne. L'insuline prandiale reste une option secondaire ; ajouter un sulfamide à l'insuline augmente le risque d'hypoglycémie.",
+              "s": "ADA Standards of Care in Diabetes 2026, section 9 ; HAS 2024, stratégie thérapeutique du diabète de type 2 ; RCP des associations fixes (ANSM)"
+            },
+            {
+              "q": "Quel outil de surveillance glycémique est le plus utile chez cette patiente ?",
+              "c": [
+                "Aucune autosurveillance : l'HbA1c tous les 3 mois suffit",
+                "Une seule glycémie capillaire par semaine, le matin",
+                "La mesure continue du glucose (capteur), qui montre les hypoglycémies nocturnes et le profil de la journée ; à défaut, des glycémies capillaires à plusieurs moments de la journée",
+                "Le dosage de la fructosamine chaque mois"
+              ],
+              "a": 2,
+              "e": "L'ADA recommande de proposer la mesure continue du glucose aux adultes diabétiques sous insuline, y compris sous insuline basale seule. Elle repère les hypoglycémies nocturnes et la variabilité, et aide à ajuster la basale et le traitement ajouté. En France, les conditions de prise en charge des capteurs dépendent de la liste des produits remboursables (à vérifier dans le texte intégral) ; à défaut, on demande des glycémies capillaires au réveil, avant et après les repas, et au coucher.",
+              "s": "ADA Standards of Care in Diabetes 2026, section 7 (Diabetes Technology)"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "À quels patients faut-il prescrire du glucagon selon l'ADA ?",
+          "c": [
+            "Uniquement aux patients diabétiques de type 1",
+            "À tous les patients traités par insuline ou à risque élevé d'hypoglycémie de niveau 2 ou 3, avec une formation de l'entourage",
+            "À aucun patient en ville : le glucagon est réservé au SAMU",
+            "Uniquement aux patients sous metformine"
+          ],
+          "a": 1,
+          "e": "L'ADA recommande de prescrire du glucagon à toute personne sous insuline ou à risque élevé d'hypoglycémie de niveau 2 ou 3, et de former l'entourage à son utilisation. Les formes prêtes à l'emploi (glucagon nasal, par exemple) sont plus simples à administrer que les kits à reconstituer.",
+          "s": "ADA Standards of Care in Diabetes 2026, section 6 (Glycemic Goals and Hypoglycemia)"
+        },
+        {
+          "q": "Chez un patient avec des hypoglycémies non ressenties, quelle mesure aide à restaurer la perception des symptômes ?",
+          "c": [
+            "Éviter strictement toute hypoglycémie pendant plusieurs semaines, en relevant temporairement les cibles glycémiques",
+            "Augmenter les doses d'insuline pour mieux contrôler l'HbA1c",
+            "Ajouter un bêtabloquant non sélectif",
+            "Il n'existe aucune mesure efficace"
+          ],
+          "a": 0,
+          "e": "Les hypoglycémies répétées émoussent la contre-régulation et les symptômes d'alerte. Éviter strictement toute hypoglycémie pendant plusieurs semaines permet souvent de restaurer en partie la perception des symptômes et de réduire le risque d'épisode sévère. On relève les cibles temporairement et on réévalue le traitement (désintensification, classes moins hypoglycémiantes, capteur de glucose).",
+          "s": "ADA Standards of Care in Diabetes 2026, section 6 (Glycemic Goals and Hypoglycemia)"
+        },
+        {
+          "q": "Sous bêtabloquant, quel signe d'hypoglycémie est habituellement conservé ?",
+          "c": [
+            "La tachycardie",
+            "Les tremblements",
+            "Les palpitations",
+            "Les sueurs"
+          ],
+          "a": 3,
+          "e": "Les bêtabloquants peuvent masquer les signes adrénergiques de l'hypoglycémie (tachycardie, palpitations, tremblements). Les sueurs, qui dépendent surtout d'une transmission cholinergique sympathique, sont en général conservées. Il faut en informer le patient sous insuline ou sulfamide et lui apprendre à mesurer sa glycémie au moindre doute.",
+          "s": "RCP des bêtabloquants (ANSM), rubrique mises en garde et précautions d'emploi"
+        },
+        {
+          "q": "Que contient une association fixe injectable de type « insuline dégludec + liraglutide » ou « glargine + lixisénatide » ?",
+          "c": [
+            "Une insuline rapide et une insuline basale",
+            "Une insuline basale et un agoniste du récepteur du GLP-1",
+            "Une insuline basale et un iSGLT2",
+            "Un agoniste du GLP-1 et un iDPP4"
+          ],
+          "a": 1,
+          "e": "Ces associations fixes réunissent une insuline basale et un agoniste du récepteur du GLP-1 dans un même stylo, en une injection par jour. Elles servent à intensifier un traitement par insuline basale (ou par agoniste du GLP-1) avec moins d'hypoglycémies et de prise de poids qu'un schéma basal-bolus. Chaque produit a une dose maximale propre, indiquée dans son RCP.",
+          "s": "ADA Standards of Care in Diabetes 2026, section 9 ; RCP des associations fixes (ANSM)"
+        },
+        {
+          "q": "Un patient de 78 ans sous glibenclamide est resucré à domicile après une hypoglycémie sévère. Quelle est la conduite la plus prudente ?",
+          "c": [
+            "Le laisser seul à domicile, puisque la glycémie est revenue à la normale",
+            "Doubler la dose de sulfamide le lendemain",
+            "Prévoir une surveillance prolongée (souvent hospitalière), car l'hypoglycémie sous sulfamide peut récidiver pendant plusieurs heures ; puis revoir le traitement",
+            "Lui injecter de l'insuline rapide pour « stabiliser » la glycémie"
+          ],
+          "a": 2,
+          "e": "L'hypoglycémie due à un sulfamide, surtout à longue durée d'action comme le glibenclamide, peut être prolongée et récidiver après un resucrage initial efficace, en particulier chez le sujet âgé ou en cas d'insuffisance rénale. Le RCP recommande une surveillance prolongée, souvent hospitalière, et un apport glucidique continu si besoin. Ensuite, on arrête ou remplace le sulfamide et on revoit les cibles glycémiques.",
+          "s": "RCP du glibenclamide (ANSM), rubriques mises en garde et surdosage ; ADA Standards of Care in Diabetes 2026, sections 6 et 13 (Older Adults)"
+        }
+      ]
     }
   ]
 }
