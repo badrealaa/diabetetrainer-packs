@@ -2650,6 +2650,166 @@
           "s": "RCP du glibenclamide (ANSM), rubriques mises en garde et surdosage ; ADA Standards of Care in Diabetes 2026, sections 6 et 13 (Older Adults)"
         }
       ]
+    },
+    {
+      "format": "diabetetrainer-pack",
+      "version": 1,
+      "id": "pack-2026-12-17",
+      "titre": "Pack 18 : hyperglycémie majeure au diagnostic et maladie rénale chronique sévère",
+      "date": "2026-12-17",
+      "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
+      "cas": [
+        {
+          "id": "pack-2026-12-17c1",
+          "titre": "Homme de 44 ans, syndrome polyuro-polydipsique et HbA1c à 11,8 %",
+          "niveau": "Diagnostic et instauration",
+          "enonce": "Homme de 44 ans, commercial, consulte pour une soif intense, des levers nocturnes pour uriner et une perte de 6 kg en deux mois sans régime. IMC 31 kg/m², tour de taille 108 cm. Père diabétique de type 2. Pas de vomissements, pas de douleur abdominale, état général conservé, examen clinique sans signe de déshydratation. Glycémie veineuse 3,2 g/L, HbA1c 11,8 %, bandelette urinaire : glucose +++, cétones traces ; cétonémie capillaire 0,4 mmol/L. DFG 98 mL/min/1,73 m², bilan hépatique normal. Le cas est fictif.",
+          "questions": [
+            {
+              "q": "En l'absence de cétose significative et de signe de gravité, quelle stratégie initiale est la plus appropriée ?",
+              "c": [
+                "Débuter une insuline basale en association à la metformine, avec éducation à l'autosurveillance glycémique, puis réévaluer pour une éventuelle désescalade",
+                "Prescrire des règles hygiéno-diététiques seules et revoir le patient dans 3 mois",
+                "Débuter la metformine seule à faible dose et attendre 6 mois avant toute réévaluation",
+                "Débuter un sulfamide hypoglycémiant à dose maximale en monothérapie"
+              ],
+              "a": 0,
+              "e": "Devant une hyperglycémie symptomatique avec signes de catabolisme (perte de poids), une HbA1c > 10 % ou une glycémie ≥ 3 g/L, l'ADA recommande d'envisager une insuline d'emblée. La metformine peut être associée (DFG normal, pas de contre-indication). Les règles hygiéno-diététiques seules ou une monothérapie orale lente laisseraient persister la glucotoxicité. Une cétose franche, des vomissements ou une déshydratation imposeraient au contraire une prise en charge en urgence.",
+              "s": "ADA Standards of Care in Diabetes 2026, section 9 (Pharmacologic Approaches to Glycemic Treatment)"
+            },
+            {
+              "q": "Quelles modalités d'instauration de l'insuline basale sont les plus conformes aux recommandations ?",
+              "c": [
+                "Débuter à 10 U/j (ou 0,1 à 0,2 U/kg/j) le soir, puis ajuster par paliers de 2 U environ tous les 3 jours selon la glycémie à jeun, avec une cible à jeun d'environ 0,80 à 1,30 g/L",
+                "Débuter à 1 U/kg/j d'emblée pour normaliser la glycémie en 48 heures",
+                "Débuter à 10 U/j sans aucune titration ni autosurveillance",
+                "Débuter directement un schéma basal-bolus à 4 injections chez tout patient avec HbA1c > 10 %"
+              ],
+              "a": 0,
+              "e": "L'ADA propose une dose initiale de 10 U/j ou de 0,1 à 0,2 U/kg/j, puis une titration selon un algorithme (par exemple +2 U tous les 3 jours) jusqu'à la cible de glycémie à jeun individualisée, souvent 0,80 à 1,30 g/L. Une dose initiale élevée expose à l'hypoglycémie ; l'absence de titration rend l'insuline inefficace. Le schéma basal-bolus n'est pas nécessaire en première intention chez ce patient sans cétose.",
+              "s": "ADA Standards of Care in Diabetes 2026, sections 6 (Glycemic Goals and Hypoglycemia) et 9 (Pharmacologic Approaches to Glycemic Treatment)"
+            },
+            {
+              "q": "Trois mois plus tard : HbA1c 6,9 %, insuline glargine 22 U/j, metformine 1 g × 2, perte de poids volontaire de 3 kg, aucune hypoglycémie. Quelle attitude est la plus raisonnable ?",
+              "c": [
+                "Discuter une désescalade : réduire puis arrêter l'insuline en relais par un traitement non insulinique adapté au profil (par exemple un agoniste du récepteur du GLP-1 chez ce patient obèse), sous surveillance glycémique",
+                "Maintenir obligatoirement l'insuline à vie, puisqu'elle a été nécessaire au diagnostic",
+                "Arrêter tous les traitements, le diabète étant guéri",
+                "Ajouter une insuline rapide au repas principal pour atteindre une HbA1c < 6 %"
+              ],
+              "a": 0,
+              "e": "Une fois la glucotoxicité levée, l'insuline instaurée au diagnostic peut souvent être réduite ou arrêtée au profit d'un traitement non insulinique, choisi selon le poids, le risque cardiovasculaire et rénal. Une surveillance rapprochée permet de vérifier le maintien de l'équilibre. Arrêter tout traitement serait inadapté ; viser une HbA1c < 6 % sous insuline exposerait à l'hypoglycémie sans bénéfice démontré.",
+              "s": "ADA Standards of Care in Diabetes 2026, section 9 (Pharmacologic Approaches to Glycemic Treatment) ; HAS 2024, stratégie thérapeutique du diabète de type 2"
+            }
+          ]
+        },
+        {
+          "id": "pack-2026-12-17c2",
+          "titre": "Femme de 74 ans, DT2, DFG à 27 et albuminurie A3",
+          "niveau": "Complications rénales",
+          "enonce": "Femme de 74 ans, diabétique de type 2 depuis 18 ans, hypertendue. Traitement : metformine 850 mg matin et soir, sitagliptine 100 mg/j, ramipril 10 mg/j, amlodipine 5 mg/j, atorvastatine 40 mg/j. Bilan de contrôle (stable sur deux dosages à 3 mois d'intervalle) : DFG 27 mL/min/1,73 m², rapport albuminurie/créatininurie 480 mg/g (54 mg/mmol), kaliémie 4,6 mmol/L, HbA1c 7,4 %. PA 136/80 mmHg. Pas d'insuffisance cardiaque connue. Autonome, vit avec son mari. Le cas est fictif.",
+          "questions": [
+            {
+              "q": "Quelle adaptation de son traitement antidiabétique actuel est nécessaire ?",
+              "c": [
+                "Arrêter la metformine (contre-indiquée si DFG < 30) et réduire la sitagliptine à 25 mg/j",
+                "Poursuivre la metformine à la même dose et arrêter la sitagliptine",
+                "Réduire la metformine à 500 mg/j et maintenir la sitagliptine à 100 mg/j",
+                "Aucune adaptation : les deux molécules sont sans élimination rénale"
+              ],
+              "a": 0,
+              "e": "Selon le RCP, la metformine est contre-indiquée lorsque le DFG est inférieur à 30 mL/min (risque d'acidose lactique) ; entre 30 et 45, la dose maximale est réduite. La sitagliptine est éliminée par le rein : sa posologie est de 50 mg/j pour un DFG entre 30 et 45, et de 25 mg/j en dessous de 30 (à vérifier dans le RCP). La linagliptine, à élimination surtout biliaire, ne nécessite pas d'adaptation.",
+              "s": "RCP de la metformine et de la sitagliptine (ANSM), rubriques posologie et contre-indications ; KDIGO 2022 Diabetes Management in CKD"
+            },
+            {
+              "q": "Faut-il instaurer un inhibiteur de SGLT2 chez cette patiente ?",
+              "c": [
+                "Oui : il est recommandé pour la néphroprotection et la protection cardiovasculaire dès un DFG ≥ 20, même si son effet hypoglycémiant est faible à ce niveau de fonction rénale",
+                "Non : les iSGLT2 sont contre-indiqués dès que le DFG passe sous 45",
+                "Non : son HbA1c à 7,4 % est proche de la cible, il n'y a donc pas d'indication",
+                "Oui, mais uniquement pour faire baisser l'HbA1c, et il faudra l'arrêter si le DFG baisse de quelques points à l'instauration"
+              ],
+              "a": 0,
+              "e": "KDIGO recommande un iSGLT2 chez les patients DT2 avec maladie rénale chronique et DFG ≥ 20 mL/min/1,73 m², puis sa poursuite jusqu'à la dialyse ou la transplantation, indépendamment de l'HbA1c. L'efficacité glycémique diminue avec le DFG mais le bénéfice rénal et cardiovasculaire persiste. Une baisse initiale modérée et réversible du DFG est attendue et ne justifie pas l'arrêt. Le seuil exact d'instauration diffère selon la molécule (à vérifier dans le RCP).",
+              "s": "KDIGO 2022 Clinical Practice Guideline for Diabetes Management in CKD ; KDIGO 2024 CKD Guideline ; ADA Standards of Care in Diabetes 2026, section 11 (Chronic Kidney Disease)"
+            },
+            {
+              "q": "Malgré le ramipril à dose maximale tolérée, l'albuminurie reste à 480 mg/g. Kaliémie 4,6 mmol/L. Quelle option complémentaire est fondée sur les preuves ?",
+              "c": [
+                "Ajouter la finérénone (antagoniste non stéroïdien des récepteurs minéralocorticoïdes), avec un contrôle de la kaliémie environ 4 semaines après l'instauration",
+                "Associer un sartan au ramipril (double blocage du système rénine-angiotensine)",
+                "Ajouter la spironolactone à forte dose sans surveillance biologique",
+                "Arrêter le ramipril, inefficace sur l'albuminurie"
+              ],
+              "a": 0,
+              "e": "La finérénone réduit la progression rénale et les événements cardiovasculaires chez les patients DT2 avec albuminurie persistante sous IEC ou ARA2 à dose maximale tolérée (essais FIDELIO-DKD et FIGARO-DKD). Elle s'instaure si la kaliémie est normale et le DFG ≥ 25, avec surveillance de la kaliémie à 4 semaines (seuils et posologie à vérifier dans le RCP). Le double blocage IEC + ARA2 augmente l'hyperkaliémie et l'insuffisance rénale aiguë sans bénéfice : il est déconseillé. L'IEC doit être poursuivi.",
+              "s": "KDIGO 2022 Diabetes Management in CKD ; ADA Standards of Care in Diabetes 2026, section 11 (Chronic Kidney Disease) ; RCP de la finérénone (ANSM)"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Selon la classification KDIGO, à partir de quel rapport albuminurie/créatininurie parle-t-on d'albuminurie A3 (sévèrement augmentée) ?",
+          "c": [
+            "> 300 mg/g (> 30 mg/mmol)",
+            "> 30 mg/g (> 3 mg/mmol)",
+            "> 100 mg/g (> 10 mg/mmol)",
+            "> 1 000 mg/g (> 100 mg/mmol)"
+          ],
+          "a": 0,
+          "e": "KDIGO classe l'albuminurie en A1 (< 30 mg/g, < 3 mg/mmol), A2 (30 à 300 mg/g, 3 à 30 mg/mmol) et A3 (> 300 mg/g, > 30 mg/mmol). Le diagnostic repose sur au moins deux prélèvements anormaux sur 3 à 6 mois, en raison de la variabilité.",
+          "s": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD"
+        },
+        {
+          "q": "Un patient sous agoniste du récepteur du GLP-1 se voit prescrire en plus un iDPP4 par un autre médecin. Qu'en pensez-vous ?",
+          "c": [
+            "Association non recommandée : les deux agissent sur la voie des incrétines, sans bénéfice glycémique additionnel démontré ; l'iDPP4 doit être arrêté",
+            "Association recommandée pour potentialiser la perte de poids",
+            "Association obligatoire si l'HbA1c dépasse 8 %",
+            "Association neutre, à maintenir sans réévaluation"
+          ],
+          "a": 0,
+          "e": "Les iDPP4 augmentent le GLP-1 endogène ; associés à un agoniste du récepteur du GLP-1, ils n'apportent pas de bénéfice glycémique supplémentaire significatif. Les recommandations déconseillent cette association : on arrête l'iDPP4 lors de l'introduction d'un agoniste du GLP-1.",
+          "s": "ADA Standards of Care in Diabetes 2026, section 9 (Pharmacologic Approaches to Glycemic Treatment)"
+        },
+        {
+          "q": "Patient DT2 sous metformine, DFG 40 mL/min/1,73 m², devant passer un scanner avec injection de produit de contraste iodé. Quelle conduite tenir ?",
+          "c": [
+            "Interrompre la metformine au moment de l'examen ou avant, et ne la reprendre qu'au moins 48 heures après, si la fonction rénale est contrôlée et stable",
+            "Poursuivre la metformine sans précaution particulière",
+            "Arrêter définitivement la metformine",
+            "Doubler la dose la veille pour compenser l'interruption"
+          ],
+          "a": 0,
+          "e": "Le RCP de la metformine prévoit son interruption avant ou au moment d'un examen avec produit de contraste iodé chez les patients dont le DFG est compris entre 30 et 60, et sa reprise au plus tôt 48 heures après, une fois la fonction rénale réévaluée et stable. Le risque est l'acidose lactique en cas d'insuffisance rénale aiguë induite par le contraste.",
+          "s": "RCP de la metformine (ANSM), rubrique mises en garde spéciales et précautions d'emploi"
+        },
+        {
+          "q": "Une patiente sous empagliflozine s'inquiète d'une glycosurie très positive sur une bandelette urinaire faite au travail. Que lui répondez-vous ?",
+          "c": [
+            "C'est l'effet attendu du médicament, qui augmente l'élimination urinaire du glucose ; ce n'est pas un signe de mauvais équilibre",
+            "C'est le signe d'un diabète décompensé imposant une hospitalisation",
+            "C'est le signe d'une infection urinaire à traiter par antibiotique",
+            "C'est le signe d'une atteinte rénale imposant l'arrêt du médicament"
+          ],
+          "a": 0,
+          "e": "Les iSGLT2 bloquent la réabsorption tubulaire du glucose : la glycosurie est constante et attendue. La bandelette urinaire n'est donc pas interprétable pour le suivi glycémique sous iSGLT2. En revanche, il faut rester attentif aux signes d'infection génitale et, en cas de malaise ou de vomissements, rechercher une acidocétose (éventuellement euglycémique).",
+          "s": "RCP de l'empagliflozine (ANSM), rubriques propriétés pharmacodynamiques et mises en garde"
+        },
+        {
+          "q": "Quel est l'effet indésirable le plus fréquent à l'instauration d'un agoniste du récepteur du GLP-1, et comment le limiter ?",
+          "c": [
+            "Les troubles digestifs (nausées, vomissements, diarrhée) ; on les limite par une augmentation progressive des doses et des repas plus petits, en arrêtant de manger dès la satiété",
+            "L'hypoglycémie sévère en monothérapie ; on la prévient par une collation systématique",
+            "L'hyperkaliémie ; on la prévient par un régime pauvre en potassium",
+            "La toux sèche ; on la prévient par un antitussif"
+          ],
+          "a": 0,
+          "e": "Les effets digestifs sont les plus fréquents, surtout en début de traitement et lors des paliers. La titration progressive prévue par le RCP et l'adaptation alimentaire les réduisent. En monothérapie ou associés à la metformine, les agonistes du GLP-1 exposent peu à l'hypoglycémie ; le risque augmente en association avec un sulfamide ou une insuline, dont la dose peut devoir être réduite.",
+          "s": "ADA Standards of Care in Diabetes 2026, section 9 ; RCP des agonistes du récepteur du GLP-1 (ANSM), rubrique effets indésirables"
+        }
+      ]
     }
   ]
 }

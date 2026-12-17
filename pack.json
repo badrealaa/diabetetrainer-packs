@@ -1,160 +1,160 @@
 {
   "format": "diabetetrainer-pack",
   "version": 1,
-  "id": "pack-2026-12-16",
-  "titre": "Pack 17 : hypoglycémie au volant sous sulfamide et sur-basalisation de l'insuline",
-  "date": "2026-12-16",
+  "id": "pack-2026-12-17",
+  "titre": "Pack 18 : hyperglycémie majeure au diagnostic et maladie rénale chronique sévère",
+  "date": "2026-12-17",
   "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
   "cas": [
     {
-      "id": "pack-2026-12-16c1",
-      "titre": "Homme de 59 ans, chauffeur poids lourd, malaise au volant sous gliclazide",
-      "niveau": "Hypoglycémie et sécurité",
-      "enonce": "Homme de 59 ans, chauffeur poids lourd, diabétique de type 2 depuis 9 ans. Traitement : metformine 1 g matin et soir, gliclazide LM 120 mg le matin. Il consulte après un épisode survenu hier en fin de matinée, après avoir sauté son petit-déjeuner : sueurs, tremblements, vision floue au volant ; il s'est arrêté sur une aire et a mesuré 0,58 g/L, puis s'est resucré. Deux épisodes plus légers le mois dernier. HbA1c 6,6 % ; DFG 72 mL/min/1,73 m² ; IMC 29 kg/m² ; pas de maladie cardiovasculaire ni d'albuminurie connues. Le cas est fictif.",
+      "id": "pack-2026-12-17c1",
+      "titre": "Homme de 44 ans, syndrome polyuro-polydipsique et HbA1c à 11,8 %",
+      "niveau": "Diagnostic et instauration",
+      "enonce": "Homme de 44 ans, commercial, consulte pour une soif intense, des levers nocturnes pour uriner et une perte de 6 kg en deux mois sans régime. IMC 31 kg/m², tour de taille 108 cm. Père diabétique de type 2. Pas de vomissements, pas de douleur abdominale, état général conservé, examen clinique sans signe de déshydratation. Glycémie veineuse 3,2 g/L, HbA1c 11,8 %, bandelette urinaire : glucose +++, cétones traces ; cétonémie capillaire 0,4 mmol/L. DFG 98 mL/min/1,73 m², bilan hépatique normal. Le cas est fictif.",
       "questions": [
         {
-          "q": "Quelle modification thérapeutique est la plus appropriée ?",
+          "q": "En l'absence de cétose significative et de signe de gravité, quelle stratégie initiale est la plus appropriée ?",
           "c": [
-            "Arrêter le gliclazide ; si un traitement complémentaire de la metformine reste nécessaire, choisir une classe qui n'expose pas à l'hypoglycémie (iDPP4, iSGLT2 ou agoniste du récepteur du GLP-1)",
-            "Maintenir le gliclazide et conseiller simplement de ne plus sauter de repas",
-            "Arrêter la metformine, responsable des hypoglycémies",
-            "Augmenter le gliclazide le soir et le diminuer le matin pour mieux couvrir les trajets"
+            "Débuter une insuline basale en association à la metformine, avec éducation à l'autosurveillance glycémique, puis réévaluer pour une éventuelle désescalade",
+            "Prescrire des règles hygiéno-diététiques seules et revoir le patient dans 3 mois",
+            "Débuter la metformine seule à faible dose et attendre 6 mois avant toute réévaluation",
+            "Débuter un sulfamide hypoglycémiant à dose maximale en monothérapie"
           ],
           "a": 0,
-          "e": "Les sulfamides hypoglycémiants stimulent la sécrétion d'insuline indépendamment de la glycémie et sont la principale cause d'hypoglycémie parmi les antidiabétiques oraux ; la metformine seule n'en provoque pas. Avec une HbA1c à 6,6 %, des hypoglycémies répétées et un métier à risque, le sulfamide doit être arrêté (une simple réduction est moins sûre ici). Si l'HbA1c remonte au-dessus de la cible individualisée, on ajoute un traitement sans risque hypoglycémique propre ; le choix tient compte du poids, du rein et du risque cardiovasculaire.",
-          "s": "ADA Standards of Care in Diabetes 2026, sections 6 (Glycemic Goals and Hypoglycemia) et 9 (Pharmacologic Approaches) ; HAS 2024, stratégie thérapeutique du diabète de type 2"
+          "e": "Devant une hyperglycémie symptomatique avec signes de catabolisme (perte de poids), une HbA1c > 10 % ou une glycémie ≥ 3 g/L, l'ADA recommande d'envisager une insuline d'emblée. La metformine peut être associée (DFG normal, pas de contre-indication). Les règles hygiéno-diététiques seules ou une monothérapie orale lente laisseraient persister la glucotoxicité. Une cétose franche, des vomissements ou une déshydratation imposeraient au contraire une prise en charge en urgence.",
+          "s": "ADA Standards of Care in Diabetes 2026, section 9 (Pharmacologic Approaches to Glycemic Treatment)"
         },
         {
-          "q": "Le patient propose de remplacer le gliclazide par du répaglinide, « plus court ». Qu'en pensez-vous ?",
+          "q": "Quelles modalités d'instauration de l'insuline basale sont les plus conformes aux recommandations ?",
           "c": [
-            "C'est une bonne solution : les glinides n'exposent pas à l'hypoglycémie",
-            "Ce n'est pas adapté : les glinides sont aussi des insulinosécréteurs et exposent au risque d'hypoglycémie",
-            "Le répaglinide est contre-indiqué avec la metformine",
-            "C'est la seule alternative possible chez un chauffeur professionnel"
+            "Débuter à 10 U/j (ou 0,1 à 0,2 U/kg/j) le soir, puis ajuster par paliers de 2 U environ tous les 3 jours selon la glycémie à jeun, avec une cible à jeun d'environ 0,80 à 1,30 g/L",
+            "Débuter à 1 U/kg/j d'emblée pour normaliser la glycémie en 48 heures",
+            "Débuter à 10 U/j sans aucune titration ni autosurveillance",
+            "Débuter directement un schéma basal-bolus à 4 injections chez tout patient avec HbA1c > 10 %"
           ],
-          "a": 1,
-          "e": "Les glinides (répaglinide) stimulent la sécrétion d'insuline comme les sulfamides. Leur durée d'action est plus courte, mais le risque d'hypoglycémie persiste, surtout en cas de repas sauté. Chez un conducteur professionnel ayant déjà fait des hypoglycémies, on privilégie les classes sans risque hypoglycémique propre. L'association répaglinide-metformine n'est pas contre-indiquée.",
-          "s": "RCP du répaglinide (ANSM), rubrique mises en garde ; ADA Standards of Care in Diabetes 2026, section 9"
+          "a": 0,
+          "e": "L'ADA propose une dose initiale de 10 U/j ou de 0,1 à 0,2 U/kg/j, puis une titration selon un algorithme (par exemple +2 U tous les 3 jours) jusqu'à la cible de glycémie à jeun individualisée, souvent 0,80 à 1,30 g/L. Une dose initiale élevée expose à l'hypoglycémie ; l'absence de titration rend l'insuline inefficace. Le schéma basal-bolus n'est pas nécessaire en première intention chez ce patient sans cétose.",
+          "s": "ADA Standards of Care in Diabetes 2026, sections 6 (Glycemic Goals and Hypoglycemia) et 9 (Pharmacologic Approaches to Glycemic Treatment)"
         },
         {
-          "q": "Quel conseil concernant la conduite est le plus juste ?",
+          "q": "Trois mois plus tard : HbA1c 6,9 %, insuline glargine 22 U/j, metformine 1 g × 2, perte de poids volontaire de 3 kg, aucune hypoglycémie. Quelle attitude est la plus raisonnable ?",
           "c": [
-            "Aucun conseil n'est nécessaire, car l'hypoglycémie était modérée",
-            "Interdire définitivement toute conduite à cause du diabète",
-            "Conseiller de conduire uniquement la nuit, quand les glycémies sont plus stables",
-            "Contrôler la glycémie avant de conduire et lors des longs trajets, garder du sucre à portée de main, s'arrêter dès les premiers symptômes ; informer que le diabète traité par un médicament hypoglycémiant relève d'un avis médical d'aptitude, plus strict pour les permis du groupe lourd"
+            "Discuter une désescalade : réduire puis arrêter l'insuline en relais par un traitement non insulinique adapté au profil (par exemple un agoniste du récepteur du GLP-1 chez ce patient obèse), sous surveillance glycémique",
+            "Maintenir obligatoirement l'insuline à vie, puisqu'elle a été nécessaire au diagnostic",
+            "Arrêter tous les traitements, le diabète étant guéri",
+            "Ajouter une insuline rapide au repas principal pour atteindre une HbA1c < 6 %"
           ],
-          "a": 3,
-          "e": "En cas d'hypoglycémie au volant, il faut s'arrêter, se resucrer et ne reprendre la route qu'après récupération complète et contrôle de la glycémie. En France, l'arrêté du 28 mars 2022 classe le diabète traité par un médicament pouvant provoquer une hypoglycémie parmi les affections soumises à un avis médical pour le permis de conduire, avec des exigences renforcées pour le groupe lourd ; les hypoglycémies sévères récurrentes peuvent être incompatibles avec la conduite professionnelle (modalités précises à vérifier dans le texte intégral). Le médecin traitant informe le patient et trace cette information dans le dossier ; il ne fait pas lui-même le contrôle d'aptitude.",
-          "s": "Arrêté du 28 mars 2022 relatif aux affections médicales et au permis de conduire (Légifrance) ; ADA Standards of Care in Diabetes 2026, section 6"
+          "a": 0,
+          "e": "Une fois la glucotoxicité levée, l'insuline instaurée au diagnostic peut souvent être réduite ou arrêtée au profit d'un traitement non insulinique, choisi selon le poids, le risque cardiovasculaire et rénal. Une surveillance rapprochée permet de vérifier le maintien de l'équilibre. Arrêter tout traitement serait inadapté ; viser une HbA1c < 6 % sous insuline exposerait à l'hypoglycémie sans bénéfice démontré.",
+          "s": "ADA Standards of Care in Diabetes 2026, section 9 (Pharmacologic Approaches to Glycemic Treatment) ; HAS 2024, stratégie thérapeutique du diabète de type 2"
         }
       ]
     },
     {
-      "id": "pack-2026-12-16c2",
-      "titre": "Femme de 68 ans, glargine 48 U/j et HbA1c à 8,4 %",
-      "niveau": "Intensification",
-      "enonce": "Femme de 68 ans, 78 kg, diabétique de type 2 depuis 14 ans, hypertendue. Traitement : metformine 1 g matin et soir, insuline glargine U100 48 U le soir (dose augmentée régulièrement depuis 1 an). Carnet : glycémies au coucher entre 2,40 et 2,80 g/L, glycémies au réveil entre 1,05 et 1,25 g/L ; une hypoglycémie à 0,62 g/L vers 4 h du matin la semaine dernière. HbA1c 8,4 %. DFG 64 mL/min/1,73 m², pas d'albuminurie, pas de maladie cardiovasculaire avérée. IMC 31 kg/m². Le cas est fictif.",
+      "id": "pack-2026-12-17c2",
+      "titre": "Femme de 74 ans, DT2, DFG à 27 et albuminurie A3",
+      "niveau": "Complications rénales",
+      "enonce": "Femme de 74 ans, diabétique de type 2 depuis 18 ans, hypertendue. Traitement : metformine 850 mg matin et soir, sitagliptine 100 mg/j, ramipril 10 mg/j, amlodipine 5 mg/j, atorvastatine 40 mg/j. Bilan de contrôle (stable sur deux dosages à 3 mois d'intervalle) : DFG 27 mL/min/1,73 m², rapport albuminurie/créatininurie 480 mg/g (54 mg/mmol), kaliémie 4,6 mmol/L, HbA1c 7,4 %. PA 136/80 mmHg. Pas d'insuffisance cardiaque connue. Autonome, vit avec son mari. Le cas est fictif.",
       "questions": [
         {
-          "q": "Comment interpréter cette situation ?",
+          "q": "Quelle adaptation de son traitement antidiabétique actuel est nécessaire ?",
           "c": [
-            "Insuline basale encore insuffisante : il faut augmenter la glargine jusqu'à normaliser l'HbA1c",
-            "Effet Somogyi à corriger en augmentant la dose du soir",
-            "Sur-basalisation probable : dose de basale supérieure à environ 0,5 U/kg/j, grand écart entre la glycémie du coucher et celle du réveil, hypoglycémie nocturne, alors que la glycémie à jeun est déjà proche de la cible",
-            "Résistance à la metformine, qu'il faut arrêter"
-          ],
-          "a": 2,
-          "e": "L'ADA décrit des signes de sur-basalisation : dose de basale au-delà d'environ 0,5 U/kg/j, écart coucher-réveil important (de l'ordre de 0,50 g/L ou plus), hypoglycémies, forte variabilité. Ici, 48 U pour 78 kg font environ 0,6 U/kg/j. La glycémie du réveil est presque à la cible : l'HbA1c élevée vient des hyperglycémies post-prandiales et de la journée, que l'insuline basale ne corrige pas. Augmenter encore la basale accroît surtout le risque d'hypoglycémie nocturne.",
-          "s": "ADA Standards of Care in Diabetes 2026, section 9 (Pharmacologic Approaches to Glycemic Treatment), intensification du traitement injectable"
-        },
-        {
-          "q": "Quelle est l'étape d'intensification la plus appropriée ?",
-          "c": [
-            "Ajouter un agoniste du récepteur du GLP-1 (ou passer à une association fixe insuline basale + GLP-1), en réduisant la dose de glargine pour limiter les hypoglycémies",
-            "Passer d'emblée à un schéma basal-bolus avec 3 injections d'insuline rapide",
-            "Ajouter un sulfamide hypoglycémiant",
-            "Augmenter la glargine de 10 % tous les 3 jours"
+            "Arrêter la metformine (contre-indiquée si DFG < 30) et réduire la sitagliptine à 25 mg/j",
+            "Poursuivre la metformine à la même dose et arrêter la sitagliptine",
+            "Réduire la metformine à 500 mg/j et maintenir la sitagliptine à 100 mg/j",
+            "Aucune adaptation : les deux molécules sont sans élimination rénale"
           ],
           "a": 0,
-          "e": "Quand l'HbA1c reste au-dessus de la cible sous insuline basale, l'ADA recommande d'ajouter un agoniste du récepteur du GLP-1 (ou un double agoniste GIP/GLP-1) avant l'insuline prandiale : efficacité sur les glycémies post-prandiales, moins d'hypoglycémies et perte de poids. Des associations fixes existent (insuline dégludec + liraglutide, glargine + lixisénatide). La réduction de la basale (souvent de l'ordre de 10 à 20 %, à adapter au profil glycémique et au RCP — à vérifier dans le texte intégral) est justifiée ici par l'hypoglycémie nocturne. L'insuline prandiale reste une option secondaire ; ajouter un sulfamide à l'insuline augmente le risque d'hypoglycémie.",
-          "s": "ADA Standards of Care in Diabetes 2026, section 9 ; HAS 2024, stratégie thérapeutique du diabète de type 2 ; RCP des associations fixes (ANSM)"
+          "e": "Selon le RCP, la metformine est contre-indiquée lorsque le DFG est inférieur à 30 mL/min (risque d'acidose lactique) ; entre 30 et 45, la dose maximale est réduite. La sitagliptine est éliminée par le rein : sa posologie est de 50 mg/j pour un DFG entre 30 et 45, et de 25 mg/j en dessous de 30 (à vérifier dans le RCP). La linagliptine, à élimination surtout biliaire, ne nécessite pas d'adaptation.",
+          "s": "RCP de la metformine et de la sitagliptine (ANSM), rubriques posologie et contre-indications ; KDIGO 2022 Diabetes Management in CKD"
         },
         {
-          "q": "Quel outil de surveillance glycémique est le plus utile chez cette patiente ?",
+          "q": "Faut-il instaurer un inhibiteur de SGLT2 chez cette patiente ?",
           "c": [
-            "Aucune autosurveillance : l'HbA1c tous les 3 mois suffit",
-            "Une seule glycémie capillaire par semaine, le matin",
-            "La mesure continue du glucose (capteur), qui montre les hypoglycémies nocturnes et le profil de la journée ; à défaut, des glycémies capillaires à plusieurs moments de la journée",
-            "Le dosage de la fructosamine chaque mois"
+            "Oui : il est recommandé pour la néphroprotection et la protection cardiovasculaire dès un DFG ≥ 20, même si son effet hypoglycémiant est faible à ce niveau de fonction rénale",
+            "Non : les iSGLT2 sont contre-indiqués dès que le DFG passe sous 45",
+            "Non : son HbA1c à 7,4 % est proche de la cible, il n'y a donc pas d'indication",
+            "Oui, mais uniquement pour faire baisser l'HbA1c, et il faudra l'arrêter si le DFG baisse de quelques points à l'instauration"
           ],
-          "a": 2,
-          "e": "L'ADA recommande de proposer la mesure continue du glucose aux adultes diabétiques sous insuline, y compris sous insuline basale seule. Elle repère les hypoglycémies nocturnes et la variabilité, et aide à ajuster la basale et le traitement ajouté. En France, les conditions de prise en charge des capteurs dépendent de la liste des produits remboursables (à vérifier dans le texte intégral) ; à défaut, on demande des glycémies capillaires au réveil, avant et après les repas, et au coucher.",
-          "s": "ADA Standards of Care in Diabetes 2026, section 7 (Diabetes Technology)"
+          "a": 0,
+          "e": "KDIGO recommande un iSGLT2 chez les patients DT2 avec maladie rénale chronique et DFG ≥ 20 mL/min/1,73 m², puis sa poursuite jusqu'à la dialyse ou la transplantation, indépendamment de l'HbA1c. L'efficacité glycémique diminue avec le DFG mais le bénéfice rénal et cardiovasculaire persiste. Une baisse initiale modérée et réversible du DFG est attendue et ne justifie pas l'arrêt. Le seuil exact d'instauration diffère selon la molécule (à vérifier dans le RCP).",
+          "s": "KDIGO 2022 Clinical Practice Guideline for Diabetes Management in CKD ; KDIGO 2024 CKD Guideline ; ADA Standards of Care in Diabetes 2026, section 11 (Chronic Kidney Disease)"
+        },
+        {
+          "q": "Malgré le ramipril à dose maximale tolérée, l'albuminurie reste à 480 mg/g. Kaliémie 4,6 mmol/L. Quelle option complémentaire est fondée sur les preuves ?",
+          "c": [
+            "Ajouter la finérénone (antagoniste non stéroïdien des récepteurs minéralocorticoïdes), avec un contrôle de la kaliémie environ 4 semaines après l'instauration",
+            "Associer un sartan au ramipril (double blocage du système rénine-angiotensine)",
+            "Ajouter la spironolactone à forte dose sans surveillance biologique",
+            "Arrêter le ramipril, inefficace sur l'albuminurie"
+          ],
+          "a": 0,
+          "e": "La finérénone réduit la progression rénale et les événements cardiovasculaires chez les patients DT2 avec albuminurie persistante sous IEC ou ARA2 à dose maximale tolérée (essais FIDELIO-DKD et FIGARO-DKD). Elle s'instaure si la kaliémie est normale et le DFG ≥ 25, avec surveillance de la kaliémie à 4 semaines (seuils et posologie à vérifier dans le RCP). Le double blocage IEC + ARA2 augmente l'hyperkaliémie et l'insuffisance rénale aiguë sans bénéfice : il est déconseillé. L'IEC doit être poursuivi.",
+          "s": "KDIGO 2022 Diabetes Management in CKD ; ADA Standards of Care in Diabetes 2026, section 11 (Chronic Kidney Disease) ; RCP de la finérénone (ANSM)"
         }
       ]
     }
   ],
   "quiz": [
     {
-      "q": "À quels patients faut-il prescrire du glucagon selon l'ADA ?",
+      "q": "Selon la classification KDIGO, à partir de quel rapport albuminurie/créatininurie parle-t-on d'albuminurie A3 (sévèrement augmentée) ?",
       "c": [
-        "Uniquement aux patients diabétiques de type 1",
-        "À tous les patients traités par insuline ou à risque élevé d'hypoglycémie de niveau 2 ou 3, avec une formation de l'entourage",
-        "À aucun patient en ville : le glucagon est réservé au SAMU",
-        "Uniquement aux patients sous metformine"
-      ],
-      "a": 1,
-      "e": "L'ADA recommande de prescrire du glucagon à toute personne sous insuline ou à risque élevé d'hypoglycémie de niveau 2 ou 3, et de former l'entourage à son utilisation. Les formes prêtes à l'emploi (glucagon nasal, par exemple) sont plus simples à administrer que les kits à reconstituer.",
-      "s": "ADA Standards of Care in Diabetes 2026, section 6 (Glycemic Goals and Hypoglycemia)"
-    },
-    {
-      "q": "Chez un patient avec des hypoglycémies non ressenties, quelle mesure aide à restaurer la perception des symptômes ?",
-      "c": [
-        "Éviter strictement toute hypoglycémie pendant plusieurs semaines, en relevant temporairement les cibles glycémiques",
-        "Augmenter les doses d'insuline pour mieux contrôler l'HbA1c",
-        "Ajouter un bêtabloquant non sélectif",
-        "Il n'existe aucune mesure efficace"
+        "> 300 mg/g (> 30 mg/mmol)",
+        "> 30 mg/g (> 3 mg/mmol)",
+        "> 100 mg/g (> 10 mg/mmol)",
+        "> 1 000 mg/g (> 100 mg/mmol)"
       ],
       "a": 0,
-      "e": "Les hypoglycémies répétées émoussent la contre-régulation et les symptômes d'alerte. Éviter strictement toute hypoglycémie pendant plusieurs semaines permet souvent de restaurer en partie la perception des symptômes et de réduire le risque d'épisode sévère. On relève les cibles temporairement et on réévalue le traitement (désintensification, classes moins hypoglycémiantes, capteur de glucose).",
-      "s": "ADA Standards of Care in Diabetes 2026, section 6 (Glycemic Goals and Hypoglycemia)"
+      "e": "KDIGO classe l'albuminurie en A1 (< 30 mg/g, < 3 mg/mmol), A2 (30 à 300 mg/g, 3 à 30 mg/mmol) et A3 (> 300 mg/g, > 30 mg/mmol). Le diagnostic repose sur au moins deux prélèvements anormaux sur 3 à 6 mois, en raison de la variabilité.",
+      "s": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD"
     },
     {
-      "q": "Sous bêtabloquant, quel signe d'hypoglycémie est habituellement conservé ?",
+      "q": "Un patient sous agoniste du récepteur du GLP-1 se voit prescrire en plus un iDPP4 par un autre médecin. Qu'en pensez-vous ?",
       "c": [
-        "La tachycardie",
-        "Les tremblements",
-        "Les palpitations",
-        "Les sueurs"
+        "Association non recommandée : les deux agissent sur la voie des incrétines, sans bénéfice glycémique additionnel démontré ; l'iDPP4 doit être arrêté",
+        "Association recommandée pour potentialiser la perte de poids",
+        "Association obligatoire si l'HbA1c dépasse 8 %",
+        "Association neutre, à maintenir sans réévaluation"
       ],
-      "a": 3,
-      "e": "Les bêtabloquants peuvent masquer les signes adrénergiques de l'hypoglycémie (tachycardie, palpitations, tremblements). Les sueurs, qui dépendent surtout d'une transmission cholinergique sympathique, sont en général conservées. Il faut en informer le patient sous insuline ou sulfamide et lui apprendre à mesurer sa glycémie au moindre doute.",
-      "s": "RCP des bêtabloquants (ANSM), rubrique mises en garde et précautions d'emploi"
+      "a": 0,
+      "e": "Les iDPP4 augmentent le GLP-1 endogène ; associés à un agoniste du récepteur du GLP-1, ils n'apportent pas de bénéfice glycémique supplémentaire significatif. Les recommandations déconseillent cette association : on arrête l'iDPP4 lors de l'introduction d'un agoniste du GLP-1.",
+      "s": "ADA Standards of Care in Diabetes 2026, section 9 (Pharmacologic Approaches to Glycemic Treatment)"
     },
     {
-      "q": "Que contient une association fixe injectable de type « insuline dégludec + liraglutide » ou « glargine + lixisénatide » ?",
+      "q": "Patient DT2 sous metformine, DFG 40 mL/min/1,73 m², devant passer un scanner avec injection de produit de contraste iodé. Quelle conduite tenir ?",
       "c": [
-        "Une insuline rapide et une insuline basale",
-        "Une insuline basale et un agoniste du récepteur du GLP-1",
-        "Une insuline basale et un iSGLT2",
-        "Un agoniste du GLP-1 et un iDPP4"
+        "Interrompre la metformine au moment de l'examen ou avant, et ne la reprendre qu'au moins 48 heures après, si la fonction rénale est contrôlée et stable",
+        "Poursuivre la metformine sans précaution particulière",
+        "Arrêter définitivement la metformine",
+        "Doubler la dose la veille pour compenser l'interruption"
       ],
-      "a": 1,
-      "e": "Ces associations fixes réunissent une insuline basale et un agoniste du récepteur du GLP-1 dans un même stylo, en une injection par jour. Elles servent à intensifier un traitement par insuline basale (ou par agoniste du GLP-1) avec moins d'hypoglycémies et de prise de poids qu'un schéma basal-bolus. Chaque produit a une dose maximale propre, indiquée dans son RCP.",
-      "s": "ADA Standards of Care in Diabetes 2026, section 9 ; RCP des associations fixes (ANSM)"
+      "a": 0,
+      "e": "Le RCP de la metformine prévoit son interruption avant ou au moment d'un examen avec produit de contraste iodé chez les patients dont le DFG est compris entre 30 et 60, et sa reprise au plus tôt 48 heures après, une fois la fonction rénale réévaluée et stable. Le risque est l'acidose lactique en cas d'insuffisance rénale aiguë induite par le contraste.",
+      "s": "RCP de la metformine (ANSM), rubrique mises en garde spéciales et précautions d'emploi"
     },
     {
-      "q": "Un patient de 78 ans sous glibenclamide est resucré à domicile après une hypoglycémie sévère. Quelle est la conduite la plus prudente ?",
+      "q": "Une patiente sous empagliflozine s'inquiète d'une glycosurie très positive sur une bandelette urinaire faite au travail. Que lui répondez-vous ?",
       "c": [
-        "Le laisser seul à domicile, puisque la glycémie est revenue à la normale",
-        "Doubler la dose de sulfamide le lendemain",
-        "Prévoir une surveillance prolongée (souvent hospitalière), car l'hypoglycémie sous sulfamide peut récidiver pendant plusieurs heures ; puis revoir le traitement",
-        "Lui injecter de l'insuline rapide pour « stabiliser » la glycémie"
+        "C'est l'effet attendu du médicament, qui augmente l'élimination urinaire du glucose ; ce n'est pas un signe de mauvais équilibre",
+        "C'est le signe d'un diabète décompensé imposant une hospitalisation",
+        "C'est le signe d'une infection urinaire à traiter par antibiotique",
+        "C'est le signe d'une atteinte rénale imposant l'arrêt du médicament"
       ],
-      "a": 2,
-      "e": "L'hypoglycémie due à un sulfamide, surtout à longue durée d'action comme le glibenclamide, peut être prolongée et récidiver après un resucrage initial efficace, en particulier chez le sujet âgé ou en cas d'insuffisance rénale. Le RCP recommande une surveillance prolongée, souvent hospitalière, et un apport glucidique continu si besoin. Ensuite, on arrête ou remplace le sulfamide et on revoit les cibles glycémiques.",
-      "s": "RCP du glibenclamide (ANSM), rubriques mises en garde et surdosage ; ADA Standards of Care in Diabetes 2026, sections 6 et 13 (Older Adults)"
+      "a": 0,
+      "e": "Les iSGLT2 bloquent la réabsorption tubulaire du glucose : la glycosurie est constante et attendue. La bandelette urinaire n'est donc pas interprétable pour le suivi glycémique sous iSGLT2. En revanche, il faut rester attentif aux signes d'infection génitale et, en cas de malaise ou de vomissements, rechercher une acidocétose (éventuellement euglycémique).",
+      "s": "RCP de l'empagliflozine (ANSM), rubriques propriétés pharmacodynamiques et mises en garde"
+    },
+    {
+      "q": "Quel est l'effet indésirable le plus fréquent à l'instauration d'un agoniste du récepteur du GLP-1, et comment le limiter ?",
+      "c": [
+        "Les troubles digestifs (nausées, vomissements, diarrhée) ; on les limite par une augmentation progressive des doses et des repas plus petits, en arrêtant de manger dès la satiété",
+        "L'hypoglycémie sévère en monothérapie ; on la prévient par une collation systématique",
+        "L'hyperkaliémie ; on la prévient par un régime pauvre en potassium",
+        "La toux sèche ; on la prévient par un antitussif"
+      ],
+      "a": 0,
+      "e": "Les effets digestifs sont les plus fréquents, surtout en début de traitement et lors des paliers. La titration progressive prévue par le RCP et l'adaptation alimentaire les réduisent. En monothérapie ou associés à la metformine, les agonistes du GLP-1 exposent peu à l'hypoglycémie ; le risque augmente en association avec un sulfamide ou une insuline, dont la dose peut devoir être réduite.",
+      "s": "ADA Standards of Care in Diabetes 2026, section 9 ; RCP des agonistes du récepteur du GLP-1 (ANSM), rubrique effets indésirables"
     }
   ]
 }
