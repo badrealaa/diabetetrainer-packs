@@ -1,160 +1,160 @@
 {
   "format": "diabetetrainer-pack",
   "version": 1,
-  "id": "pack-2026-12-17",
-  "titre": "Pack 18 : hyperglycémie majeure au diagnostic et maladie rénale chronique sévère",
-  "date": "2026-12-17",
+  "id": "pack-2026-12-18",
+  "titre": "Pack 19 : dysfonction érectile et hypertriglycéridémie sévère",
+  "date": "2026-12-18",
   "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
   "cas": [
     {
-      "id": "pack-2026-12-17c1",
-      "titre": "Homme de 44 ans, syndrome polyuro-polydipsique et HbA1c à 11,8 %",
-      "niveau": "Diagnostic et instauration",
-      "enonce": "Homme de 44 ans, commercial, consulte pour une soif intense, des levers nocturnes pour uriner et une perte de 6 kg en deux mois sans régime. IMC 31 kg/m², tour de taille 108 cm. Père diabétique de type 2. Pas de vomissements, pas de douleur abdominale, état général conservé, examen clinique sans signe de déshydratation. Glycémie veineuse 3,2 g/L, HbA1c 11,8 %, bandelette urinaire : glucose +++, cétones traces ; cétonémie capillaire 0,4 mmol/L. DFG 98 mL/min/1,73 m², bilan hépatique normal. Le cas est fictif.",
+      "id": "pack-2026-12-18c1",
+      "titre": "Homme de 53 ans, DT2 depuis 8 ans, troubles de l'érection",
+      "niveau": "Intermédiaire",
+      "enonce": "Homme de 53 ans, DT2 depuis 8 ans sous metformine et sitagliptine, HbA1c 7,6 %. Fumeur (20 PA), PA 146/88 mmHg, LDL-c 1,45 g/L sans statine. Il évoque à demi-mot une difficulté à obtenir et maintenir une érection depuis un an. Pas de douleur thoracique déclarée. Sa sœur lui a donné « quelques comprimés de trinitrine » qu'il garde au cas où. Il demande « un médicament pour l'érection ».",
       "questions": [
         {
-          "q": "En l'absence de cétose significative et de signe de gravité, quelle stratégie initiale est la plus appropriée ?",
+          "q": "Comment interpréter cette dysfonction érectile chez ce patient ?",
           "c": [
-            "Débuter une insuline basale en association à la metformine, avec éducation à l'autosurveillance glycémique, puis réévaluer pour une éventuelle désescalade",
-            "Prescrire des règles hygiéno-diététiques seules et revoir le patient dans 3 mois",
-            "Débuter la metformine seule à faible dose et attendre 6 mois avant toute réévaluation",
-            "Débuter un sulfamide hypoglycémiant à dose maximale en monothérapie"
+            "Un marqueur de risque cardiovasculaire qui impose de réévaluer l'ensemble des facteurs de risque (tabac, PA, LDL-c) et de rechercher des signes de coronaropathie",
+            "Un trouble essentiellement psychogène sans portée pronostique",
+            "Un effet indésirable attendu de la metformine, qu'il faut arrêter",
+            "Un symptôme bénin qui ne justifie aucune évaluation chez un diabétique équilibré"
           ],
           "a": 0,
-          "e": "Devant une hyperglycémie symptomatique avec signes de catabolisme (perte de poids), une HbA1c > 10 % ou une glycémie ≥ 3 g/L, l'ADA recommande d'envisager une insuline d'emblée. La metformine peut être associée (DFG normal, pas de contre-indication). Les règles hygiéno-diététiques seules ou une monothérapie orale lente laisseraient persister la glucotoxicité. Une cétose franche, des vomissements ou une déshydratation imposeraient au contraire une prise en charge en urgence.",
-          "s": "ADA Standards of Care in Diabetes 2026, section 9 (Pharmacologic Approaches to Glycemic Treatment)"
+          "e": "La dysfonction érectile est fréquente dans le DT2 (atteinte vasculaire endothéliale, neuropathie autonome, hypogonadisme) et précède souvent la coronaropathie de quelques années. Elle doit faire reprendre l'évaluation cardiovasculaire globale : arrêt du tabac, contrôle tensionnel, statine (LDL-c très au-dessus de la cible chez ce patient à risque élevé) et interrogatoire ciblé sur l'angor d'effort.",
+          "s": "ADA Standards of Care 2026, sections 4 et 10 ; ESC 2023 (prise en charge CV du patient diabétique)"
         },
         {
-          "q": "Quelles modalités d'instauration de l'insuline basale sont les plus conformes aux recommandations ?",
+          "q": "Avant toute prescription d'un inhibiteur de la PDE5 (sildénafil, tadalafil), quel point est indispensable ?",
           "c": [
-            "Débuter à 10 U/j (ou 0,1 à 0,2 U/kg/j) le soir, puis ajuster par paliers de 2 U environ tous les 3 jours selon la glycémie à jeun, avec une cible à jeun d'environ 0,80 à 1,30 g/L",
-            "Débuter à 1 U/kg/j d'emblée pour normaliser la glycémie en 48 heures",
-            "Débuter à 10 U/j sans aucune titration ni autosurveillance",
-            "Débuter directement un schéma basal-bolus à 4 injections chez tout patient avec HbA1c > 10 %"
+            "Vérifier l'absence de prise de dérivés nitrés ou de donneurs de NO, contre-indication formelle (hypotension sévère)",
+            "Obtenir une HbA1c inférieure à 6,5 %",
+            "Arrêter la sitagliptine pendant 48 h",
+            "Réaliser systématiquement une coronarographie"
           ],
           "a": 0,
-          "e": "L'ADA propose une dose initiale de 10 U/j ou de 0,1 à 0,2 U/kg/j, puis une titration selon un algorithme (par exemple +2 U tous les 3 jours) jusqu'à la cible de glycémie à jeun individualisée, souvent 0,80 à 1,30 g/L. Une dose initiale élevée expose à l'hypoglycémie ; l'absence de titration rend l'insuline inefficace. Le schéma basal-bolus n'est pas nécessaire en première intention chez ce patient sans cétose.",
-          "s": "ADA Standards of Care in Diabetes 2026, sections 6 (Glycemic Goals and Hypoglycemia) et 9 (Pharmacologic Approaches to Glycemic Treatment)"
+          "e": "L'association iPDE5 + dérivés nitrés (trinitrine, isosorbide) est contre-indiquée par le RCP en raison du risque d'hypotension profonde. Il faut aussi s'assurer que l'activité sexuelle n'est pas déconseillée (cardiopathie instable). La trinitrine « empruntée » doit être retirée et le patient informé ; une douleur thoracique justifie une évaluation cardiologique, pas une automédication.",
+          "s": "RCP ANSM sildénafil et tadalafil (contre-indications)"
         },
         {
-          "q": "Trois mois plus tard : HbA1c 6,9 %, insuline glargine 22 U/j, metformine 1 g × 2, perte de poids volontaire de 3 kg, aucune hypoglycémie. Quelle attitude est la plus raisonnable ?",
+          "q": "Le patient signale aussi une baisse de la libido et une fatigue. Quel examen est pertinent ?",
           "c": [
-            "Discuter une désescalade : réduire puis arrêter l'insuline en relais par un traitement non insulinique adapté au profil (par exemple un agoniste du récepteur du GLP-1 chez ce patient obèse), sous surveillance glycémique",
-            "Maintenir obligatoirement l'insuline à vie, puisqu'elle a été nécessaire au diagnostic",
-            "Arrêter tous les traitements, le diabète étant guéri",
-            "Ajouter une insuline rapide au repas principal pour atteindre une HbA1c < 6 %"
+            "Testostérone totale le matin à jeun, à contrôler si basse",
+            "Dosage de la prolactine seul, sans testostérone",
+            "Aucun : l'hypogonadisme n'existe pas chez le diabétique",
+            "Testostérone dosée à n'importe quelle heure, une seule fois, pour débuter un traitement"
           ],
           "a": 0,
-          "e": "Une fois la glucotoxicité levée, l'insuline instaurée au diagnostic peut souvent être réduite ou arrêtée au profit d'un traitement non insulinique, choisi selon le poids, le risque cardiovasculaire et rénal. Une surveillance rapprochée permet de vérifier le maintien de l'équilibre. Arrêter tout traitement serait inadapté ; viser une HbA1c < 6 % sous insuline exposerait à l'hypoglycémie sans bénéfice démontré.",
-          "s": "ADA Standards of Care in Diabetes 2026, section 9 (Pharmacologic Approaches to Glycemic Treatment) ; HAS 2024, stratégie thérapeutique du diabète de type 2"
+          "e": "L'ADA recommande, chez l'homme diabétique avec symptômes ou signes d'hypogonadisme (baisse de libido, dysfonction érectile), un dosage matinal de la testostérone totale, à confirmer par un second dosage avant toute conclusion. L'obésité et le DT2 sont associés à un hypogonadisme fonctionnel souvent amélioré par la perte de poids.",
+          "s": "ADA Standards of Care 2026, section 4 (Comprehensive Medical Evaluation and Assessment of Comorbidities)"
         }
       ]
     },
     {
-      "id": "pack-2026-12-17c2",
-      "titre": "Femme de 74 ans, DT2, DFG à 27 et albuminurie A3",
-      "niveau": "Complications rénales",
-      "enonce": "Femme de 74 ans, diabétique de type 2 depuis 18 ans, hypertendue. Traitement : metformine 850 mg matin et soir, sitagliptine 100 mg/j, ramipril 10 mg/j, amlodipine 5 mg/j, atorvastatine 40 mg/j. Bilan de contrôle (stable sur deux dosages à 3 mois d'intervalle) : DFG 27 mL/min/1,73 m², rapport albuminurie/créatininurie 480 mg/g (54 mg/mmol), kaliémie 4,6 mmol/L, HbA1c 7,4 %. PA 136/80 mmHg. Pas d'insuffisance cardiaque connue. Autonome, vit avec son mari. Le cas est fictif.",
+      "id": "pack-2026-12-18c2",
+      "titre": "Femme de 57 ans, DT2 déséquilibré et triglycérides à 9,2 g/L",
+      "niveau": "Avancé",
+      "enonce": "Femme de 57 ans, DT2 depuis 6 ans, metformine seule (prise irrégulière), HbA1c 10,1 %. IMC 33 kg/m². Consommation d'alcool estimée à 3 verres par jour. Bilan lipidique à jeun : triglycérides 9,2 g/L (≈ 10,4 mmol/L), HDL-c 0,32 g/L, LDL-c « non calculable » selon le laboratoire. Pas de douleur abdominale. TSH normale, DFG 82 mL/min/1,73 m².",
       "questions": [
         {
-          "q": "Quelle adaptation de son traitement antidiabétique actuel est nécessaire ?",
+          "q": "Quelle est la priorité de prise en charge ?",
           "c": [
-            "Arrêter la metformine (contre-indiquée si DFG < 30) et réduire la sitagliptine à 25 mg/j",
-            "Poursuivre la metformine à la même dose et arrêter la sitagliptine",
-            "Réduire la metformine à 500 mg/j et maintenir la sitagliptine à 100 mg/j",
-            "Aucune adaptation : les deux molécules sont sans élimination rénale"
+            "Réduire le risque de pancréatite aiguë : arrêt de l'alcool, amélioration rapide du contrôle glycémique, alimentation pauvre en graisses et sucres simples, et traitement hypotriglycéridémiant (fibrate)",
+            "Débuter uniquement une statine à forte dose et recontrôler dans un an",
+            "Surveillance simple : les triglycérides n'ont pas de conséquence clinique",
+            "Prescrire des oméga-3 en vente libre comme seul traitement"
           ],
           "a": 0,
-          "e": "Selon le RCP, la metformine est contre-indiquée lorsque le DFG est inférieur à 30 mL/min (risque d'acidose lactique) ; entre 30 et 45, la dose maximale est réduite. La sitagliptine est éliminée par le rein : sa posologie est de 50 mg/j pour un DFG entre 30 et 45, et de 25 mg/j en dessous de 30 (à vérifier dans le RCP). La linagliptine, à élimination surtout biliaire, ne nécessite pas d'adaptation.",
-          "s": "RCP de la metformine et de la sitagliptine (ANSM), rubriques posologie et contre-indications ; KDIGO 2022 Diabetes Management in CKD"
+          "e": "Une hypertriglycéridémie ≥ 5,6 mmol/L (≈ 5 g/L) impose de rechercher les causes secondaires (hyperglycémie, alcool, hypothyroïdie, médicaments) et d'envisager un traitement pour réduire le risque de pancréatite. Ici, l'hyperglycémie et l'alcool sont les deux leviers majeurs ; le contrôle glycémique fait souvent chuter nettement les TG. Un fibrate est indiqué à ce niveau de TG.",
+          "s": "ADA Standards of Care 2026, section 10 (Cardiovascular Disease and Risk Management) ; ESC/EAS 2019 dyslipidémies"
         },
         {
-          "q": "Faut-il instaurer un inhibiteur de SGLT2 chez cette patiente ?",
+          "q": "Pourquoi le LDL-c est-il « non calculable » et comment évaluer le risque lipidique athérogène ?",
           "c": [
-            "Oui : il est recommandé pour la néphroprotection et la protection cardiovasculaire dès un DFG ≥ 20, même si son effet hypoglycémiant est faible à ce niveau de fonction rénale",
-            "Non : les iSGLT2 sont contre-indiqués dès que le DFG passe sous 45",
-            "Non : son HbA1c à 7,4 % est proche de la cible, il n'y a donc pas d'indication",
-            "Oui, mais uniquement pour faire baisser l'HbA1c, et il faudra l'arrêter si le DFG baisse de quelques points à l'instauration"
+            "La formule de Friedewald n'est pas valide quand les TG dépassent environ 4 g/L : on s'appuie sur le LDL-c mesuré directement ou sur le non-HDL-c",
+            "Le laboratoire a fait une erreur : il faut simplement refaire le même dosage",
+            "Le LDL-c n'a aucun intérêt chez la diabétique",
+            "Il faut se fier au HDL-c seul"
           ],
           "a": 0,
-          "e": "KDIGO recommande un iSGLT2 chez les patients DT2 avec maladie rénale chronique et DFG ≥ 20 mL/min/1,73 m², puis sa poursuite jusqu'à la dialyse ou la transplantation, indépendamment de l'HbA1c. L'efficacité glycémique diminue avec le DFG mais le bénéfice rénal et cardiovasculaire persiste. Une baisse initiale modérée et réversible du DFG est attendue et ne justifie pas l'arrêt. Le seuil exact d'instauration diffère selon la molécule (à vérifier dans le RCP).",
-          "s": "KDIGO 2022 Clinical Practice Guideline for Diabetes Management in CKD ; KDIGO 2024 CKD Guideline ; ADA Standards of Care in Diabetes 2026, section 11 (Chronic Kidney Disease)"
+          "e": "Friedewald (LDL = CT − HDL − TG/5 en g/L) devient faux au-delà d'environ 4 g/L de TG (≈ 4,5 mmol/L). Le non-HDL-c (CT − HDL-c) et l'apoB sont de bons marqueurs du risque athérogène en cas d'hypertriglycéridémie ; un LDL-c direct peut être demandé. Les seuils exacts de validité selon la méthode du laboratoire sont à vérifier dans le texte intégral.",
+          "s": "ESC/EAS 2019 dyslipidémies"
         },
         {
-          "q": "Malgré le ramipril à dose maximale tolérée, l'albuminurie reste à 480 mg/g. Kaliémie 4,6 mmol/L. Quelle option complémentaire est fondée sur les preuves ?",
+          "q": "Une statine est ensuite indiquée pour la prévention cardiovasculaire. Quel fibrate éviter en association ?",
           "c": [
-            "Ajouter la finérénone (antagoniste non stéroïdien des récepteurs minéralocorticoïdes), avec un contrôle de la kaliémie environ 4 semaines après l'instauration",
-            "Associer un sartan au ramipril (double blocage du système rénine-angiotensine)",
-            "Ajouter la spironolactone à forte dose sans surveillance biologique",
-            "Arrêter le ramipril, inefficace sur l'albuminurie"
+            "Le gemfibrozil, en raison d'un risque accru de myopathie et de rhabdomyolyse avec les statines",
+            "Le fénofibrate, contre-indiqué de façon absolue avec toute statine",
+            "Aucun : tous les fibrates s'associent sans précaution",
+            "Le bézafibrate est le seul autorisé avec une statine"
           ],
           "a": 0,
-          "e": "La finérénone réduit la progression rénale et les événements cardiovasculaires chez les patients DT2 avec albuminurie persistante sous IEC ou ARA2 à dose maximale tolérée (essais FIDELIO-DKD et FIGARO-DKD). Elle s'instaure si la kaliémie est normale et le DFG ≥ 25, avec surveillance de la kaliémie à 4 semaines (seuils et posologie à vérifier dans le RCP). Le double blocage IEC + ARA2 augmente l'hyperkaliémie et l'insuffisance rénale aiguë sans bénéfice : il est déconseillé. L'IEC doit être poursuivi.",
-          "s": "KDIGO 2022 Diabetes Management in CKD ; ADA Standards of Care in Diabetes 2026, section 11 (Chronic Kidney Disease) ; RCP de la finérénone (ANSM)"
+          "e": "Le gemfibrozil inhibe le métabolisme de plusieurs statines et majore nettement le risque musculaire : l'association est à éviter. Si une bithérapie est nécessaire, le fénofibrate est préféré, avec surveillance de la fonction rénale et des symptômes musculaires (adaptation au DFG : à vérifier dans le RCP).",
+          "s": "RCP ANSM gemfibrozil et fénofibrate ; ADA Standards of Care 2026, section 10"
         }
       ]
     }
   ],
   "quiz": [
     {
-      "q": "Selon la classification KDIGO, à partir de quel rapport albuminurie/créatininurie parle-t-on d'albuminurie A3 (sévèrement augmentée) ?",
+      "q": "Dans l'essai ACCORD-Lipid, l'ajout de fénofibrate à la simvastatine chez des patients DT2 a :",
       "c": [
-        "> 300 mg/g (> 30 mg/mmol)",
-        "> 30 mg/g (> 3 mg/mmol)",
-        "> 100 mg/g (> 10 mg/mmol)",
-        "> 1 000 mg/g (> 100 mg/mmol)"
+        "Été sans bénéfice significatif sur les événements cardiovasculaires majeurs dans l'ensemble de la population",
+        "Réduit de moitié la mortalité cardiovasculaire",
+        "Augmenté nettement le risque d'hypoglycémie",
+        "Été interrompu pour pancréatites"
       ],
       "a": 0,
-      "e": "KDIGO classe l'albuminurie en A1 (< 30 mg/g, < 3 mg/mmol), A2 (30 à 300 mg/g, 3 à 30 mg/mmol) et A3 (> 300 mg/g, > 30 mg/mmol). Le diagnostic repose sur au moins deux prélèvements anormaux sur 3 à 6 mois, en raison de la variabilité.",
-      "s": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD"
+      "e": "ACCORD-Lipid n'a pas montré de réduction significative des événements CV majeurs avec l'association statine + fénofibrate. L'ADA ne recommande donc pas, en général, l'association statine-fibrate pour la prévention cardiovasculaire ; le fibrate se discute surtout pour l'hypertriglycéridémie sévère.",
+      "s": "ACCORD Study Group, N Engl J Med 2010 ; ADA Standards of Care 2026, section 10"
     },
     {
-      "q": "Un patient sous agoniste du récepteur du GLP-1 se voit prescrire en plus un iDPP4 par un autre médecin. Qu'en pensez-vous ?",
+      "q": "Selon l'ADA, à partir de quel niveau de triglycérides à jeun faut-il rechercher des causes secondaires et envisager un traitement pour réduire le risque de pancréatite ?",
       "c": [
-        "Association non recommandée : les deux agissent sur la voie des incrétines, sans bénéfice glycémique additionnel démontré ; l'iDPP4 doit être arrêté",
-        "Association recommandée pour potentialiser la perte de poids",
-        "Association obligatoire si l'HbA1c dépasse 8 %",
-        "Association neutre, à maintenir sans réévaluation"
+        "≥ 500 mg/dL (≈ 5,6 mmol/L)",
+        "≥ 150 mg/dL (≈ 1,7 mmol/L)",
+        "≥ 2 000 mg/dL uniquement",
+        "Aucun seuil : les TG ne sont jamais traités"
       ],
       "a": 0,
-      "e": "Les iDPP4 augmentent le GLP-1 endogène ; associés à un agoniste du récepteur du GLP-1, ils n'apportent pas de bénéfice glycémique supplémentaire significatif. Les recommandations déconseillent cette association : on arrête l'iDPP4 lors de l'introduction d'un agoniste du GLP-1.",
-      "s": "ADA Standards of Care in Diabetes 2026, section 9 (Pharmacologic Approaches to Glycemic Treatment)"
+      "e": "L'ADA retient ≥ 500 mg/dL (≈ 5 g/L, 5,6 mmol/L) pour rechercher une cause secondaire et envisager un traitement médicamenteux visant à réduire le risque de pancréatite. Entre 150 et 499 mg/dL, l'accent est mis sur l'hygiène de vie, le contrôle glycémique et, dans certaines situations, l'icosapent éthyl chez le patient sous statine à risque CV élevé.",
+      "s": "ADA Standards of Care 2026, section 10"
     },
     {
-      "q": "Patient DT2 sous metformine, DFG 40 mL/min/1,73 m², devant passer un scanner avec injection de produit de contraste iodé. Quelle conduite tenir ?",
+      "q": "Quel traitement est formellement contre-indiqué avec un inhibiteur de la PDE5 ?",
       "c": [
-        "Interrompre la metformine au moment de l'examen ou avant, et ne la reprendre qu'au moins 48 heures après, si la fonction rénale est contrôlée et stable",
-        "Poursuivre la metformine sans précaution particulière",
-        "Arrêter définitivement la metformine",
-        "Doubler la dose la veille pour compenser l'interruption"
+        "Les dérivés nitrés (trinitrine, isosorbide)",
+        "La metformine",
+        "Les inhibiteurs de la DPP-4",
+        "Les statines"
       ],
       "a": 0,
-      "e": "Le RCP de la metformine prévoit son interruption avant ou au moment d'un examen avec produit de contraste iodé chez les patients dont le DFG est compris entre 30 et 60, et sa reprise au plus tôt 48 heures après, une fois la fonction rénale réévaluée et stable. Le risque est l'acidose lactique en cas d'insuffisance rénale aiguë induite par le contraste.",
-      "s": "RCP de la metformine (ANSM), rubrique mises en garde spéciales et précautions d'emploi"
+      "e": "Les iPDE5 potentialisent l'effet hypotenseur des dérivés nitrés et donneurs de NO : risque d'hypotension sévère. Les antidiabétiques usuels et les statines ne posent pas de problème particulier.",
+      "s": "RCP ANSM sildénafil et tadalafil"
     },
     {
-      "q": "Une patiente sous empagliflozine s'inquiète d'une glycosurie très positive sur une bandelette urinaire faite au travail. Que lui répondez-vous ?",
+      "q": "Comment définit-on l'hypotension orthostatique, manifestation possible de la neuropathie autonome cardiovasculaire ?",
       "c": [
-        "C'est l'effet attendu du médicament, qui augmente l'élimination urinaire du glucose ; ce n'est pas un signe de mauvais équilibre",
-        "C'est le signe d'un diabète décompensé imposant une hospitalisation",
-        "C'est le signe d'une infection urinaire à traiter par antibiotique",
-        "C'est le signe d'une atteinte rénale imposant l'arrêt du médicament"
+        "Baisse de la PAS ≥ 20 mmHg ou de la PAD ≥ 10 mmHg dans les 3 minutes suivant le passage en position debout",
+        "Baisse de la PAS ≥ 5 mmHg à 10 minutes",
+        "PAS debout inférieure à 140 mmHg",
+        "Accélération de la fréquence cardiaque de 5 battements/min"
       ],
       "a": 0,
-      "e": "Les iSGLT2 bloquent la réabsorption tubulaire du glucose : la glycosurie est constante et attendue. La bandelette urinaire n'est donc pas interprétable pour le suivi glycémique sous iSGLT2. En revanche, il faut rester attentif aux signes d'infection génitale et, en cas de malaise ou de vomissements, rechercher une acidocétose (éventuellement euglycémique).",
-      "s": "RCP de l'empagliflozine (ANSM), rubriques propriétés pharmacodynamiques et mises en garde"
+      "e": "Définition consensuelle : chute de PAS ≥ 20 mmHg ou de PAD ≥ 10 mmHg dans les 3 minutes d'orthostatisme. Chez le diabétique, elle oriente vers une neuropathie autonome cardiovasculaire et doit faire revoir les antihypertenseurs et la prévention des chutes.",
+      "s": "ADA Standards of Care 2026, section 12 (Retinopathy, Neuropathy, and Foot Care)"
     },
     {
-      "q": "Quel est l'effet indésirable le plus fréquent à l'instauration d'un agoniste du récepteur du GLP-1, et comment le limiter ?",
+      "q": "Chez une patiente DT2 avec ronflements, somnolence diurne et HTA résistante, quelle pathologie associée faut-il rechercher ?",
       "c": [
-        "Les troubles digestifs (nausées, vomissements, diarrhée) ; on les limite par une augmentation progressive des doses et des repas plus petits, en arrêtant de manger dès la satiété",
-        "L'hypoglycémie sévère en monothérapie ; on la prévient par une collation systématique",
-        "L'hyperkaliémie ; on la prévient par un régime pauvre en potassium",
-        "La toux sèche ; on la prévient par un antitussif"
+        "Un syndrome d'apnées obstructives du sommeil (SAOS)",
+        "Une maladie cœliaque",
+        "Un diabète insipide",
+        "Une hyperparathyroïdie primaire en première intention"
       ],
       "a": 0,
-      "e": "Les effets digestifs sont les plus fréquents, surtout en début de traitement et lors des paliers. La titration progressive prévue par le RCP et l'adaptation alimentaire les réduisent. En monothérapie ou associés à la metformine, les agonistes du GLP-1 exposent peu à l'hypoglycémie ; le risque augmente en association avec un sulfamide ou une insuline, dont la dose peut devoir être réduite.",
-      "s": "ADA Standards of Care in Diabetes 2026, section 9 ; RCP des agonistes du récepteur du GLP-1 (ANSM), rubrique effets indésirables"
+      "e": "Le SAOS est fréquent chez les personnes DT2 en surpoids ; ronflements, somnolence diurne et HTA résistante doivent faire proposer une évaluation (questionnaire, polygraphie). Sa prise en charge améliore la qualité de vie ; la perte de poids, y compris médicamenteuse, peut réduire sa sévérité.",
+      "s": "ADA Standards of Care 2026, section 4 (Assessment of Comorbidities)"
     }
   ]
 }

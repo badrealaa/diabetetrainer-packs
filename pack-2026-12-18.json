@@ -1,0 +1,160 @@
+{
+  "format": "diabetetrainer-pack",
+  "version": 1,
+  "id": "pack-2026-12-18",
+  "titre": "Pack 19 : dysfonction érectile et hypertriglycéridémie sévère",
+  "date": "2026-12-18",
+  "avertissement": "Contenu d'entraînement. Vérifiez les doses dans le RCP et le texte intégral des recommandations.",
+  "cas": [
+    {
+      "id": "pack-2026-12-18c1",
+      "titre": "Homme de 53 ans, DT2 depuis 8 ans, troubles de l'érection",
+      "niveau": "Intermédiaire",
+      "enonce": "Homme de 53 ans, DT2 depuis 8 ans sous metformine et sitagliptine, HbA1c 7,6 %. Fumeur (20 PA), PA 146/88 mmHg, LDL-c 1,45 g/L sans statine. Il évoque à demi-mot une difficulté à obtenir et maintenir une érection depuis un an. Pas de douleur thoracique déclarée. Sa sœur lui a donné « quelques comprimés de trinitrine » qu'il garde au cas où. Il demande « un médicament pour l'érection ».",
+      "questions": [
+        {
+          "q": "Comment interpréter cette dysfonction érectile chez ce patient ?",
+          "c": [
+            "Un marqueur de risque cardiovasculaire qui impose de réévaluer l'ensemble des facteurs de risque (tabac, PA, LDL-c) et de rechercher des signes de coronaropathie",
+            "Un trouble essentiellement psychogène sans portée pronostique",
+            "Un effet indésirable attendu de la metformine, qu'il faut arrêter",
+            "Un symptôme bénin qui ne justifie aucune évaluation chez un diabétique équilibré"
+          ],
+          "a": 0,
+          "e": "La dysfonction érectile est fréquente dans le DT2 (atteinte vasculaire endothéliale, neuropathie autonome, hypogonadisme) et précède souvent la coronaropathie de quelques années. Elle doit faire reprendre l'évaluation cardiovasculaire globale : arrêt du tabac, contrôle tensionnel, statine (LDL-c très au-dessus de la cible chez ce patient à risque élevé) et interrogatoire ciblé sur l'angor d'effort.",
+          "s": "ADA Standards of Care 2026, sections 4 et 10 ; ESC 2023 (prise en charge CV du patient diabétique)"
+        },
+        {
+          "q": "Avant toute prescription d'un inhibiteur de la PDE5 (sildénafil, tadalafil), quel point est indispensable ?",
+          "c": [
+            "Vérifier l'absence de prise de dérivés nitrés ou de donneurs de NO, contre-indication formelle (hypotension sévère)",
+            "Obtenir une HbA1c inférieure à 6,5 %",
+            "Arrêter la sitagliptine pendant 48 h",
+            "Réaliser systématiquement une coronarographie"
+          ],
+          "a": 0,
+          "e": "L'association iPDE5 + dérivés nitrés (trinitrine, isosorbide) est contre-indiquée par le RCP en raison du risque d'hypotension profonde. Il faut aussi s'assurer que l'activité sexuelle n'est pas déconseillée (cardiopathie instable). La trinitrine « empruntée » doit être retirée et le patient informé ; une douleur thoracique justifie une évaluation cardiologique, pas une automédication.",
+          "s": "RCP ANSM sildénafil et tadalafil (contre-indications)"
+        },
+        {
+          "q": "Le patient signale aussi une baisse de la libido et une fatigue. Quel examen est pertinent ?",
+          "c": [
+            "Testostérone totale le matin à jeun, à contrôler si basse",
+            "Dosage de la prolactine seul, sans testostérone",
+            "Aucun : l'hypogonadisme n'existe pas chez le diabétique",
+            "Testostérone dosée à n'importe quelle heure, une seule fois, pour débuter un traitement"
+          ],
+          "a": 0,
+          "e": "L'ADA recommande, chez l'homme diabétique avec symptômes ou signes d'hypogonadisme (baisse de libido, dysfonction érectile), un dosage matinal de la testostérone totale, à confirmer par un second dosage avant toute conclusion. L'obésité et le DT2 sont associés à un hypogonadisme fonctionnel souvent amélioré par la perte de poids.",
+          "s": "ADA Standards of Care 2026, section 4 (Comprehensive Medical Evaluation and Assessment of Comorbidities)"
+        }
+      ]
+    },
+    {
+      "id": "pack-2026-12-18c2",
+      "titre": "Femme de 57 ans, DT2 déséquilibré et triglycérides à 9,2 g/L",
+      "niveau": "Avancé",
+      "enonce": "Femme de 57 ans, DT2 depuis 6 ans, metformine seule (prise irrégulière), HbA1c 10,1 %. IMC 33 kg/m². Consommation d'alcool estimée à 3 verres par jour. Bilan lipidique à jeun : triglycérides 9,2 g/L (≈ 10,4 mmol/L), HDL-c 0,32 g/L, LDL-c « non calculable » selon le laboratoire. Pas de douleur abdominale. TSH normale, DFG 82 mL/min/1,73 m².",
+      "questions": [
+        {
+          "q": "Quelle est la priorité de prise en charge ?",
+          "c": [
+            "Réduire le risque de pancréatite aiguë : arrêt de l'alcool, amélioration rapide du contrôle glycémique, alimentation pauvre en graisses et sucres simples, et traitement hypotriglycéridémiant (fibrate)",
+            "Débuter uniquement une statine à forte dose et recontrôler dans un an",
+            "Surveillance simple : les triglycérides n'ont pas de conséquence clinique",
+            "Prescrire des oméga-3 en vente libre comme seul traitement"
+          ],
+          "a": 0,
+          "e": "Une hypertriglycéridémie ≥ 5,6 mmol/L (≈ 5 g/L) impose de rechercher les causes secondaires (hyperglycémie, alcool, hypothyroïdie, médicaments) et d'envisager un traitement pour réduire le risque de pancréatite. Ici, l'hyperglycémie et l'alcool sont les deux leviers majeurs ; le contrôle glycémique fait souvent chuter nettement les TG. Un fibrate est indiqué à ce niveau de TG.",
+          "s": "ADA Standards of Care 2026, section 10 (Cardiovascular Disease and Risk Management) ; ESC/EAS 2019 dyslipidémies"
+        },
+        {
+          "q": "Pourquoi le LDL-c est-il « non calculable » et comment évaluer le risque lipidique athérogène ?",
+          "c": [
+            "La formule de Friedewald n'est pas valide quand les TG dépassent environ 4 g/L : on s'appuie sur le LDL-c mesuré directement ou sur le non-HDL-c",
+            "Le laboratoire a fait une erreur : il faut simplement refaire le même dosage",
+            "Le LDL-c n'a aucun intérêt chez la diabétique",
+            "Il faut se fier au HDL-c seul"
+          ],
+          "a": 0,
+          "e": "Friedewald (LDL = CT − HDL − TG/5 en g/L) devient faux au-delà d'environ 4 g/L de TG (≈ 4,5 mmol/L). Le non-HDL-c (CT − HDL-c) et l'apoB sont de bons marqueurs du risque athérogène en cas d'hypertriglycéridémie ; un LDL-c direct peut être demandé. Les seuils exacts de validité selon la méthode du laboratoire sont à vérifier dans le texte intégral.",
+          "s": "ESC/EAS 2019 dyslipidémies"
+        },
+        {
+          "q": "Une statine est ensuite indiquée pour la prévention cardiovasculaire. Quel fibrate éviter en association ?",
+          "c": [
+            "Le gemfibrozil, en raison d'un risque accru de myopathie et de rhabdomyolyse avec les statines",
+            "Le fénofibrate, contre-indiqué de façon absolue avec toute statine",
+            "Aucun : tous les fibrates s'associent sans précaution",
+            "Le bézafibrate est le seul autorisé avec une statine"
+          ],
+          "a": 0,
+          "e": "Le gemfibrozil inhibe le métabolisme de plusieurs statines et majore nettement le risque musculaire : l'association est à éviter. Si une bithérapie est nécessaire, le fénofibrate est préféré, avec surveillance de la fonction rénale et des symptômes musculaires (adaptation au DFG : à vérifier dans le RCP).",
+          "s": "RCP ANSM gemfibrozil et fénofibrate ; ADA Standards of Care 2026, section 10"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Dans l'essai ACCORD-Lipid, l'ajout de fénofibrate à la simvastatine chez des patients DT2 a :",
+      "c": [
+        "Été sans bénéfice significatif sur les événements cardiovasculaires majeurs dans l'ensemble de la population",
+        "Réduit de moitié la mortalité cardiovasculaire",
+        "Augmenté nettement le risque d'hypoglycémie",
+        "Été interrompu pour pancréatites"
+      ],
+      "a": 0,
+      "e": "ACCORD-Lipid n'a pas montré de réduction significative des événements CV majeurs avec l'association statine + fénofibrate. L'ADA ne recommande donc pas, en général, l'association statine-fibrate pour la prévention cardiovasculaire ; le fibrate se discute surtout pour l'hypertriglycéridémie sévère.",
+      "s": "ACCORD Study Group, N Engl J Med 2010 ; ADA Standards of Care 2026, section 10"
+    },
+    {
+      "q": "Selon l'ADA, à partir de quel niveau de triglycérides à jeun faut-il rechercher des causes secondaires et envisager un traitement pour réduire le risque de pancréatite ?",
+      "c": [
+        "≥ 500 mg/dL (≈ 5,6 mmol/L)",
+        "≥ 150 mg/dL (≈ 1,7 mmol/L)",
+        "≥ 2 000 mg/dL uniquement",
+        "Aucun seuil : les TG ne sont jamais traités"
+      ],
+      "a": 0,
+      "e": "L'ADA retient ≥ 500 mg/dL (≈ 5 g/L, 5,6 mmol/L) pour rechercher une cause secondaire et envisager un traitement médicamenteux visant à réduire le risque de pancréatite. Entre 150 et 499 mg/dL, l'accent est mis sur l'hygiène de vie, le contrôle glycémique et, dans certaines situations, l'icosapent éthyl chez le patient sous statine à risque CV élevé.",
+      "s": "ADA Standards of Care 2026, section 10"
+    },
+    {
+      "q": "Quel traitement est formellement contre-indiqué avec un inhibiteur de la PDE5 ?",
+      "c": [
+        "Les dérivés nitrés (trinitrine, isosorbide)",
+        "La metformine",
+        "Les inhibiteurs de la DPP-4",
+        "Les statines"
+      ],
+      "a": 0,
+      "e": "Les iPDE5 potentialisent l'effet hypotenseur des dérivés nitrés et donneurs de NO : risque d'hypotension sévère. Les antidiabétiques usuels et les statines ne posent pas de problème particulier.",
+      "s": "RCP ANSM sildénafil et tadalafil"
+    },
+    {
+      "q": "Comment définit-on l'hypotension orthostatique, manifestation possible de la neuropathie autonome cardiovasculaire ?",
+      "c": [
+        "Baisse de la PAS ≥ 20 mmHg ou de la PAD ≥ 10 mmHg dans les 3 minutes suivant le passage en position debout",
+        "Baisse de la PAS ≥ 5 mmHg à 10 minutes",
+        "PAS debout inférieure à 140 mmHg",
+        "Accélération de la fréquence cardiaque de 5 battements/min"
+      ],
+      "a": 0,
+      "e": "Définition consensuelle : chute de PAS ≥ 20 mmHg ou de PAD ≥ 10 mmHg dans les 3 minutes d'orthostatisme. Chez le diabétique, elle oriente vers une neuropathie autonome cardiovasculaire et doit faire revoir les antihypertenseurs et la prévention des chutes.",
+      "s": "ADA Standards of Care 2026, section 12 (Retinopathy, Neuropathy, and Foot Care)"
+    },
+    {
+      "q": "Chez une patiente DT2 avec ronflements, somnolence diurne et HTA résistante, quelle pathologie associée faut-il rechercher ?",
+      "c": [
+        "Un syndrome d'apnées obstructives du sommeil (SAOS)",
+        "Une maladie cœliaque",
+        "Un diabète insipide",
+        "Une hyperparathyroïdie primaire en première intention"
+      ],
+      "a": 0,
+      "e": "Le SAOS est fréquent chez les personnes DT2 en surpoids ; ronflements, somnolence diurne et HTA résistante doivent faire proposer une évaluation (questionnaire, polygraphie). Sa prise en charge améliore la qualité de vie ; la perte de poids, y compris médicamenteuse, peut réduire sa sévérité.",
+      "s": "ADA Standards of Care 2026, section 4 (Assessment of Comorbidities)"
+    }
+  ]
+}
